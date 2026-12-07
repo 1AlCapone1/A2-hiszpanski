@@ -25,7 +25,8 @@ describe("diagnose", () => {
 describe("hint", () => it("never reveals the full answer", () => { expect(hint("meticulous", 1)).toBe("m_________"); expect(hint("carry out", 2)).toBe("ca___ ou_"); }));
 describe("mistakeCategory", () => {
   it("maps typos to spelling", () => expect(mistakeCategory(diagnose("recieve", ["receive"]), "vocabulary", "receive")).toBe("spelling"));
-  it("maps prepositions", () => expect(mistakeCategory(diagnose("in", ["at"]), "grammar", "at")).toBe("prepositions"));
+  it("maps prepositions", () => expect(mistakeCategory(diagnose("en", ["a"]), "grammar", "a")).toBe("prepositions"));
+  it("maps articles", () => expect(mistakeCategory(diagnose("el", ["la"]), "grammar", "la")).toBe("articles"));
 });
 describe("srs", () => {
   it("classifies mastered", () => expect(cardStatus({ box: 4, correct: 4, wrong: 0, due_at: new Date(Date.now() + 86400000).toISOString() })).toBe("mastered"));

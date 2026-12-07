@@ -8,7 +8,7 @@ const strip = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(
 /** Canonical form: case, punctuation, quotes, contractions, BrE/AmE spelling, Polish diacritics. */
 export function canon(input: string): string {
   let s = String(input ?? "").toLowerCase()
-    .replace(/[’‘`´]/g, "'").replace(/[“”„]/g, '"').replace(/[–—]/g, "-");
+    .replace(/[’‘`´]/g, "'").replace(/[“”„]/g, '"').replace(/[–—]/g, "-").replace(/[¿¡]/g, "");
   s = s.replace(/^["'\s]+|["'\s.!?,;:]+$/g, "").replace(/[,;:!?]/g, " ").replace(/\s+/g, " ").trim();
   s = s.replace(/\bcan't\b/g, "can not").replace(/\bcannot\b/g, "can not").replace(/\bwon't\b/g, "will not")
     .replace(/\bshan't\b/g, "shall not").replace(/n't\b/g, " not").replace(/'re\b/g, " are").replace(/'ve\b/g, " have")
