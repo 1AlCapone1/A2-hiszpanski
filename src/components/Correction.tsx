@@ -204,7 +204,7 @@ export function gradeExercise(ex: Exercise, value: string | undefined): boolean 
 }
 
 /** Buttons for Spanish letters – handy on a Polish keyboard; on a phone long-press works too. Keeps focus in the field. */
-const MARKS = ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"];
+const MARKS = ["á", "é", "í", "ó", "ú", "ñ", "¿", "¡"];
 export function AccentBar({ target, value, onChange }: { target: React.RefObject<HTMLInputElement | HTMLTextAreaElement>; value: string; onChange: (v: string) => void }) {
   const put = (ch: string) => {
     const el = target.current;

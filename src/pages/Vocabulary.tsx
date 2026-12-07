@@ -59,7 +59,7 @@ export default function Vocabulary() {
     <PageHeader eyebrow="Słownictwo A1–A2" title="Słownictwo" lead={`W bazie: ${total} haseł z tłumaczeniem, wymową (odsłuchaj), przykładem i uwagami.`} actions={<Link to="/flashcards"><Button>Ucz się w fiszkach</Button></Link>} />
     <Card>
       <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); setQApplied(q.trim()); }}>
-        <input type="search" className={inputCls + " min-w-0 sm:max-w-sm"} placeholder="Szukaj (EN lub PL)…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Szukaj" />
+        <input type="search" className={inputCls + " min-w-0 sm:max-w-sm"} placeholder="Szukaj (ES lub PL)…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Szukaj" />
         <Button type="submit" variant="quiet">Szukaj</Button>
         {qApplied && <Button type="button" variant="ghost" onClick={() => { setQ(""); setQApplied(""); }}>Wyczyść</Button>}
       </form>
