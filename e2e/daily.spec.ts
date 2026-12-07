@@ -10,7 +10,7 @@ async function solveSession(page: Page) {
   for (let guard = 0; guard < 60; guard++) {
     if (await page.getByTestId("session-close").isVisible()) return;
     const [before] = await counter(page);
-    const isWord = /hiszpański odpowiednik|brakujące słowo|pasuje do definicji/.test(await page.locator("main").innerText());
+    const isWord = /hiszpański odpowiednik|brakujące słowo \(podpowiedź|pasuje do definicji/.test(await page.locator("main").innerText());
     // daily lesson: only short answers – no sentence translation fields
     await expect(page.locator("main textarea")).toHaveCount(0);
     const input = page.getByTestId("answer-input");
