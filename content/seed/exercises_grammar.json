@@ -1,0 +1,5230 @@
+[
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ de Polonia. (ser/estar)"
+  },
+  "answers": [
+   "soy"
+  ],
+  "explanation": "Pochodzenie → ser."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Dónde ___ el baño? (ser/estar)"
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Gdzie? → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mis padres ___ profesores. (ser/estar)"
+  },
+  "answers": [
+   "son"
+  ],
+  "explanation": "Zawód → ser, 3. os. l.mn."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Hoy (nosotros) ___ muy contentos. (ser/estar)"
+  },
+  "answers": [
+   "estamos"
+  ],
+  "explanation": "Nastrój teraz → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ las tres de la tarde. (ser/estar)"
+  },
+  "answers": [
+   "son"
+  ],
+  "explanation": "Godzina → ser; son las tres."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ muy simpático. (ser/estar)"
+  },
+  "answers": [
+   "eres"
+  ],
+  "explanation": "Cecha charakteru → ser."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "La tienda ___ cerrada. (ser/estar)"
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Stan (zamknięta teraz) → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 7,
+  "distractor_notes": {
+   "es": "Ser opisywałoby cechę stałą – kawa nie jest zimna z natury."
+  },
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "El café ___ frío.",
+   "options": [
+    "es",
+    "está"
+   ]
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Kawa wystygła – to stan."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 8,
+  "distractor_notes": {
+   "está": "Estar nie służy do zawodów."
+  },
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mi hermana ___ enfermera.",
+   "options": [
+    "es",
+    "está"
+   ]
+  },
+  "answers": [
+   "es"
+  ],
+  "explanation": "Zawód → ser."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 9,
+  "distractor_notes": {
+   "está": "Estar + miejsce dotyczy osób i rzeczy, nie wydarzeń."
+  },
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "La reunión ___ en la sala 3.",
+   "options": [
+    "es",
+    "está"
+   ]
+  },
+  "answers": [
+   "es"
+  ],
+  "explanation": "Wydarzenie → ser, mimo że mówimy o miejscu."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Soy cansado después del viaje."
+  },
+  "answers": [
+   "Estoy cansado después del viaje."
+  ],
+  "explanation": "Zmęczenie = stan → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Jesteśmy z Krakowa."
+  },
+  "answers": [
+   "Somos de Cracovia.",
+   "Nosotros somos de Cracovia."
+  ],
+  "explanation": "Pochodzenie → ser de."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Barcelona ___ en Cataluña. (ser/estar)"
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Położenie → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Cómo ___ (tú)? (ser/estar)"
+  },
+  "answers": [
+   "estás"
+  ],
+  "explanation": "Pytanie o samopoczucie → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Este coche ___ alemán. (ser/estar)"
+  },
+  "answers": [
+   "es"
+  ],
+  "explanation": "Pochodzenie, cecha → ser."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 103,
+  "distractor_notes": {
+   "está": "Godziny zawsze z ser."
+  },
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Qué hora ___?",
+   "options": [
+    "es",
+    "está"
+   ]
+  },
+  "answers": [
+   "es"
+  ],
+  "explanation": "Godzina → ser."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 104,
+  "distractor_notes": {
+   "son": "Ser nie wyraża, gdzie ktoś jest."
+  },
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Los niños ___ en el colegio.",
+   "options": [
+    "son",
+    "están"
+   ]
+  },
+  "answers": [
+   "están"
+  ],
+  "explanation": "Położenie → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ser i estar – dwa czasowniki „być”",
+  "lesson_slug": "ser-estar",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Jestem zmęczony."
+  },
+  "answers": [
+   "Estoy cansado.",
+   "Estoy cansada."
+  ],
+  "explanation": "Stan → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ en Łódź. (vivir)"
+  },
+  "answers": [
+   "vivo"
+  ],
+  "explanation": "vivir → vivo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ muy rápido. (hablar)"
+  },
+  "answers": [
+   "hablas"
+  ],
+  "explanation": "hablar → hablas."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ en un restaurante. (comer)"
+  },
+  "answers": [
+   "comemos"
+  ],
+  "explanation": "comer → comemos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella ___ inglés y francés. (estudiar)"
+  },
+  "answers": [
+   "estudia"
+  ],
+  "explanation": "estudiar → estudia."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos ___ en un banco. (trabajar)"
+  },
+  "answers": [
+   "trabajan"
+  ],
+  "explanation": "trabajar → trabajan."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Vosotros ___ vino? (beber)"
+  },
+  "answers": [
+   "bebéis"
+  ],
+  "explanation": "beber → bebéis (z akcentem)."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Usted ___ muchos correos. (escribir)"
+  },
+  "answers": [
+   "escribe"
+  ],
+  "explanation": "Usted = forma 3. os.: escribe."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mi hermano no ___ carne. (comer)"
+  },
+  "answers": [
+   "come"
+  ],
+  "explanation": "comer → come."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 8,
+  "distractor_notes": {
+   "vive": "To l.p.",
+   "vivimos": "To nosotros."
+  },
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Dónde ___ tus padres?",
+   "options": [
+    "vive",
+    "viven",
+    "vivimos"
+   ]
+  },
+  "answers": [
+   "viven"
+  ],
+  "explanation": "Tus padres = ellos → viven."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Yo ___ música todos los días.",
+   "options": [
+    "escucho",
+    "escuchas",
+    "escucha"
+   ]
+  },
+  "answers": [
+   "escucho"
+  ],
+  "explanation": "1. os. l.p. → -o."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Nosotros trabajamos y ellos trabajamos."
+  },
+  "answers": [
+   "Nosotros trabajamos y ellos trabajan."
+  ],
+  "explanation": "Ellos → -an."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Mieszkam w centrum."
+  },
+  "answers": [
+   "Vivo en el centro.",
+   "Yo vivo en el centro."
+  ],
+  "explanation": "vivir → vivo; en el centro."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellas ___ en la biblioteca. (estudiar)"
+  },
+  "answers": [
+   "estudian"
+  ],
+  "explanation": "estudiar → estudian."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ un libro. (leer)"
+  },
+  "answers": [
+   "lees"
+  ],
+  "explanation": "leer → lees."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ un mensaje. (escribir)"
+  },
+  "answers": [
+   "escribimos"
+  ],
+  "explanation": "escribir → escribimos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mi amiga ___ muy bien.",
+   "options": [
+    "cocina",
+    "cocinas",
+    "cocino"
+   ]
+  },
+  "answers": [
+   "cocina"
+  ],
+  "explanation": "Ella → -a."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Yo comes pizza."
+  },
+  "answers": [
+   "Yo como pizza."
+  ],
+  "explanation": "Yo → -o."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "lesson_slug": "presente-regular",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Czy mówisz po angielsku?"
+  },
+  "answers": [
+   "¿Hablas inglés?",
+   "¿Tú hablas inglés?"
+  ],
+  "explanation": "hablar → hablas."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ ir al cine. (querer)"
+  },
+  "answers": [
+   "quiero"
+  ],
+  "explanation": "e→ie."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Tú ___ venir mañana? (poder)"
+  },
+  "answers": [
+   "puedes"
+  ],
+  "explanation": "o→ue."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ a las siete. (volver)"
+  },
+  "answers": [
+   "volvemos"
+  ],
+  "explanation": "Nosotros bez zmiany."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "El concierto ___ a las nueve. (empezar)"
+  },
+  "answers": [
+   "empieza"
+  ],
+  "explanation": "e→ie."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ la cena hoy. (hacer)"
+  },
+  "answers": [
+   "hago"
+  ],
+  "explanation": "hacer → hago."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella ___ una ensalada. (pedir)"
+  },
+  "answers": [
+   "pide"
+  ],
+  "explanation": "e→i."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ de casa muy temprano. (salir)"
+  },
+  "answers": [
+   "salgo"
+  ],
+  "explanation": "salir → salgo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Cuánto ___ el billete? (costar)"
+  },
+  "answers": [
+   "cuesta"
+  ],
+  "explanation": "o→ue."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos ___ en un hotel. (dormir)"
+  },
+  "answers": [
+   "duermen"
+  ],
+  "explanation": "o→ue."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Yo ___ veinte años.",
+   "options": [
+    "tengo",
+    "tieno",
+    "tiene"
+   ]
+  },
+  "answers": [
+   "tengo"
+  ],
+  "explanation": "tener → tengo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mis amigos ___ a la playa.",
+   "options": [
+    "va",
+    "van",
+    "vamos"
+   ]
+  },
+  "answers": [
+   "van"
+  ],
+  "explanation": "ellos → van."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Yo no sabo dónde está."
+  },
+  "answers": [
+   "Yo no sé dónde está."
+  ],
+  "explanation": "saber → sé."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ las llaves en la mesa. (poner)"
+  },
+  "answers": [
+   "pongo"
+  ],
+  "explanation": "poner → pongo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ demasiado. (pensar)"
+  },
+  "answers": [
+   "piensas"
+  ],
+  "explanation": "e→ie: piensas."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ al fútbol. (jugar)"
+  },
+  "answers": [
+   "jugamos"
+  ],
+  "explanation": "Nosotros bez zmiany."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿A qué hora ___ (tú)?",
+   "options": [
+    "vuelves",
+    "volves",
+    "vuelvas"
+   ]
+  },
+  "answers": [
+   "vuelves"
+  ],
+  "explanation": "o→ue: vuelves."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Yo vo al trabajo en metro."
+  },
+  "answers": [
+   "Yo voy al trabajo en metro."
+  ],
+  "explanation": "ir → voy."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Presente – czasowniki nieregularne",
+  "lesson_slug": "presente-irregular",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Nie mogę dziś przyjść."
+  },
+  "answers": [
+   "No puedo venir hoy.",
+   "Hoy no puedo venir."
+  ],
+  "explanation": "poder → puedo + bezokolicznik."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ a las siete. (levantarse)"
+  },
+  "answers": [
+   "me levanto"
+  ],
+  "explanation": "me + levanto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ por la mañana. (ducharse)"
+  },
+  "answers": [
+   "te duchas"
+  ],
+  "explanation": "te + duchas."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella ___ Marta. (llamarse)"
+  },
+  "answers": [
+   "se llama"
+  ],
+  "explanation": "se + llama."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ a las once. (acostarse)"
+  },
+  "answers": [
+   "nos acostamos"
+  ],
+  "explanation": "Nosotros bez zmiany o→ue."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos ___ muy rápido. (vestirse)"
+  },
+  "answers": [
+   "se visten"
+  ],
+  "explanation": "e→i: se visten."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿A qué hora ___ (tú)? (despertarse)"
+  },
+  "answers": [
+   "te despiertas"
+  ],
+  "explanation": "e→ie."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Los domingos no ___ temprano.",
+   "options": [
+    "me levanto",
+    "levanto",
+    "se levanto"
+   ]
+  },
+  "answers": [
+   "me levanto"
+  ],
+  "explanation": "Zaimek me w 1. os."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mi padre ___ antes de desayunar.",
+   "options": [
+    "se afeita",
+    "me afeita",
+    "afeita"
+   ]
+  },
+  "answers": [
+   "se afeita"
+  ],
+  "explanation": "3. os. → se."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Vamos a ___ en ese bar.",
+   "options": [
+    "sentarnos",
+    "sentarse",
+    "sentarme"
+   ]
+  },
+  "answers": [
+   "sentarnos"
+  ],
+  "explanation": "Zaimek dopasowany do osoby (nosotros)."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Yo se ducho por la noche."
+  },
+  "answers": [
+   "Yo me ducho por la noche."
+  ],
+  "explanation": "Yo → me."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Me lavo mis dientes."
+  },
+  "answers": [
+   "Me lavo los dientes."
+  ],
+  "explanation": "Części ciała z rodzajnikiem."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Jak się nazywasz?"
+  },
+  "answers": [
+   "¿Cómo te llamas?"
+  ],
+  "explanation": "llamarse → te llamas."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Vosotros ___ tarde. (levantarse)"
+  },
+  "answers": [
+   "os levantáis"
+  ],
+  "explanation": "vosotros → os."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ muy cansado hoy. (sentirse)"
+  },
+  "answers": [
+   "me siento"
+  ],
+  "explanation": "sentirse e→ie: me siento."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Cómo ___ tu hermano?",
+   "options": [
+    "se llama",
+    "te llama",
+    "llama"
+   ]
+  },
+  "answers": [
+   "se llama"
+  ],
+  "explanation": "3. os."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Nosotros se acostamos a las doce."
+  },
+  "answers": [
+   "Nosotros nos acostamos a las doce."
+  ],
+  "explanation": "nosotros → nos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Wstaję o ósmej."
+  },
+  "answers": [
+   "Me levanto a las ocho.",
+   "Yo me levanto a las ocho."
+  ],
+  "explanation": "levantarse."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Czasowniki zwrotne – codzienna rutyna",
+  "lesson_slug": "reflexivos",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Idę do domu (wychodzę)."
+  },
+  "answers": [
+   "Me voy a casa.",
+   "Me voy."
+  ],
+  "explanation": "irse."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "A mí me ___ el cine. (gustar)"
+  },
+  "answers": [
+   "gusta"
+  ],
+  "explanation": "Jedna rzecz."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Te ___ los gatos? (gustar)"
+  },
+  "answers": [
+   "gustan"
+  ],
+  "explanation": "L.mn."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "A mi madre ___ gusta leer."
+  },
+  "answers": [
+   "le"
+  ],
+  "explanation": "3. os. → le."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "A nosotros ___ encanta la playa."
+  },
+  "answers": [
+   "nos"
+  ],
+  "explanation": "nosotros → nos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Me ___ las piernas. (doler)"
+  },
+  "answers": [
+   "duelen"
+  ],
+  "explanation": "L.mn. → duelen."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "A ellos ___ gusta el jazz."
+  },
+  "answers": [
+   "les"
+  ],
+  "explanation": "ellos → les."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Me ___ viajar en tren.",
+   "options": [
+    "gusta",
+    "gustan",
+    "gusto"
+   ]
+  },
+  "answers": [
+   "gusta"
+  ],
+  "explanation": "Bezokolicznik → gusta."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "—Me encanta el queso. —A mí ___.",
+   "options": [
+    "también",
+    "tampoco"
+   ]
+  },
+  "answers": [
+   "también"
+  ],
+  "explanation": "Zgoda z twierdzeniem."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "—No me gusta el frío. —A mí ___.",
+   "options": [
+    "también",
+    "tampoco"
+   ]
+  },
+  "answers": [
+   "tampoco"
+  ],
+  "explanation": "Zgoda z przeczeniem."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Yo gusto la paella."
+  },
+  "answers": [
+   "Me gusta la paella."
+  ],
+  "explanation": "Konstrukcja z celownikiem."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Me duele mi cabeza."
+  },
+  "answers": [
+   "Me duele la cabeza."
+  ],
+  "explanation": "Części ciała z rodzajnikiem."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Lubię psy."
+  },
+  "answers": [
+   "Me gustan los perros.",
+   "A mí me gustan los perros."
+  ],
+  "explanation": "L.mn. → gustan."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Os ___ esta canción? (gustar)"
+  },
+  "answers": [
+   "gusta"
+  ],
+  "explanation": "Jedna rzecz."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Me ___ la cabeza. (doler)"
+  },
+  "answers": [
+   "duele"
+  ],
+  "explanation": "L.p."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "A Pedro ___ encantan los coches.",
+   "options": [
+    "le",
+    "les",
+    "se"
+   ]
+  },
+  "answers": [
+   "le"
+  ],
+  "explanation": "Jedna osoba → le."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Me gustan mucho cocinar."
+  },
+  "answers": [
+   "Me gusta mucho cocinar."
+  ],
+  "explanation": "Bezokolicznik → gusta."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Uwielbiamy podróżować."
+  },
+  "answers": [
+   "Nos encanta viajar.",
+   "A nosotros nos encanta viajar."
+  ],
+  "explanation": "encantar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Gustar, encantar, doler",
+  "lesson_slug": "gustar",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Boli mnie gardło."
+  },
+  "answers": [
+   "Me duele la garganta."
+  ],
+  "explanation": "doler."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "En mi calle ___ dos bares. (hay/está/están)"
+  },
+  "answers": [
+   "hay"
+  ],
+  "explanation": "Liczebnik → hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Dónde ___ mis gafas? (hay/está/están)"
+  },
+  "answers": [
+   "están"
+  ],
+  "explanation": "Konkretne, l.mn. → están."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "No ___ leche en casa. (hay/está)"
+  },
+  "answers": [
+   "hay"
+  ],
+  "explanation": "Brak czegoś → no hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "La playa ___ a diez minutos. (hay/está)"
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Konkretne miejsce → está."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ un restaurante muy bueno aquí. (hay/está)"
+  },
+  "answers": [
+   "hay"
+  ],
+  "explanation": "un → hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿___ un cajero por aquí?",
+   "options": [
+    "Hay",
+    "Está",
+    "Es"
+   ]
+  },
+  "answers": [
+   "Hay"
+  ],
+  "explanation": "Pytamy, czy jakiś istnieje."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "El hotel ___ cerca de la playa.",
+   "options": [
+    "hay",
+    "está",
+    "es"
+   ]
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Położenie konkretnego hotelu."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "En la clase ___ veinte estudiantes.",
+   "options": [
+    "hay",
+    "están",
+    "son"
+   ]
+  },
+  "answers": [
+   "hay"
+  ],
+  "explanation": "Liczebnik → hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Tus llaves ___ en la mesa.",
+   "options": [
+    "hay",
+    "está",
+    "están"
+   ]
+  },
+  "answers": [
+   "están"
+  ],
+  "explanation": "Konkretne, l.mn."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Hay la farmacia al lado del banco."
+  },
+  "answers": [
+   "La farmacia está al lado del banco."
+  ],
+  "explanation": "Rodzajnik określony → estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Czy jest tu w pobliżu apteka?"
+  },
+  "answers": [
+   "¿Hay una farmacia por aquí?",
+   "¿Hay una farmacia cerca?"
+  ],
+  "explanation": "hay + una."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Gdzie jest dworzec?"
+  },
+  "answers": [
+   "¿Dónde está la estación?"
+  ],
+  "explanation": "Konkretne miejsce → está."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "En el piso ___ una terraza. (hay/está)"
+  },
+  "answers": [
+   "hay"
+  ],
+  "explanation": "una → hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "El museo ___ cerrado hoy. (hay/está)"
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "Stan → está."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Dónde ___ los servicios?",
+   "options": [
+    "hay",
+    "están",
+    "son"
+   ]
+  },
+  "answers": [
+   "están"
+  ],
+  "explanation": "Konkretne, l.mn."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "En el parque están muchos niños."
+  },
+  "answers": [
+   "En el parque hay muchos niños."
+  ],
+  "explanation": "muchos → hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Nie ma chleba."
+  },
+  "answers": [
+   "No hay pan."
+  ],
+  "explanation": "no hay."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Hay czy está/están?",
+  "lesson_slug": "hay-estar",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "W moim mieście jest muzeum."
+  },
+  "answers": [
+   "En mi ciudad hay un museo."
+  ],
+  "explanation": "hay + un."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mañana (yo) ___ a visitar a mi abuela. (ir)"
+  },
+  "answers": [
+   "voy"
+  ],
+  "explanation": "yo → voy a."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Qué ___ a hacer tú esta noche? (ir)"
+  },
+  "answers": [
+   "vas"
+  ],
+  "explanation": "tú → vas a."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ a cenar en casa. (ir)"
+  },
+  "answers": [
+   "vamos"
+  ],
+  "explanation": "nosotros → vamos a."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ que estudiar mucho. (tener)"
+  },
+  "answers": [
+   "tengo"
+  ],
+  "explanation": "tener que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella ___ que trabajar el domingo. (tener)"
+  },
+  "answers": [
+   "tiene"
+  ],
+  "explanation": "tener → tiene."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ que llevar el pasaporte. (trzeba)"
+  },
+  "answers": [
+   "hay"
+  ],
+  "explanation": "Hay que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mira las nubes. ___ a llover.",
+   "options": [
+    "Va",
+    "Voy",
+    "Hay"
+   ]
+  },
+  "answers": [
+   "Va"
+  ],
+  "explanation": "3. os.: va a llover."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Para entrar ___ comprar entrada.",
+   "options": [
+    "hay que",
+    "tengo",
+    "va a"
+   ]
+  },
+  "answers": [
+   "hay que"
+  ],
+  "explanation": "Ogólna zasada."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mis amigos ___ a venir a las ocho.",
+   "options": [
+    "va",
+    "van",
+    "vamos"
+   ]
+  },
+  "answers": [
+   "van"
+  ],
+  "explanation": "ellos → van."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Voy viajar a Perú."
+  },
+  "answers": [
+   "Voy a viajar a Perú."
+  ],
+  "explanation": "Brak „a”."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Tengo trabajar mañana."
+  },
+  "answers": [
+   "Tengo que trabajar mañana."
+  ],
+  "explanation": "Brak „que”."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Jutro pójdę do kina."
+  },
+  "answers": [
+   "Mañana voy a ir al cine.",
+   "Mañana voy al cine."
+  ],
+  "explanation": "ir a + bezokolicznik."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Vosotros ___ a llegar tarde. (ir)"
+  },
+  "answers": [
+   "vais"
+  ],
+  "explanation": "vosotros → vais."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ que descansar. (tener)"
+  },
+  "answers": [
+   "tienes"
+  ],
+  "explanation": "tener → tienes."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "No ___ que pagar, es gratis.",
+   "options": [
+    "hay",
+    "tienes",
+    "Ambas son posibles"
+   ]
+  },
+  "answers": [
+   "Ambas son posibles"
+  ],
+  "explanation": "No hay que pagar (ogólnie) i No tienes que pagar (ty) – obie poprawne."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Hay que yo estudio."
+  },
+  "answers": [
+   "Tengo que estudiar."
+  ],
+  "explanation": "Dla konkretnej osoby → tener que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Muszę pracować."
+  },
+  "answers": [
+   "Tengo que trabajar."
+  ],
+  "explanation": "tener que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Ir a + bezokolicznik, tener que, hay que",
+  "lesson_slug": "ir-a-tener-que",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Co będziesz robić w weekend?"
+  },
+  "answers": [
+   "¿Qué vas a hacer el fin de semana?",
+   "¿Qué vas a hacer este fin de semana?"
+  ],
+  "explanation": "ir a + hacer."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo estoy ___ la cena. (preparar)"
+  },
+  "answers": [
+   "preparando"
+  ],
+  "explanation": "-ar → -ando."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú estás ___ mucho. (comer)"
+  },
+  "answers": [
+   "comiendo"
+  ],
+  "explanation": "-er → -iendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos están ___ un correo. (escribir)"
+  },
+  "answers": [
+   "escribiendo"
+  ],
+  "explanation": "-ir → -iendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ana ___ hablando por teléfono. (estar)"
+  },
+  "answers": [
+   "está"
+  ],
+  "explanation": "ella → está."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ viendo el partido. (estar)"
+  },
+  "answers": [
+   "estamos"
+  ],
+  "explanation": "nosotros → estamos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "El niño está ___. (dormir)"
+  },
+  "answers": [
+   "durmiendo"
+  ],
+  "explanation": "o→u: durmiendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Qué ___ haciendo ahora?",
+   "options": [
+    "estás",
+    "eres",
+    "tienes"
+   ]
+  },
+  "answers": [
+   "estás"
+  ],
+  "explanation": "estar + gerundio."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Estoy ___ un libro.",
+   "options": [
+    "leendo",
+    "leyendo",
+    "leído"
+   ]
+  },
+  "answers": [
+   "leyendo"
+  ],
+  "explanation": "leer → leyendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Ahora ___ en un proyecto nuevo.",
+   "options": [
+    "estoy trabajando",
+    "trabajo mañana",
+    "voy trabajando"
+   ]
+  },
+  "answers": [
+   "estoy trabajando"
+  ],
+  "explanation": "Czynność trwająca teraz/w tym okresie."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Estoy escribendo un mensaje."
+  },
+  "answers": [
+   "Estoy escribiendo un mensaje."
+  ],
+  "explanation": "-ir → -iendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Soy estudiando español."
+  },
+  "answers": [
+   "Estoy estudiando español."
+  ],
+  "explanation": "Tylko estar."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Pada deszcz."
+  },
+  "answers": [
+   "Está lloviendo."
+  ],
+  "explanation": "llover → lloviendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Vosotros estáis ___ mucho ruido. (hacer)"
+  },
+  "answers": [
+   "haciendo"
+  ],
+  "explanation": "hacer → haciendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella está ___ un café. (pedir)"
+  },
+  "answers": [
+   "pidiendo"
+  ],
+  "explanation": "e→i: pidiendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Los niños ___ en el jardín.",
+   "options": [
+    "están jugando",
+    "son jugando",
+    "están jugado"
+   ]
+  },
+  "answers": [
+   "están jugando"
+  ],
+  "explanation": "estar + -ando."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Estamos comendo paella."
+  },
+  "answers": [
+   "Estamos comiendo paella."
+  ],
+  "explanation": "-iendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Co robisz?"
+  },
+  "answers": [
+   "¿Qué estás haciendo?",
+   "¿Qué haces?"
+  ],
+  "explanation": "estar + haciendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Estar + gerundio – co się dzieje teraz",
+  "lesson_slug": "estar-gerundio",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Oglądamy film."
+  },
+  "answers": [
+   "Estamos viendo una película."
+  ],
+  "explanation": "ver → viendo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Hoy (yo) ___ trabajado mucho. (haber)"
+  },
+  "answers": [
+   "he"
+  ],
+  "explanation": "yo → he."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿___ estado en Madrid? (tú, haber)"
+  },
+  "answers": [
+   "has"
+  ],
+  "explanation": "tú → has."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Esta semana hemos ___ mucho. (estudiar)"
+  },
+  "answers": [
+   "estudiado"
+  ],
+  "explanation": "-ar → -ado."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella ha ___ un correo. (escribir)"
+  },
+  "answers": [
+   "escrito"
+  ],
+  "explanation": "escribir → escrito."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Qué has ___ hoy? (hacer)"
+  },
+  "answers": [
+   "hecho"
+  ],
+  "explanation": "hacer → hecho."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Todavía no he ___ la película. (ver)"
+  },
+  "answers": [
+   "visto"
+  ],
+  "explanation": "ver → visto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mis amigos han ___ de vacaciones. (volver)"
+  },
+  "answers": [
+   "vuelto"
+  ],
+  "explanation": "volver → vuelto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Esta mañana ___ al médico.",
+   "options": [
+    "he ido",
+    "fui",
+    "voy"
+   ]
+  },
+  "answers": [
+   "he ido"
+  ],
+  "explanation": "esta mañana → perfecto (w Hiszpanii)."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Alguna vez ___ sushi?",
+   "options": [
+    "has comido",
+    "comiste ayer",
+    "comes"
+   ]
+  },
+  "answers": [
+   "has comido"
+  ],
+  "explanation": "Doświadczenie → perfecto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Hemos visitados el museo."
+  },
+  "answers": [
+   "Hemos visitado el museo."
+  ],
+  "explanation": "Imiesłów bez odmiany."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "He abrido la ventana."
+  },
+  "answers": [
+   "He abierto la ventana."
+  ],
+  "explanation": "abrir → abierto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Już zjadłem."
+  },
+  "answers": [
+   "Ya he comido.",
+   "Yo ya he comido."
+  ],
+  "explanation": "ya + perfecto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Vosotros ___ llegado tarde. (haber)"
+  },
+  "answers": [
+   "habéis"
+  ],
+  "explanation": "vosotros → habéis."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Dónde has ___ el móvil? (poner)"
+  },
+  "answers": [
+   "puesto"
+  ],
+  "explanation": "poner → puesto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Nunca ___ en avión.",
+   "options": [
+    "he viajado",
+    "viajé ayer",
+    "viajo"
+   ]
+  },
+  "answers": [
+   "he viajado"
+  ],
+  "explanation": "nunca → perfecto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Ellos ha terminado."
+  },
+  "answers": [
+   "Ellos han terminado."
+  ],
+  "explanation": "ellos → han."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Nigdy nie byłem w Meksyku."
+  },
+  "answers": [
+   "Nunca he estado en México."
+  ],
+  "explanation": "nunca + he estado."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito perfecto – he comido",
+  "lesson_slug": "preterito-perfecto",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Co dziś robiłeś?"
+  },
+  "answers": [
+   "¿Qué has hecho hoy?"
+  ],
+  "explanation": "hacer → hecho."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ayer (yo) ___ con mi madre. (hablar)"
+  },
+  "answers": [
+   "hablé"
+  ],
+  "explanation": "-ar, yo → -é."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Tú ___ la película? (ver)"
+  },
+  "answers": [
+   "viste"
+  ],
+  "explanation": "ver → viste."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella ___ en Sevilla. (nacer)"
+  },
+  "answers": [
+   "nació"
+  ],
+  "explanation": "-er → -ió."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ en un restaurante. (cenar)"
+  },
+  "answers": [
+   "cenamos"
+  ],
+  "explanation": "nosotros → -amos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos ___ tarde. (llegar)"
+  },
+  "answers": [
+   "llegaron"
+  ],
+  "explanation": "-ar, ellos → -aron."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ las entradas. (comprar)"
+  },
+  "answers": [
+   "compré"
+  ],
+  "explanation": "-é."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "El año pasado ___ (yo) a nadar. (aprender)"
+  },
+  "answers": [
+   "aprendí"
+  ],
+  "explanation": "-er, yo → -í."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ con tarjeta. (pagar)"
+  },
+  "answers": [
+   "pagué"
+  ],
+  "explanation": "g → gu."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "La semana pasada ___ un libro.",
+   "options": [
+    "leí",
+    "he leído",
+    "leo"
+   ]
+  },
+  "answers": [
+   "leí"
+  ],
+  "explanation": "La semana pasada → indefinido."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mi abuelo ___ en un banco 30 años.",
+   "options": [
+    "trabajó",
+    "trabajo",
+    "ha trabajado hoy"
+   ]
+  },
+  "answers": [
+   "trabajó"
+  ],
+  "explanation": "Zamknięty okres."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Ayer he visto a Juan."
+  },
+  "answers": [
+   "Ayer vi a Juan."
+  ],
+  "explanation": "Ayer → indefinido."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Wczoraj pracowałem do późna."
+  },
+  "answers": [
+   "Ayer trabajé hasta tarde.",
+   "Ayer trabajé tarde."
+  ],
+  "explanation": "trabajar → trabajé."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Vosotros ___ mucho. (comer)"
+  },
+  "answers": [
+   "comisteis"
+  ],
+  "explanation": "-isteis."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Usted ___ la puerta. (abrir)"
+  },
+  "answers": [
+   "abrió"
+  ],
+  "explanation": "-ió."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Yo ___ el móvil en el taxi.",
+   "options": [
+    "olvidé",
+    "olvido",
+    "olvidó"
+   ]
+  },
+  "answers": [
+   "olvidé"
+  ],
+  "explanation": "yo → -é."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Ellos viviron en Roma."
+  },
+  "answers": [
+   "Ellos vivieron en Roma."
+  ],
+  "explanation": "-ieron."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Urodziłem się w Polsce."
+  },
+  "answers": [
+   "Nací en Polonia.",
+   "Yo nací en Polonia."
+  ],
+  "explanation": "nacer → nací."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki regularne",
+  "lesson_slug": "indefinido-regular",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "O której przyjechałeś?"
+  },
+  "answers": [
+   "¿A qué hora llegaste?"
+  ],
+  "explanation": "llegar → llegaste."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ayer (yo) ___ al cine. (ir)"
+  },
+  "answers": [
+   "fui"
+  ],
+  "explanation": "ir → fui."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Dónde ___ (tú) el sábado? (estar)"
+  },
+  "answers": [
+   "estuviste"
+  ],
+  "explanation": "estar → estuviste."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Nosotros ___ mucho trabajo. (tener)"
+  },
+  "answers": [
+   "tuvimos"
+  ],
+  "explanation": "tener → tuvimos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Qué ___ (tú) ayer? (hacer)"
+  },
+  "answers": [
+   "hiciste"
+  ],
+  "explanation": "hacer → hiciste."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ella no ___ venir. (poder)"
+  },
+  "answers": [
+   "pudo"
+  ],
+  "explanation": "poder → pudo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos me ___ la verdad. (decir)"
+  },
+  "answers": [
+   "dijeron"
+  ],
+  "explanation": "decir → dijeron."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "El concierto ___ genial. (ser)"
+  },
+  "answers": [
+   "fue"
+  ],
+  "explanation": "ser → fue."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mis primos ___ a casa. (venir)"
+  },
+  "answers": [
+   "vinieron"
+  ],
+  "explanation": "venir → vinieron."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "En julio ___ mucho calor.",
+   "options": [
+    "hizo",
+    "hació",
+    "hice"
+   ]
+  },
+  "answers": [
+   "hizo"
+  ],
+  "explanation": "hacer → hizo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Yo ___ las llaves en la mesa.",
+   "options": [
+    "puse",
+    "poní",
+    "pusé"
+   ]
+  },
+  "answers": [
+   "puse"
+  ],
+  "explanation": "poner → puse."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Ayer yo andé mucho."
+  },
+  "answers": [
+   "Ayer yo anduve mucho."
+  ],
+  "explanation": "andar → anduve."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "W zeszłym roku pojechaliśmy do Hiszpanii."
+  },
+  "answers": [
+   "El año pasado fuimos a España."
+  ],
+  "explanation": "ir → fuimos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ muy amable. (ser)"
+  },
+  "answers": [
+   "fuiste"
+  ],
+  "explanation": "ser → fuiste."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Yo ___ un regalo a mi madre. (dar)"
+  },
+  "answers": [
+   "di"
+  ],
+  "explanation": "dar → di."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Quién te lo ___?",
+   "options": [
+    "dijo",
+    "deció",
+    "dició"
+   ]
+  },
+  "answers": [
+   "dijo"
+  ],
+  "explanation": "decir → dijo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "No vinieron porque tenieron que trabajar."
+  },
+  "answers": [
+   "No vinieron porque tuvieron que trabajar."
+  ],
+  "explanation": "tener → tuvieron."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Wczoraj miałem egzamin."
+  },
+  "answers": [
+   "Ayer tuve un examen."
+  ],
+  "explanation": "tener → tuve."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito indefinido – czasowniki nieregularne",
+  "lesson_slug": "indefinido-irregular",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Co robiłeś w sobotę?"
+  },
+  "answers": [
+   "¿Qué hiciste el sábado?"
+  ],
+  "explanation": "hacer → hiciste."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "De pequeño (yo) ___ en Gdańsk. (vivir)"
+  },
+  "answers": [
+   "vivía"
+  ],
+  "explanation": "-ir → -ía."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mi abuelo ___ muy simpático. (ser)"
+  },
+  "answers": [
+   "era"
+  ],
+  "explanation": "ser → era."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Antes nosotros ___ al cine cada semana. (ir)"
+  },
+  "answers": [
+   "íbamos"
+  ],
+  "explanation": "ir → íbamos."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Cuando ___ niña, me gustaban los gatos. (ser)"
+  },
+  "answers": [
+   "era"
+  ],
+  "explanation": "ser → era."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ellos ___ mucho la tele. (ver)"
+  },
+  "answers": [
+   "veían"
+  ],
+  "explanation": "ver → veían."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ las nueve cuando llegué. (ser)"
+  },
+  "answers": [
+   "eran"
+  ],
+  "explanation": "Godzina → eran."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mientras yo ___, sonó el timbre. (cocinar)"
+  },
+  "answers": [
+   "cocinaba"
+  ],
+  "explanation": "Tło → -aba."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Cuando era pequeño, ___ en un pueblo.",
+   "options": [
+    "vivía",
+    "viví",
+    "he vivido"
+   ]
+  },
+  "answers": [
+   "vivía"
+  ],
+  "explanation": "Sytuacja trwająca w przeszłości."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Estaba en casa cuando ___ el teléfono.",
+   "options": [
+    "sonó",
+    "sonaba",
+    "suena"
+   ]
+  },
+  "answers": [
+   "sonó"
+  ],
+  "explanation": "Konkretne wydarzenie → indefinido."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "En el pueblo ___ una plaza muy bonita.",
+   "options": [
+    "había",
+    "hubo",
+    "hay"
+   ]
+  },
+  "answers": [
+   "había"
+  ],
+  "explanation": "Opis → había."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Antes yo jugué al tenis cada sábado."
+  },
+  "answers": [
+   "Antes yo jugaba al tenis cada sábado."
+  ],
+  "explanation": "Zwyczaj → imperfecto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Kiedy byłem dzieckiem, mieszkałem w Krakowie."
+  },
+  "answers": [
+   "Cuando era niño, vivía en Cracovia.",
+   "Cuando era pequeño, vivía en Cracovia."
+  ],
+  "explanation": "ser → era, vivir → vivía."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tú ___ mucho de niño. (leer)"
+  },
+  "answers": [
+   "leías"
+  ],
+  "explanation": "-er → -ías."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Hacía sol y ___ mucha gente en la playa. (haber)"
+  },
+  "answers": [
+   "había"
+  ],
+  "explanation": "hay → había."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Ayer ___ a la playa.",
+   "options": [
+    "fui",
+    "iba"
+   ]
+  },
+  "answers": [
+   "fui"
+  ],
+  "explanation": "Jedno konkretne wydarzenie."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Cuando tuve diez años, fui a Italia."
+  },
+  "answers": [
+   "Cuando tenía diez años, fui a Italia."
+  ],
+  "explanation": "Wiek → imperfecto."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Kiedyś dużo czytałem."
+  },
+  "answers": [
+   "Antes leía mucho."
+  ],
+  "explanation": "leer → leía."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Pretérito imperfecto – jak było kiedyś",
+  "lesson_slug": "imperfecto",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Było zimno."
+  },
+  "answers": [
+   "Hacía frío."
+  ],
+  "explanation": "hacer → hacía."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿El pan? Ya ___ he comprado."
+  },
+  "answers": [
+   "lo"
+  ],
+  "explanation": "el pan → lo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿La cerveza? ___ quiero fría."
+  },
+  "answers": [
+   "la"
+  ],
+  "explanation": "la cerveza → la."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Los deberes? No ___ he hecho."
+  },
+  "answers": [
+   "los"
+  ],
+  "explanation": "los deberes → los."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Las llaves? ___ tengo yo."
+  },
+  "answers": [
+   "las"
+  ],
+  "explanation": "las llaves → las."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mañana ___ escribo a ti."
+  },
+  "answers": [
+   "te"
+  ],
+  "explanation": "tobie → te."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ doy el libro a Juan."
+  },
+  "answers": [
+   "le"
+  ],
+  "explanation": "komu? Juanowi → le."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ explicamos el problema a ellos."
+  },
+  "answers": [
+   "les"
+  ],
+  "explanation": "komu? im → les."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿Conoces a mis padres? – No, no ___ conozco.",
+   "options": [
+    "los",
+    "les",
+    "las"
+   ]
+  },
+  "answers": [
+   "los"
+  ],
+  "explanation": "kogo? (l.mn. m.) → los."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Voy a ___ mañana. (llamar a Ana)",
+   "options": [
+    "llamarla",
+    "la llamar",
+    "llamarle"
+   ]
+  },
+  "answers": [
+   "llamarla"
+  ],
+  "explanation": "Zaimek na końcu bezokolicznika."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿El regalo? ___ di a mi hermana.",
+   "options": [
+    "Se lo",
+    "Le lo",
+    "Lo le"
+   ]
+  },
+  "answers": [
+   "Se lo"
+  ],
+  "explanation": "le + lo → se lo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Compro las flores y pongo las en la mesa."
+  },
+  "answers": [
+   "Compro las flores y las pongo en la mesa."
+  ],
+  "explanation": "Zaimek przed czasownikiem."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Nie wiem."
+  },
+  "answers": [
+   "No lo sé."
+  ],
+  "explanation": "lo = to."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Me ayudas? – Sí, ___ ayudo."
+  },
+  "answers": [
+   "te"
+  ],
+  "explanation": "ciebie → te."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Has visto la película? – Sí, ___ he visto."
+  },
+  "answers": [
+   "la"
+  ],
+  "explanation": "la película → la."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "___ he dicho la verdad a Marta.",
+   "options": [
+    "Le",
+    "La",
+    "Lo"
+   ]
+  },
+  "answers": [
+   "Le"
+  ],
+  "explanation": "komu? → le."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Le lo explico."
+  },
+  "answers": [
+   "Se lo explico."
+  ],
+  "explanation": "le lo → se lo."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Kocham cię."
+  },
+  "answers": [
+   "Te quiero."
+  ],
+  "explanation": "te + quiero."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "lesson_slug": "pronombres",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Zadzwonię do ciebie jutro."
+  },
+  "answers": [
+   "Te llamo mañana.",
+   "Mañana te llamo.",
+   "Te voy a llamar mañana.",
+   "Voy a llamarte mañana."
+  ],
+  "explanation": "te."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Este pastel es ___ mi abuela. (por/para)"
+  },
+  "answers": [
+   "para"
+  ],
+  "explanation": "Odbiorca."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Gracias ___ tu ayuda. (por/para)"
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Podziękowanie."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ahorro dinero ___ comprar un coche. (por/para)"
+  },
+  "answers": [
+   "para"
+  ],
+  "explanation": "Cel."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Me gusta pasear ___ la playa. (por/para)"
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Ruch po miejscu."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Lo compré ___ diez euros. (por/para)"
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Cena."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tengo clase ___ la tarde. (por/para)"
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Pora dnia."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "¿Este autobús va ___ el aeropuerto? (por/para)"
+  },
+  "answers": [
+   "para"
+  ],
+  "explanation": "Kierunek."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Te llamo ___ teléfono.",
+   "options": [
+    "por",
+    "para"
+   ]
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Środek komunikacji."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿___ qué estudias español? – Para viajar.",
+   "options": [
+    "Por",
+    "Para"
+   ]
+  },
+  "answers": [
+   "Para"
+  ],
+  "explanation": "Pytanie o cel – odpowiedź „para…”."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "No salimos ___ el frío.",
+   "options": [
+    "por",
+    "para"
+   ]
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Przyczyna."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Gracias para el regalo."
+  },
+  "answers": [
+   "Gracias por el regalo."
+  ],
+  "explanation": "gracias por."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "To jest dla ciebie."
+  },
+  "answers": [
+   "Esto es para ti.",
+   "Es para ti."
+  ],
+  "explanation": "para ti."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Necesito los documentos ___ mañana. (por/para)"
+  },
+  "answers": [
+   "para"
+  ],
+  "explanation": "Termin."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Viajamos ___ España en tren. (por/para)"
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "Po kraju (trasa)."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "¿___ qué no viniste? – Porque estaba enfermo.",
+   "options": [
+    "Por",
+    "Para"
+   ]
+  },
+  "answers": [
+   "Por"
+  ],
+  "explanation": "Dlaczego? → por qué."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Trabajo para la noche."
+  },
+  "answers": [
+   "Trabajo por la noche."
+  ],
+  "explanation": "Pora dnia → por."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Dziękuję za wszystko."
+  },
+  "answers": [
+   "Gracias por todo.",
+   "Muchas gracias por todo."
+  ],
+  "explanation": "por."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Por i para",
+  "lesson_slug": "por-para",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Uczę się hiszpańskiego, żeby podróżować."
+  },
+  "answers": [
+   "Estudio español para viajar."
+  ],
+  "explanation": "para + bezokolicznik."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mi coche es ___ rápido que el tuyo. (więcej)"
+  },
+  "answers": [
+   "más"
+  ],
+  "explanation": "więcej → más."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Ana es más alta ___ Pedro."
+  },
+  "answers": [
+   "que"
+  ],
+  "explanation": "más … que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Soy tan alto ___ mi padre."
+  },
+  "answers": [
+   "como"
+  ],
+  "explanation": "tan … como."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Este restaurante es ___ que el otro. (bueno)"
+  },
+  "answers": [
+   "mejor"
+  ],
+  "explanation": "bueno → mejor."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Hoy hace ___ tiempo que ayer. (malo)"
+  },
+  "answers": [
+   "peor"
+  ],
+  "explanation": "malo → peor."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Es la playa más bonita ___ la región."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "el más … de."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "No tengo ___ dinero como tú. (tyle)"
+  },
+  "answers": [
+   "tanto"
+  ],
+  "explanation": "tanto + dinero."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "El tren es ___ cómodo como el avión.",
+   "options": [
+    "tan",
+    "tanto",
+    "más"
+   ]
+  },
+  "answers": [
+   "tan"
+  ],
+  "explanation": "tan + przymiotnik + como."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Hay ___ cien personas en la sala.",
+   "options": [
+    "más de",
+    "más que",
+    "tan"
+   ]
+  },
+  "answers": [
+   "más de"
+  ],
+  "explanation": "Z liczbą → más de."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Mi hermano ___ vive en Londres.",
+   "options": [
+    "mayor",
+    "más grande",
+    "más viejo de"
+   ]
+  },
+  "answers": [
+   "mayor"
+  ],
+  "explanation": "starszy (brat) → mayor."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Mi casa es más grande como tu casa."
+  },
+  "answers": [
+   "Mi casa es más grande que tu casa."
+  ],
+  "explanation": "más … que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Madryt jest większy niż Kraków."
+  },
+  "answers": [
+   "Madrid es más grande que Cracovia."
+  ],
+  "explanation": "más … que."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Mi hermana es ___ que yo. (pequeño – wiek)"
+  },
+  "answers": [
+   "menor"
+  ],
+  "explanation": "młodsza → menor."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "Tengo ___ libros como tú. (tyle)"
+  },
+  "answers": [
+   "tantos"
+  ],
+  "explanation": "tantos + l.mn. m."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Es el restaurante ___ caro de la calle.",
+   "options": [
+    "más",
+    "tan",
+    "mejor"
+   ]
+  },
+  "answers": [
+   "más"
+  ],
+  "explanation": "Stopień najwyższy."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Esta película es más buena que la otra."
+  },
+  "answers": [
+   "Esta película es mejor que la otra."
+  ],
+  "explanation": "bueno → mejor."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Jestem tak zmęczony jak ty."
+  },
+  "answers": [
+   "Estoy tan cansado como tú.",
+   "Estoy tan cansada como tú."
+  ],
+  "explanation": "tan … como tú."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Porównania: más… que, tan… como, el más",
+  "lesson_slug": "comparativos",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "To najlepsza restauracja w mieście."
+  },
+  "answers": [
+   "Es el mejor restaurante de la ciudad."
+  ],
+  "explanation": "el mejor … de."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ la ventana, por favor. (abrir, tú)"
+  },
+  "answers": [
+   "abre"
+  ],
+  "explanation": "tú → abre."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ más despacio. (hablar, tú)"
+  },
+  "answers": [
+   "habla"
+  ],
+  "explanation": "tú → habla."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ aquí ahora mismo. (venir, tú)"
+  },
+  "answers": [
+   "ven"
+  ],
+  "explanation": "venir → ven."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ la mesa. (poner, tú)"
+  },
+  "answers": [
+   "pon"
+  ],
+  "explanation": "poner → pon."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ los deberes. (hacer, tú)"
+  },
+  "answers": [
+   "haz"
+  ],
+  "explanation": "hacer → haz."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ todo recto. (seguir, usted)"
+  },
+  "answers": [
+   "siga"
+  ],
+  "explanation": "usted: sigo → siga."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 6,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ a la derecha. (girar, usted)"
+  },
+  "answers": [
+   "gire"
+  ],
+  "explanation": "-ar → -e."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 7,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Perdone, ___ un momento, por favor.",
+   "options": [
+    "espere",
+    "espera",
+    "esperar"
+   ]
+  },
+  "answers": [
+   "espere"
+  ],
+  "explanation": "usted → espere."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 8,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "___ la verdad. (tú)",
+   "options": [
+    "Dime",
+    "Me di",
+    "Dices"
+   ]
+  },
+  "answers": [
+   "Dime"
+  ],
+  "explanation": "di + me."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 9,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "Pasa y ___.",
+   "options": [
+    "siéntate",
+    "te sienta",
+    "sentarte"
+   ]
+  },
+  "answers": [
+   "siéntate"
+  ],
+  "explanation": "Zaimek na końcu, akcent."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 10,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Viene aquí, por favor."
+  },
+  "answers": [
+   "Ven aquí, por favor."
+  ],
+  "explanation": "venir → ven."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 11,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Zadzwoń do mnie później."
+  },
+  "answers": [
+   "Llámame luego.",
+   "Llámame más tarde.",
+   "Llámame después."
+  ],
+  "explanation": "llamar → llama + me."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 100,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ esto, es muy interesante. (mirar, tú)"
+  },
+  "answers": [
+   "mira"
+  ],
+  "explanation": "tú → mira."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 101,
+  "distractor_notes": null,
+  "task_type": "gap",
+  "instruction": "Uzupełnij lukę poprawną formą.",
+  "prompt": {
+   "question": "___ este formulario. (rellenar, usted)"
+  },
+  "answers": [
+   "rellene"
+  ],
+  "explanation": "usted: -ar → -e."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 102,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz poprawną odpowiedź.",
+  "prompt": {
+   "question": "___ el pasaporte, por favor. (usted)",
+   "options": [
+    "Enseñe",
+    "Enseña",
+    "Enseñar"
+   ]
+  },
+  "answers": [
+   "Enseñe"
+  ],
+  "explanation": "usted."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 103,
+  "distractor_notes": null,
+  "task_type": "error",
+  "instruction": "Zdanie zawiera błąd. Wpisz poprawne zdanie.",
+  "prompt": {
+   "question": "Haces los deberes ahora."
+  },
+  "answers": [
+   "Haz los deberes ahora."
+  ],
+  "explanation": "Rozkaz: haz."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 104,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Mów wolniej, proszę."
+  },
+  "answers": [
+   "Habla más despacio, por favor."
+  ],
+  "explanation": "hablar → habla."
+ },
+ {
+  "module": "grammar",
+  "level": "A2",
+  "topic": "Imperativo – tryb rozkazujący (tú, usted)",
+  "lesson_slug": "imperativo",
+  "position": 105,
+  "distractor_notes": null,
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański, używając struktury z lekcji.",
+  "prompt": {
+   "question": "Proszę skręcić w lewo. (usted)"
+  },
+  "answers": [
+   "Gire a la izquierda.",
+   "Gire a la izquierda, por favor."
+  ],
+  "explanation": "usted → gire."
+ }
+]

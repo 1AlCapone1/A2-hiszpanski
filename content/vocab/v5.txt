@@ -1,0 +1,34 @@
+# zwroty i łączniki
+¿cuánto cuesta?|fx|expresiones|zwrot|A1|ile kosztuje?|*¿Cuánto cuesta* el billete?|Ile kosztuje bilet?|¿cuánto es?|||L.mn.: ¿cuánto cuestan?
+¿me pone…?|fx|expresiones|zwrot|A2|poproszę… (w sklepie, barze)|*¿Me pone* un café con leche?|Poproszę kawę z mlekiem.||||Bardzo typowe w Hiszpanii przy zamawianiu.
+¿dónde está…?|fx|expresiones|zwrot|A1|gdzie jest…?|Perdone, *¿dónde está* la estación?|Przepraszam, gdzie jest dworzec?||||
+no pasa nada|fx|expresiones|zwrot|A2|nic się nie stało|—Perdón. —*No pasa nada*.|— Przepraszam. — Nic się nie stało.||no te preocupes||
+¡qué pena!|fx|expresiones|zwrot|A2|jaka szkoda!|No puedes venir? *¡Qué pena!*|Nie możesz przyjść? Jaka szkoda!||¡qué lástima!||
+¡vale!|fx|expresiones|wykrzyknik|A1|OK, w porządku|—¿Quedamos a las seis? —*¡Vale!*|— Spotykamy się o szóstej? — OK!||de acuerdo||Bardzo typowe w Hiszpanii.
+de acuerdo|fx|expresiones|zwrot|A2|zgoda, zgadzam się|Estoy *de acuerdo* contigo.|Zgadzam się z tobą.|estar de acuerdo con|||
+¿qué te pasa?|fx|expresiones|zwrot|A2|co ci jest?|Estás muy serio. *¿Qué te pasa?*|Jesteś bardzo poważny. Co ci jest?||||
+me da igual|fx|expresiones|zwrot|A2|wszystko mi jedno|¿Pizza o pasta? *Me da igual*.|Pizza czy makaron? Wszystko mi jedno.||||
+¡qué bien!|fx|expresiones|zwrot|A1|świetnie!, jak dobrze!|¿Has aprobado? *¡Qué bien!*|Zdałeś? Świetnie!||||
+¿puedes repetir?|fx|expresiones|zwrot|A1|możesz powtórzyć?|Perdona, *¿puedes repetir*, por favor?|Przepraszam, możesz powtórzyć?|más despacio, por favor|||
+¿cómo se dice…?|fx|expresiones|zwrot|A1|jak się mówi…?|*¿Cómo se dice* „krzesło” en español?|Jak się mówi „krzesło” po hiszpańsku?||||
+tener que|co|expresiones|zwrot|A1|musieć|*Tengo que* estudiar esta tarde.|Muszę się dziś po południu pouczyć.||||Tener que + bezokolicznik (obowiązek osobisty).
+hay que|co|expresiones|zwrot|A2|trzeba|*Hay que* llevar el pasaporte.|Trzeba mieć paszport.||||Forma bezosobowa – bez podmiotu.
+ir a + bezokolicznik|co|expresiones|zwrot|A1|zamierzać, mieć zamiar (przyszłość)|*Voy a* estudiar en Madrid.|Będę studiować w Madrycie.||||Voy a + bezokol. = najprostszy sposób mówienia o przyszłości.
+acabar de|co|expresiones|zwrot|A2|właśnie (coś) zrobić|*Acabo de* llegar a casa.|Właśnie wróciłem do domu.||||Acabar de + bezokolicznik.
+volver a|co|expresiones|zwrot|A2|(zrobić) ponownie|Mañana *vuelvo a* llamar.|Jutro zadzwonię jeszcze raz.||||Volver a + bezokolicznik.
+y|ln|conectores|spójnik|A1|i|Tengo un perro *y* un gato.|Mam psa i kota.||||Przed i-/hi- zmienia się na e: padre e hijo.
+pero|ln|conectores|spójnik|A1|ale|Es caro, *pero* es muy bueno.|Jest drogie, ale bardzo dobre.||||
+o|ln|conectores|spójnik|A1|lub, albo|¿Café *o* té?|Kawa czy herbata?||||Przed o-/ho- zmienia się na u: siete u ocho.
+porque|ln|conectores|spójnik|A1|ponieważ, bo|No voy *porque* estoy cansado.|Nie idę, bo jestem zmęczony.||||¿Por qué? = dlaczego? (osobno, z akcentem).
+también|ln|conectores|przysłówek|A1|też, także|Yo *también* soy de Polonia.|Ja też jestem z Polski.|||tampoco|W przeczeniach: tampoco (Yo tampoco = ja też nie).
+tampoco|ln|conectores|przysłówek|A2|też nie|—No me gusta el café. —A mí *tampoco*.|— Nie lubię kawy. — Ja też nie.|||también|
+entonces|ln|conectores|przysłówek|A2|więc, w takim razie; wtedy|*Entonces*, ¿quedamos mañana?|To co, spotykamy się jutro?||pues||
+primero|ln|conectores|przysłówek|A1|najpierw|*Primero* me ducho y luego desayuno.|Najpierw biorę prysznic, a potem jem śniadanie.||||
+luego|ln|conectores|przysłówek|A1|potem|Estudio y *luego* salgo con amigos.|Uczę się, a potem wychodzę z przyjaciółmi.||después||Hasta luego = do zobaczenia.
+al final|ln|conectores|zwrot|A2|na końcu, w końcu|*Al final* no fuimos a la playa.|W końcu nie poszliśmy na plażę.||||
+por eso|ln|conectores|zwrot|A2|dlatego|Estaba cansado, *por eso* me acosté pronto.|Byłem zmęczony, dlatego wcześnie się położyłem.||||
+sin embargo|ln|conectores|zwrot|A2|jednak|Es un buen trabajo; *sin embargo*, el sueldo es bajo.|To dobra praca; jednak pensja jest niska.||pero||Bardziej formalne niż pero.
+cuando|ln|conectores|spójnik|A1|kiedy (gdy)|*Cuando* llueve, me quedo en casa.|Kiedy pada, zostaję w domu.||||W pytaniu: ¿cuándo? (z akcentem).
+si|ln|conectores|spójnik|A2|jeśli, jeżeli|*Si* tengo tiempo, te llamo.|Jeśli będę miał czas, zadzwonię.||||Sí (z akcentem) = tak.
+además|ln|conectores|przysłówek|A2|poza tym, ponadto|El piso es barato y, *además*, está en el centro.|Mieszkanie jest tanie, a poza tym w centrum.||||
+mientras|ln|conectores|spójnik|A2|podczas gdy|Escucho música *mientras* cocino.|Słucham muzyki, kiedy gotuję.||||

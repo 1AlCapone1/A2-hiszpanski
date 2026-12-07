@@ -1,0 +1,104 @@
+# term|kind|category|pos|level|pl|example|example_pl|collocations|synonyms|antonyms|note
+hola|fx|saludos|wykrzyknik|A1|cześć, dzień dobry|*Hola*, ¿qué tal?|Cześć, co słychać?|hola a todos|||Uniwersalne powitanie o każdej porze dnia.
+buenos días|fx|saludos|zwrot|A1|dzień dobry (rano)|*Buenos días*, ¿un café, por favor?|Dzień dobry, poproszę kawę.||||Do ok. 13–14. Potem: buenas tardes.
+buenas tardes|fx|saludos|zwrot|A1|dzień dobry (po południu)|*Buenas tardes*, ¿tienen mesa para dos?|Dzień dobry, czy mają państwo stolik dla dwóch osób?||||W Hiszpanii od obiadu (ok. 14) do zmroku.
+buenas noches|fx|saludos|zwrot|A1|dobry wieczór; dobranoc|*Buenas noches*, hasta mañana.|Dobranoc, do jutra.||||Służy i na powitanie wieczorem, i na pożegnanie.
+adiós|fx|saludos|wykrzyknik|A1|do widzenia, cześć|*Adiós*, ¡que vaya bien!|Do widzenia, wszystkiego dobrego!|||hola|
+hasta luego|fx|saludos|zwrot|A1|do zobaczenia, na razie|Me voy a casa. ¡*Hasta luego*!|Idę do domu. Na razie!||hasta pronto||Bardzo częste w sklepach, nawet gdy nie zobaczymy się później.
+por favor|fx|saludos|zwrot|A1|proszę (prosząc o coś)|Un agua, *por favor*.|Poproszę wodę.||||
+gracias|fx|saludos|wykrzyknik|A1|dziękuję|Muchas *gracias* por la ayuda.|Bardzo dziękuję za pomoc.|muchas gracias;gracias por|||Gracias por + rzeczownik/bezokolicznik.
+de nada|fx|saludos|zwrot|A1|nie ma za co|—Gracias. —*De nada*.|— Dziękuję. — Nie ma za co.||no hay de qué||
+perdón|fx|saludos|wykrzyknik|A1|przepraszam (za coś)|*Perdón*, no te he visto.|Przepraszam, nie widziałem cię.||lo siento||Perdón / perdona – gdy kogoś potrącimy lub przerywamy.
+lo siento|fx|saludos|zwrot|A1|przykro mi, przepraszam|*Lo siento*, no puedo ir.|Przykro mi, nie mogę iść.|lo siento mucho|||Mocniejsze niż perdón – wyraża żal.
+¿qué tal?|fx|saludos|zwrot|A1|co słychać?, jak się masz?|Hola, Marta, *¿qué tal?*|Cześć, Marta, co słychać?|¿qué tal el viaje?|¿cómo estás?||¿Qué tal + rzeczownik? = Jak było/jak minął…? (¿Qué tal el examen?)
+encantado|w|saludos|przymiotnik|A1|miło mi (poznać)|—Soy Lucía. —*Encantado*.|— Jestem Lucía. — Miło mi.||mucho gusto||Kobieta mówi: encantada.
+llamarse|w|saludos|czasownik|A1|nazywać się|¿Cómo *te llamas*?|Jak się nazywasz?|me llamo|||Czasownik zwrotny: me llamo, te llamas, se llama…
+bienvenido|w|saludos|przymiotnik|A2|witaj, witamy|¡*Bienvenidos* a Madrid!|Witamy w Madrycie!|dar la bienvenida|||Odmienia się: bienvenido/a/os/as.
+la persona|w|personas|rzeczownik|A1|osoba|Es una *persona* muy amable.|To bardzo miła osoba.|mucha gente;una persona mayor|||Zawsze rodzaju żeńskiego, także o mężczyźnie.
+la gente|w|personas|rzeczownik|A1|ludzie|Hay mucha *gente* en la playa.|Na plaży jest dużo ludzi.|mucha gente;la gente joven|||Liczba pojedyncza! La gente es… (nie: son).
+el hombre|w|personas|rzeczownik|A1|mężczyzna|Ese *hombre* es mi profesor.|Ten mężczyzna to mój nauczyciel.||el señor|la mujer|
+la mujer|w|personas|rzeczownik|A1|kobieta; żona|La *mujer* de Pablo es médica.|Żona Pabla jest lekarką.|mi mujer||el hombre|Mi mujer = moja żona.
+el niño|w|personas|rzeczownik|A1|dziecko, chłopiec|El *niño* juega en el parque.|Chłopiec bawi się w parku.|de niño||el adulto|La niña = dziewczynka; los niños = dzieci.
+el chico|w|personas|rzeczownik|A1|chłopak|Ese *chico* es muy simpático.|Ten chłopak jest bardzo sympatyczny.||el muchacho||La chica = dziewczyna.
+el amigo|w|personas|rzeczownik|A1|przyjaciel, kolega|Voy al cine con un *amigo*.|Idę do kina z kolegą.|mi mejor amigo|el compañero|el enemigo|La amiga – przyjaciółka.
+el compañero|w|personas|rzeczownik|A2|kolega (z pracy, klasy), współlokator|Mi *compañero* de piso es de Sevilla.|Mój współlokator jest z Sewilli.|compañero de trabajo;compañero de clase;compañero de piso|||
+el vecino|w|personas|rzeczownik|A2|sąsiad|Nuestros *vecinos* son muy ruidosos.|Nasi sąsiedzi są bardzo hałaśliwi.||||
+la familia|w|personas|rzeczownik|A1|rodzina|Mi *familia* vive en Valencia.|Moja rodzina mieszka w Walencji.|familia numerosa|||
+los padres|w|personas|rzeczownik|A1|rodzice|Mis *padres* trabajan en un hotel.|Moi rodzice pracują w hotelu.||||Uwaga: los parientes = krewni (nie rodzice).
+el padre|w|personas|rzeczownik|A1|ojciec|Mi *padre* cocina muy bien.|Mój tata bardzo dobrze gotuje.||papá|la madre|
+la madre|w|personas|rzeczownik|A1|matka|Mi *madre* es profesora.|Moja mama jest nauczycielką.||mamá|el padre|
+el hermano|w|personas|rzeczownik|A1|brat|Tengo un *hermano* mayor.|Mam starszego brata.|hermano mayor;hermano pequeño|||La hermana = siostra; los hermanos = rodzeństwo.
+la hermana|w|personas|rzeczownik|A1|siostra|Mi *hermana* estudia Medicina.|Moja siostra studiuje medycynę.||||
+el hijo|w|personas|rzeczownik|A1|syn|Su *hijo* tiene diez años.|Jej syn ma dziesięć lat.|hijo único|||Los hijos = dzieci (czyjeś).
+la hija|w|personas|rzeczownik|A1|córka|Tienen una *hija* de tres años.|Mają trzyletnią córkę.||||
+el abuelo|w|personas|rzeczownik|A1|dziadek|Mi *abuelo* tiene ochenta años.|Mój dziadek ma osiemdziesiąt lat.||||Los abuelos = dziadkowie.
+la abuela|w|personas|rzeczownik|A1|babcia|Los domingos comemos en casa de la *abuela*.|W niedziele jemy obiad u babci.||||
+el tío|w|personas|rzeczownik|A2|wujek|Mi *tío* vive en Argentina.|Mój wujek mieszka w Argentynie.||||Potocznie (Hiszpania): tío = koleś.
+la tía|w|personas|rzeczownik|A2|ciocia|Mi *tía* trabaja en un banco.|Moja ciocia pracuje w banku.||||
+el primo|w|personas|rzeczownik|A2|kuzyn|Mis *primos* vienen en verano.|Moi kuzyni przyjeżdżają latem.||||La prima = kuzynka.
+el sobrino|w|personas|rzeczownik|A2|bratanek, siostrzeniec|Mi *sobrino* tiene cinco años.|Mój siostrzeniec ma pięć lat.||||
+el marido|w|personas|rzeczownik|A2|mąż|Su *marido* es italiano.|Jej mąż jest Włochem.||el esposo|la mujer|
+el novio|w|personas|rzeczownik|A2|chłopak (partner); narzeczony|Mi hermana vive con su *novio*.|Moja siostra mieszka ze swoim chłopakiem.||||La novia = dziewczyna; panna młoda.
+la pareja|w|personas|rzeczownik|A2|partner, para|Viven en *pareja* desde hace años.|Żyją razem od lat.|mi pareja;en pareja|||
+casado|w|personas|przymiotnik|A1|żonaty, zamężna|Mi hermano está *casado*.|Mój brat jest żonaty.|estar casado con||soltero|Z estar: estoy casado/a.
+soltero|w|personas|przymiotnik|A2|kawaler, panna, wolny|Todavía estoy *soltero*.|Wciąż jestem singlem.||casado||
+mayor|w|personas|przymiotnik|A1|starszy; w podeszłym wieku|Mi hermana *mayor* vive en Londres.|Moja starsza siostra mieszka w Londynie.|hermano mayor;personas mayores||pequeño;menor|Una persona mayor = osoba starsza (grzeczniej niż viejo).
+joven|w|personas|przymiotnik|A1|młody|Mi profesora es muy *joven*.|Moja nauczycielka jest bardzo młoda.|los jóvenes||mayor;viejo|L. mn.: jóvenes (z akcentem).
+nacer|w|personas|czasownik|A2|urodzić się|*Nací* en Cracovia en 2004.|Urodziłem się w Krakowie w 2004 r.|nacer en|||Nieregularny: nazco (teraźn.). Pretérito: nací, naciste, nació.
+el cumpleaños|w|personas|rzeczownik|A1|urodziny|Mañana es mi *cumpleaños*.|Jutro są moje urodziny.|feliz cumpleaños;fiesta de cumpleaños|||Ta sama forma w l.p. i l.mn.
+la cabeza|w|cuerpo|rzeczownik|A1|głowa|Me duele la *cabeza*.|Boli mnie głowa.|dolor de cabeza|||
+el pelo|w|cuerpo|rzeczownik|A1|włosy|Tiene el *pelo* largo y rubio.|Ma długie blond włosy.|pelo corto;pelo rizado|el cabello||W l.p.: el pelo = włosy.
+los ojos|w|cuerpo|rzeczownik|A1|oczy|Tiene los *ojos* azules.|Ma niebieskie oczy.|ojos verdes|||El ojo = oko.
+la nariz|w|cuerpo|rzeczownik|A1|nos|Tengo la *nariz* roja por el frío.|Mam czerwony nos od zimna.||||L. mn.: narices.
+la boca|w|cuerpo|rzeczownik|A1|usta|Abre la *boca*, por favor.|Proszę otworzyć usta.||||
+el diente|w|cuerpo|rzeczownik|A2|ząb|Me lavo los *dientes* tres veces al día.|Myję zęby trzy razy dziennie.|lavarse los dientes;dolor de muelas|||Ząb trzonowy: la muela.
+la oreja|w|cuerpo|rzeczownik|A2|ucho (zewnętrzne)|Lleva un pendiente en la *oreja*.|Ma kolczyk w uchu.||||Ucho wewnętrzne / słuch: el oído.
+la mano|w|cuerpo|rzeczownik|A1|ręka, dłoń|Lávate las *manos* antes de comer.|Umyj ręce przed jedzeniem.|de segunda mano;dar la mano|||Uwaga: LA mano (rodzaj żeński, choć kończy się na -o).
+el brazo|w|cuerpo|rzeczownik|A2|ramię, ręka (cała)|Me he roto el *brazo*.|Złamałem rękę.||||
+la pierna|w|cuerpo|rzeczownik|A2|noga|Me duelen las *piernas* después de correr.|Po bieganiu bolą mnie nogi.||||
+el pie|w|cuerpo|rzeczownik|A1|stopa|Voy al trabajo a *pie*.|Chodzę do pracy pieszo.|a pie;el dedo del pie|||A pie = pieszo.
+la espalda|w|cuerpo|rzeczownik|A2|plecy|Tengo dolor de *espalda*.|Bolą mnie plecy.|dolor de espalda|||
+el estómago|w|cuerpo|rzeczownik|A2|żołądek, brzuch|Me duele el *estómago*.|Boli mnie brzuch.|dolor de estómago|la barriga||
+la garganta|w|cuerpo|rzeczownik|A2|gardło|Tengo dolor de *garganta*.|Boli mnie gardło.|dolor de garganta|||
+doler|w|cuerpo|czasownik|A2|boleć|Me *duele* la cabeza.|Boli mnie głowa.|me duele;me duelen|||Jak gustar: me duele + l.p., me duelen + l.mn. Odmiana o→ue.
+enfermo|w|cuerpo|przymiotnik|A1|chory|Hoy no voy a clase porque estoy *enfermo*.|Dziś nie idę na zajęcia, bo jestem chory.|ponerse enfermo|malo|sano|Z estar: estoy enfermo/a.
+el médico|w|cuerpo|rzeczownik|A1|lekarz|Tengo que ir al *médico*.|Muszę iść do lekarza.|ir al médico|el doctor||La médica = lekarka.
+la farmacia|w|cuerpo|rzeczownik|A1|apteka|La *farmacia* está al lado del banco.|Apteka jest obok banku.|farmacia de guardia|||
+la fiebre|w|cuerpo|rzeczownik|A2|gorączka|El niño tiene *fiebre*.|Dziecko ma gorączkę.|tener fiebre|||
+el resfriado|w|cuerpo|rzeczownik|A2|przeziębienie|Tengo un *resfriado* fuerte.|Jestem mocno przeziębiony.|estar resfriado|el catarro||
+la gripe|w|cuerpo|rzeczownik|A2|grypa|Estuvo una semana en cama con *gripe*.|Leżał tydzień w łóżku z grypą.|tener gripe|||
+la pastilla|w|cuerpo|rzeczownik|A2|tabletka|Tómate una *pastilla* para el dolor.|Weź tabletkę przeciwbólową.|tomar una pastilla|el comprimido||
+cansado|w|cuerpo|przymiotnik|A1|zmęczony|Estoy muy *cansado* después del viaje.|Jestem bardzo zmęczony po podróży.|||descansado|Z estar. Ser cansado = być męczącym.
+la cita|w|cuerpo|rzeczownik|A2|wizyta (umówiona), randka|Tengo *cita* con el dentista a las cinco.|Mam wizytę u dentysty o piątej.|pedir cita;tener una cita|||Pedir cita = umówić się (na wizytę).
+la salud|w|cuerpo|rzeczownik|A2|zdrowie|Hacer deporte es bueno para la *salud*.|Uprawianie sportu jest dobre dla zdrowia.|¡salud!;buena salud|||¡Salud! = na zdrowie (toast i po kichnięciu).
+la casa|w|casa|rzeczownik|A1|dom|Vivo en una *casa* con jardín.|Mieszkam w domu z ogrodem.|en casa;ir a casa|el hogar||Estar en casa = być w domu; ir a casa = iść do domu (bez rodzajnika).
+el piso|w|casa|rzeczownik|A1|mieszkanie; piętro|Alquilo un *piso* en el centro.|Wynajmuję mieszkanie w centrum.|compartir piso;primer piso|el apartamento||W Hiszpanii piso = mieszkanie; w Ameryce Łacińskiej częściej departamento.
+la habitación|w|casa|rzeczownik|A1|pokój; sypialnia|Mi *habitación* es pequeña pero tiene luz.|Mój pokój jest mały, ale jasny.|habitación doble|el cuarto||
+el dormitorio|w|casa|rzeczownik|A2|sypialnia|El piso tiene dos *dormitorios*.|Mieszkanie ma dwie sypialnie.||la habitación||
+la cocina|w|casa|rzeczownik|A1|kuchnia|Desayunamos en la *cocina*.|Jemy śniadanie w kuchni.|cocina española|||Także: sztuka kulinarna (la cocina mexicana).
+el baño|w|casa|rzeczownik|A1|łazienka; toaleta|¿Dónde está el *baño*?|Gdzie jest łazienka?|cuarto de baño|el servicio;el aseo||W lokalu: ¿Dónde están los servicios / los aseos?
+el salón|w|casa|rzeczownik|A2|salon, pokój dzienny|Vemos la tele en el *salón*.|Oglądamy telewizję w salonie.||la sala de estar||
+la terraza|w|casa|rzeczownik|A2|taras; ogródek (kawiarni)|Cenamos en la *terraza* en verano.|Latem jemy kolację na tarasie.||||
+el jardín|w|casa|rzeczownik|A2|ogród|Los niños juegan en el *jardín*.|Dzieci bawią się w ogrodzie.||||
+la puerta|w|casa|rzeczownik|A1|drzwi|Cierra la *puerta*, por favor.|Zamknij drzwi, proszę.|abrir la puerta;cerrar la puerta|||
+la ventana|w|casa|rzeczownik|A1|okno|Abre la *ventana*, hace calor.|Otwórz okno, jest gorąco.||||
+la mesa|w|casa|rzeczownik|A1|stół|La comida está en la *mesa*.|Jedzenie jest na stole.|poner la mesa;mesa para dos|||Poner la mesa = nakryć do stołu.
+la silla|w|casa|rzeczownik|A1|krzesło|Hay cuatro *sillas* en la cocina.|W kuchni są cztery krzesła.||||
+la cama|w|casa|rzeczownik|A1|łóżko|Me voy a la *cama* a las once.|Idę do łóżka o jedenastej.|hacer la cama;estar en la cama|||Hacer la cama = posłać łóżko.
+el sofá|w|casa|rzeczownik|A1|kanapa|Me gusta leer en el *sofá*.|Lubię czytać na kanapie.||||
+el armario|w|casa|rzeczownik|A2|szafa|La ropa está en el *armario*.|Ubrania są w szafie.||||
+la estantería|w|casa|rzeczownik|A2|regał, półki|Los libros están en la *estantería*.|Książki są na regale.||||
+la lámpara|w|casa|rzeczownik|A2|lampa|Hay una *lámpara* al lado de la cama.|Obok łóżka jest lampa.||||
+la nevera|w|casa|rzeczownik|A2|lodówka|La leche está en la *nevera*.|Mleko jest w lodówce.||el frigorífico||W Ameryce Łacińskiej: el refrigerador.
+la lavadora|w|casa|rzeczownik|A2|pralka|Pongo la *lavadora* los sábados.|W soboty nastawiam pranie.|poner la lavadora|||
+la llave|w|casa|rzeczownik|A2|klucz|No encuentro las *llaves* de casa.|Nie mogę znaleźć kluczy do domu.|las llaves de casa|||
+el alquiler|w|casa|rzeczownik|A2|czynsz; wynajem|El *alquiler* es de 600 euros al mes.|Czynsz wynosi 600 euro miesięcznie.|pagar el alquiler;piso de alquiler|||
+alquilar|w|casa|czasownik|A2|wynajmować|Queremos *alquilar* un piso cerca de la playa.|Chcemy wynająć mieszkanie blisko plaży.|alquilar un coche|||
+la planta|w|casa|rzeczownik|A2|piętro; roślina|Vivo en la tercera *planta*.|Mieszkam na trzecim piętrze.|planta baja|el piso||Planta baja = parter.
+el ascensor|w|casa|rzeczownik|A2|winda|El edificio no tiene *ascensor*.|Budynek nie ma windy.||||
+la calefacción|w|casa|rzeczownik|A2|ogrzewanie|En invierno ponemos la *calefacción*.|Zimą włączamy ogrzewanie.|poner la calefacción||el aire acondicionado|
+limpiar|w|casa|czasownik|A1|sprzątać, czyścić|Los sábados *limpiamos* la casa.|W soboty sprzątamy dom.|limpiar la cocina|||
+ordenar|w|casa|czasownik|A2|porządkować|Tienes que *ordenar* tu habitación.|Musisz posprzątać swój pokój.||recoger||
+la basura|w|casa|rzeczownik|A2|śmieci|¿Puedes sacar la *basura*?|Możesz wynieść śmieci?|sacar la basura|||
+el barrio|w|casa|rzeczownik|A2|dzielnica, okolica|Mi *barrio* es tranquilo y tiene muchos bares.|Moja dzielnica jest spokojna i ma dużo barów.||||
+mudarse|w|casa|czasownik|A2|przeprowadzić się|Nos *mudamos* a Barcelona el año pasado.|W zeszłym roku przeprowadziliśmy się do Barcelony.|mudarse de casa;mudarse a|||Zwrotny: me mudo, te mudas…

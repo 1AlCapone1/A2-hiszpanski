@@ -1,0 +1,314 @@
+[
+ {
+  "type": "email",
+  "title": "E-mail do znajomego",
+  "content": {
+   "requirements": "Krótki, nieformalny e-mail (60–100 słów) do kolegi lub koleżanki: opowiadasz o czymś, pytasz, proponujesz. Ocena w aplikacji to samoocena według tych kryteriów.",
+   "structure": [
+    {
+     "part": "Powitanie",
+     "content": "¡Hola, Ana! / Querido Pablo:"
+    },
+    {
+     "part": "Wstęp",
+     "content": "Zapytaj, co słychać, napisz, dlaczego piszesz."
+    },
+    {
+     "part": "Główna część",
+     "content": "Informacje, opowieść, pytania – 2–3 krótkie akapity."
+    },
+    {
+     "part": "Zakończenie",
+     "content": "Prośba o odpowiedź + pożegnanie: Un beso / Un abrazo."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "¿Qué tal todo?",
+     "pl": "Co tam u ciebie?"
+    },
+    {
+     "en": "Te escribo para contarte que…",
+     "pl": "Piszę, żeby ci powiedzieć, że…"
+    },
+    {
+     "en": "¿Sabes qué?",
+     "pl": "Wiesz co?"
+    },
+    {
+     "en": "¿Por qué no…?",
+     "pl": "Może byśmy…? (propozycja)"
+    },
+    {
+     "en": "Escríbeme pronto.",
+     "pl": "Napisz szybko."
+    },
+    {
+     "en": "Un abrazo / Un beso",
+     "pl": "Ściskam / Buziaki"
+    }
+   ],
+   "sample": {
+    "task": "Napisz do kolegi z Hiszpanii: opowiedz o swoim nowym mieszkaniu i zaproś go na weekend.",
+    "text": "¡Hola, Pablo!\n¿Qué tal todo? Te escribo para contarte que tengo piso nuevo. Está en el centro de Łódź, cerca de la universidad. Es pequeño, pero tiene dos habitaciones, una cocina moderna y un balcón. Vivo con mi amigo Tomek, que es muy simpático.\n¿Por qué no vienes a visitarme un fin de semana? Puedes dormir en el sofá, es muy cómodo. Podemos pasear por la calle Piotrkowska y cenar en un restaurante polaco.\nEscríbeme pronto.\nUn abrazo,\nKamil"
+   },
+   "criteria": [
+    {
+     "name": "Treść",
+     "description": "Czy odpowiadasz na wszystkie punkty polecenia i czy czytelnik dostaje potrzebne informacje."
+    },
+    {
+     "name": "Forma i styl",
+     "description": "Czy jest powitanie i pożegnanie pasujące do odbiorcy (tú / usted)."
+    },
+    {
+     "name": "Spójność",
+     "description": "Czy używasz łączników (y, pero, porque, después, por eso) i czy tekst ma logiczny porządek."
+    },
+    {
+     "name": "Język",
+     "description": "Poprawne formy czasowników (presente, pretérito, ir a), zgodność rodzaju i liczby, akcenty."
+    }
+   ],
+   "tasks": [
+    "Napisz e-mail do koleżanki: opowiedz, co robiłeś w ostatni weekend (pretérito), i zapytaj o jej plany.",
+    "Napisz do znajomego, że zaczynasz kurs hiszpańskiego: kiedy, gdzie, dlaczego.",
+    "Odpowiedz na zaproszenie na urodziny: podziękuj, potwierdź i zapytaj, co przynieść."
+   ]
+  }
+ },
+ {
+  "type": "description",
+  "title": "Opis osoby lub miejsca",
+  "content": {
+   "requirements": "Opis (60–100 słów) osoby, mieszkania, miasta lub dzielnicy – w czasie teraźniejszym, z ser, estar, hay i przymiotnikami. Ocena w aplikacji to samoocena według tych kryteriów.",
+   "structure": [
+    {
+     "part": "Przedstawienie",
+     "content": "Kto to jest / co to za miejsce."
+    },
+    {
+     "part": "Wygląd / położenie",
+     "content": "ser + przymiotniki; estar + gdzie; hay + co jest."
+    },
+    {
+     "part": "Charakter / atmosfera",
+     "content": "Jaki jest ten człowiek / co tam można robić."
+    },
+    {
+     "part": "Opinia",
+     "content": "Lo que más me gusta es… / Para mí es…"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Es alto y tiene el pelo corto.",
+     "pl": "Jest wysoki i ma krótkie włosy."
+    },
+    {
+     "en": "Lleva gafas.",
+     "pl": "Nosi okulary."
+    },
+    {
+     "en": "Está en el centro / al lado de…",
+     "pl": "Znajduje się w centrum / obok…"
+    },
+    {
+     "en": "Hay muchos bares y tiendas.",
+     "pl": "Jest dużo barów i sklepów."
+    },
+    {
+     "en": "Lo que más me gusta es…",
+     "pl": "Najbardziej podoba mi się…"
+    },
+    {
+     "en": "Se puede + bezokol.",
+     "pl": "Można…"
+    }
+   ],
+   "sample": {
+    "task": "Opisz swoją najlepszą przyjaciółkę albo przyjaciela.",
+    "text": "Mi mejor amiga se llama Ola. Tiene veintidós años y es de Gdańsk, pero ahora vive en Łódź, como yo. Es bastante alta, tiene el pelo largo y castaño y los ojos verdes. Normalmente lleva vaqueros y zapatillas.\nOla es muy alegre y habladora, pero también es muy trabajadora: estudia Medicina y siempre tiene exámenes. Le encantan los animales y tiene un gato que se llama Kiwi.\nLo que más me gusta de ella es que siempre escucha a los demás. Para mí es como una hermana."
+   },
+   "criteria": [
+    {
+     "name": "Treść",
+     "description": "Czy odpowiadasz na wszystkie punkty polecenia i czy czytelnik dostaje potrzebne informacje."
+    },
+    {
+     "name": "Forma i styl",
+     "description": "Czy jest powitanie i pożegnanie pasujące do odbiorcy (tú / usted)."
+    },
+    {
+     "name": "Spójność",
+     "description": "Czy używasz łączników (y, pero, porque, después, por eso) i czy tekst ma logiczny porządek."
+    },
+    {
+     "name": "Język",
+     "description": "Poprawne formy czasowników (presente, pretérito, ir a), zgodność rodzaju i liczby, akcenty."
+    }
+   ],
+   "tasks": [
+    "Opisz swoją dzielnicę: gdzie jest, co tam jest, co lubisz, a czego nie.",
+    "Opisz członka rodziny (wygląd, charakter, praca, hobby).",
+    "Opisz swój pokój: co w nim jest i gdzie co stoi (estar + przyimki)."
+   ]
+  }
+ },
+ {
+  "type": "story",
+  "title": "Opowiadanie o przeszłości",
+  "content": {
+   "requirements": "Krótka relacja (80–120 słów) z wydarzeń w przeszłości: wakacje, weekend, ważny dzień. Indefinido dla wydarzeń, imperfecto dla tła i opisu. Ocena w aplikacji to samoocena według tych kryteriów.",
+   "structure": [
+    {
+     "part": "Kiedy i gdzie",
+     "content": "El verano pasado / El sábado… fui a…"
+    },
+    {
+     "part": "Wydarzenia po kolei",
+     "content": "Primero… después… luego… al final… (indefinido)."
+    },
+    {
+     "part": "Opis i tło",
+     "content": "Hacía sol, había mucha gente, el hotel era… (imperfecto)."
+    },
+    {
+     "part": "Ocena",
+     "content": "Fue un viaje genial / Me lo pasé muy bien."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "El verano pasado…",
+     "pl": "Zeszłego lata…"
+    },
+    {
+     "en": "Primero… después… al final…",
+     "pl": "Najpierw… potem… na końcu…"
+    },
+    {
+     "en": "Hacía buen tiempo.",
+     "pl": "Była ładna pogoda."
+    },
+    {
+     "en": "Me lo pasé muy bien / fatal.",
+     "pl": "Świetnie / okropnie się bawiłem."
+    },
+    {
+     "en": "Lo mejor fue…",
+     "pl": "Najlepsze było…"
+    },
+    {
+     "en": "De repente…",
+     "pl": "Nagle…"
+    }
+   ],
+   "sample": {
+    "task": "Opisz swój ostatni weekend.",
+    "text": "El sábado pasado fui con mis amigos a Kazimierz Dolny. Salimos de Łódź muy temprano, a las siete, y llegamos a las diez. Hacía sol y había mucha gente en la plaza.\nPrimero subimos a la torre del castillo y vimos el río Vístula. Después comimos en un restaurante pequeño: yo pedí pierogi y mis amigos, sopa. Por la tarde paseamos por el pueblo y compramos pan típico con forma de gallo.\nVolvimos a casa muy tarde y muy cansados. Fue un día genial y lo mejor fue la vista desde la torre."
+   },
+   "criteria": [
+    {
+     "name": "Treść",
+     "description": "Czy odpowiadasz na wszystkie punkty polecenia i czy czytelnik dostaje potrzebne informacje."
+    },
+    {
+     "name": "Forma i styl",
+     "description": "Czy jest powitanie i pożegnanie pasujące do odbiorcy (tú / usted)."
+    },
+    {
+     "name": "Spójność",
+     "description": "Czy używasz łączników (y, pero, porque, después, por eso) i czy tekst ma logiczny porządek."
+    },
+    {
+     "name": "Język",
+     "description": "Poprawne formy czasowników (presente, pretérito, ir a), zgodność rodzaju i liczby, akcenty."
+    }
+   ],
+   "tasks": [
+    "Opisz swoje ostatnie wakacje: dokąd, z kim, co robiliście, jaka była pogoda.",
+    "Opisz swój pierwszy dzień na studiach (jak było, co się stało).",
+    "Opowiedz o dniu, kiedy coś poszło nie tak (spóźniony pociąg, zgubione klucze)."
+   ]
+  }
+ },
+ {
+  "type": "note",
+  "title": "Wiadomość, zaproszenie, ogłoszenie",
+  "content": {
+   "requirements": "Krótki tekst użytkowy (30–60 słów): SMS do znajomego, zaproszenie, prośba lub ogłoszenie (np. szukam współlokatora). Ocena w aplikacji to samoocena według tych kryteriów.",
+   "structure": [
+    {
+     "part": "Cel",
+     "content": "W pierwszym zdaniu powiedz, o co chodzi."
+    },
+    {
+     "part": "Szczegóły",
+     "content": "Kiedy, gdzie, o której, ile kosztuje, jak się skontaktować."
+    },
+    {
+     "part": "Prośba / pytanie",
+     "content": "¿Puedes…? / ¿Vienes? / Llámame."
+    },
+    {
+     "part": "Podpis",
+     "content": "Imię albo nic (SMS)."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "¿Te apetece + bezokol.?",
+     "pl": "Masz ochotę…?"
+    },
+    {
+     "en": "Quedamos a las… en…",
+     "pl": "Spotykamy się o… w/na…"
+    },
+    {
+     "en": "¿Te viene bien?",
+     "pl": "Pasuje ci?"
+    },
+    {
+     "en": "Busco compañero/a de piso.",
+     "pl": "Szukam współlokatora/współlokatorki."
+    },
+    {
+     "en": "Interesados, llamar al…",
+     "pl": "Zainteresowani – dzwonić pod…"
+    },
+    {
+     "en": "Confírmame, porfa.",
+     "pl": "Potwierdź mi, proszę."
+    }
+   ],
+   "sample": {
+    "task": "Zaproś znajomych na kolację w sobotę.",
+    "text": "¡Hola a todos! El sábado hago una cena en mi piso para celebrar el fin de los exámenes. Empezamos a las ocho. Yo preparo una paella y vosotros podéis traer bebida o postre. Mi dirección es calle Wólczańska 12, tercer piso. ¿Venís? Confirmadme antes del jueves, porfa. ¡Besos! Kamil"
+   },
+   "criteria": [
+    {
+     "name": "Treść",
+     "description": "Czy odpowiadasz na wszystkie punkty polecenia i czy czytelnik dostaje potrzebne informacje."
+    },
+    {
+     "name": "Forma i styl",
+     "description": "Czy jest powitanie i pożegnanie pasujące do odbiorcy (tú / usted)."
+    },
+    {
+     "name": "Spójność",
+     "description": "Czy używasz łączników (y, pero, porque, después, por eso) i czy tekst ma logiczny porządek."
+    },
+    {
+     "name": "Język",
+     "description": "Poprawne formy czasowników (presente, pretérito, ir a), zgodność rodzaju i liczby, akcenty."
+    }
+   ],
+   "tasks": [
+    "Napisz SMS: spóźnisz się 20 minut na spotkanie, wyjaśnij dlaczego.",
+    "Napisz ogłoszenie: sprzedajesz rower (opis, cena, kontakt).",
+    "Napisz krótką wiadomość do sąsiada: prosisz, żeby odebrał twoją paczkę."
+   ]
+  }
+ }
+]

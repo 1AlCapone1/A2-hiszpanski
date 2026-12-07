@@ -1,0 +1,109 @@
+# przymiotniki, czasowniki, uczucia, natura
+grande|w|describir|przymiotnik|A1|duży|Vivimos en una casa *grande*.|Mieszkamy w dużym domu.|||pequeño|Przed rzeczownikiem w l.p.: gran (una gran ciudad = wielkie miasto).
+pequeño|w|describir|przymiotnik|A1|mały|Mi habitación es muy *pequeña*.|Mój pokój jest bardzo mały.|||grande|
+alto|w|describir|przymiotnik|A1|wysoki|Mi hermano es muy *alto*.|Mój brat jest bardzo wysoki.|||bajo|
+bajo|w|describir|przymiotnik|A1|niski|Es *baja* y tiene el pelo corto.|Jest niska i ma krótkie włosy.|||alto|
+guapo|w|describir|przymiotnik|A1|przystojny, ładny|¡Qué *guapa* estás hoy!|Ale ładnie dziś wyglądasz!||bonito|feo|
+bonito|w|describir|przymiotnik|A1|ładny|Sevilla es una ciudad muy *bonita*.|Sewilla to bardzo ładne miasto.||precioso|feo|O ludziach częściej guapo.
+feo|w|describir|przymiotnik|A1|brzydki|El edificio es un poco *feo*.|Budynek jest trochę brzydki.|||bonito|
+nuevo|w|describir|przymiotnik|A1|nowy|Tengo un móvil *nuevo*.|Mam nową komórkę.|||viejo|
+viejo|w|describir|przymiotnik|A1|stary|Este coche ya es muy *viejo*.|Ten samochód jest już bardzo stary.||antiguo|nuevo;joven|O ludziach grzeczniej: mayor.
+bueno|w|describir|przymiotnik|A1|dobry|Es un *buen* restaurante.|To dobra restauracja.|||malo|Przed rzeczownikiem męskim l.p.: buen (un buen día).
+malo|w|describir|przymiotnik|A1|zły|Hace *mal* tiempo.|Jest brzydka pogoda.|||bueno|Przed rzeczownikiem męskim l.p.: mal.
+fácil|w|describir|przymiotnik|A1|łatwy|El examen fue muy *fácil*.|Egzamin był bardzo łatwy.|||difícil|
+difícil|w|describir|przymiotnik|A1|trudny|La gramática no es tan *difícil*.|Gramatyka nie jest aż tak trudna.|||fácil|
+interesante|w|describir|przymiotnik|A1|ciekawy|Es un libro muy *interesante*.|To bardzo ciekawa książka.|||aburrido|
+aburrido|w|describir|przymiotnik|A1|nudny; znudzony|La película es *aburrida*.|Film jest nudny.|||divertido|Ser aburrido = być nudnym; estar aburrido = nudzić się.
+divertido|w|describir|przymiotnik|A1|zabawny|Mi compañero es muy *divertido*.|Mój kolega jest bardzo zabawny.|||aburrido|
+simpático|w|describir|przymiotnik|A1|sympatyczny, miły|Los vecinos son muy *simpáticos*.|Sąsiedzi są bardzo sympatyczni.||amable|antipático|
+amable|w|describir|przymiotnik|A2|uprzejmy|El camarero fue muy *amable*.|Kelner był bardzo uprzejmy.||simpático||
+tranquilo|w|describir|przymiotnik|A2|spokojny|Es un pueblo muy *tranquilo*.|To bardzo spokojna wioska.|||ruidoso|
+ruidoso|w|describir|przymiotnik|A2|hałaśliwy|Mi calle es muy *ruidosa* por la noche.|Moja ulica jest w nocy bardzo głośna.|||tranquilo|
+limpio|w|describir|przymiotnik|A2|czysty|La habitación está *limpia*.|Pokój jest czysty.|||sucio|
+sucio|w|describir|przymiotnik|A2|brudny|Los platos están *sucios*.|Talerze są brudne.|||limpio|
+caliente|w|describir|przymiotnik|A2|gorący (przedmiot)|El café está muy *caliente*.|Kawa jest bardzo gorąca.|||frío|O pogodzie: hace calor (nie: caliente).
+frío|w|describir|przymiotnik|A2|zimny|La sopa está *fría*.|Zupa jest zimna.|||caliente|
+largo|cf|describir|przymiotnik|A2|długi|Tiene el pelo *largo*.|Ma długie włosy.|||corto|Fałszywy przyjaciel: largo = długi (szeroki = ancho).
+corto|w|describir|przymiotnik|A2|krótki|Fue un viaje muy *corto*.|To była bardzo krótka podróż.|||largo|
+importante|w|describir|przymiotnik|A1|ważny|Mañana tengo una reunión *importante*.|Jutro mam ważne spotkanie.||||
+cómodo|w|describir|przymiotnik|A2|wygodny|Este sofá es muy *cómodo*.|Ta kanapa jest bardzo wygodna.|||incómodo|
+lleno|w|describir|przymiotnik|A2|pełny|El autobús va *lleno*.|Autobus jest pełny.|||vacío|
+vacío|w|describir|przymiotnik|A2|pusty|La nevera está *vacía*.|Lodówka jest pusta.|||lleno|
+abierto|w|describir|przymiotnik|A2|otwarty|El museo está *abierto* los domingos.|Muzeum jest otwarte w niedziele.|||cerrado|
+cerrado|w|describir|przymiotnik|A2|zamknięty|La tienda está *cerrada* a mediodía.|Sklep jest zamknięty w porze obiadowej.|||abierto|
+rápido|w|describir|przymiotnik|A2|szybki|El AVE es un tren muy *rápido*.|AVE to bardzo szybki pociąg.|||lento|
+lento|w|describir|przymiotnik|A2|wolny (powolny)|Internet está muy *lento* hoy.|Internet jest dziś bardzo wolny.|||rápido|
+mismo|w|describir|przymiotnik|A2|ten sam|Vivimos en el *mismo* barrio.|Mieszkamy w tej samej dzielnicy.|lo mismo|||
+otro|w|describir|przymiotnik|A1|inny; drugi, kolejny|¿Quieres *otro* café?|Chcesz jeszcze jedną kawę?|otra vez|||Bez rodzajnika nieokreślonego: otro café (nie: un otro).
+favorito|w|describir|przymiotnik|A1|ulubiony|Mi color *favorito* es el verde.|Mój ulubiony kolor to zielony.||preferido||
+ser|w|verbos|czasownik|A1|być (cecha, tożsamość)|*Soy* polaco y estudiante.|Jestem Polakiem i studentem.||||Soy, eres, es, somos, sois, son. Patrz lekcja ser/estar.
+estar|w|verbos|czasownik|A1|być (stan, położenie)|Hoy *estoy* muy cansado.|Dziś jestem bardzo zmęczony.||||Estoy, estás, está, estamos, estáis, están.
+tener|w|verbos|czasownik|A1|mieć|*Tengo* dos hermanos.|Mam dwóch braci.|tener que;tener ganas de|||Tengo, tienes, tiene, tenemos, tenéis, tienen.
+hacer|w|verbos|czasownik|A1|robić|¿Qué *haces* el sábado?|Co robisz w sobotę?|hacer deporte;hacer la compra|||Hago (1. os.). Pretérito: hice, hizo.
+ir|w|verbos|czasownik|A1|iść, jechać|*Voy* a la universidad en bici.|Jeżdżę na uczelnię rowerem.|ir a + bezokol.|||Voy, vas, va, vamos, vais, van. Pretérito = jak ser: fui, fue.
+venir|w|verbos|czasownik|A1|przychodzić, przyjeżdżać|¿*Vienes* a la fiesta?|Przyjdziesz na imprezę?||||Vengo, vienes, viene. Venir = w stronę mówiącego, ir = gdzie indziej.
+poder|w|verbos|czasownik|A1|móc|¿*Puedo* abrir la ventana?|Mogę otworzyć okno?||||Odmiana o→ue: puedo. Pretérito: pude.
+querer|w|verbos|czasownik|A1|chcieć; kochać|*Quiero* un café, por favor.|Poproszę kawę. (dosł. chcę)|te quiero|||Odmiana e→ie: quiero. Te quiero = kocham cię.
+saber|w|verbos|czasownik|A1|wiedzieć; umieć|No *sé* dónde está la estación.|Nie wiem, gdzie jest dworzec.|saber + bezokol.|||Sé (1. os.). Sé nadar = umiem pływać.
+conocer|w|verbos|czasownik|A2|znać (osobę, miejsce); poznać|*Conozco* bien Barcelona.|Dobrze znam Barcelonę.|conocer a alguien|||Conozco (1. os.). Osoba: conocer A (Conozco a tu hermano).
+decir|w|verbos|czasownik|A1|mówić, powiedzieć|¿Qué *dice* el profesor?|Co mówi nauczyciel?||||Digo, dices, dice. Pretérito: dije, dijo.
+hablar|w|verbos|czasownik|A1|mówić, rozmawiać|*Hablo* un poco de español.|Mówię trochę po hiszpańsku.|hablar con;hablar de|||
+ver|w|verbos|czasownik|A1|widzieć; oglądać|*Veo* la tele por la noche.|Wieczorem oglądam telewizję.|ver una película|||Veo (1. os.). Pretérito: vi, vio (bez akcentu).
+dar|w|verbos|czasownik|A1|dawać|Te *doy* mi número.|Dam ci mój numer.|dar las gracias|||Doy. Pretérito: di, dio.
+poner|w|verbos|czasownik|A1|kłaść, stawiać; włączać|¿Dónde *pongo* las llaves?|Gdzie mam położyć klucze?|poner la tele;poner la mesa|||Pongo. Pretérito: puse, puso.
+vivir|w|verbos|czasownik|A1|mieszkać; żyć|*Vivo* en Łódź con dos amigos.|Mieszkam w Łodzi z dwoma przyjaciółmi.|vivir en|||
+escribir|w|verbos|czasownik|A1|pisać|Te *escribo* un mensaje luego.|Napiszę do ciebie wiadomość później.|escribir un correo|||Imiesłów: escrito.
+abrir|w|verbos|czasownik|A1|otwierać|¿A qué hora *abren* las tiendas?|O której otwierają sklepy?|||cerrar|Imiesłów: abierto.
+cerrar|w|verbos|czasownik|A1|zamykać|*Cierra* la puerta, por favor.|Zamknij drzwi, proszę.|||abrir|Odmiana e→ie: cierro.
+empezar|w|verbos|czasownik|A1|zaczynać|La clase *empieza* a las ocho.|Zajęcia zaczynają się o ósmej.|empezar a + bezokol.|comenzar|terminar|Odmiana e→ie: empiezo. Pretérito: empecé.
+terminar|w|verbos|czasownik|A1|kończyć|*Termino* de trabajar a las cinco.|Kończę pracę o piątej.|terminar de + bezokol.|acabar|empezar|
+volver|w|verbos|czasownik|A1|wracać|*Vuelvo* a casa a las seis.|Wracam do domu o szóstej.|volver a + bezokol.|regresar||Odmiana o→ue: vuelvo. Volver a llamar = zadzwonić jeszcze raz.
+dormir|w|verbos|czasownik|A1|spać|*Duermo* ocho horas.|Śpię osiem godzin.||||Odmiana o→ue: duermo. Pretérito: durmió.
+levantarse|w|verbos|czasownik|A1|wstawać|*Me levanto* a las siete.|Wstaję o siódmej.|||acostarse|Zwrotny.
+acostarse|w|verbos|czasownik|A2|kłaść się spać|*Me acuesto* a las once y media.|Kładę się o wpół do dwunastej.|||levantarse|Zwrotny, o→ue: me acuesto.
+ducharse|w|verbos|czasownik|A1|brać prysznic|*Me ducho* por la mañana.|Biorę prysznic rano.||||
+vestirse|w|verbos|czasownik|A2|ubierać się|*Me visto* rápido y salgo.|Szybko się ubieram i wychodzę.||||Odmiana e→i: me visto.
+esperar|w|verbos|czasownik|A1|czekać; mieć nadzieję|Te *espero* en la puerta.|Czekam na ciebie przy drzwiach.|esperar el autobús|||Bez „na”: espero el autobús.
+buscar|w|verbos|czasownik|A1|szukać|*Busco* un piso barato.|Szukam taniego mieszkania.|||encontrar|Pretérito: busqué.
+encontrar|w|verbos|czasownik|A2|znaleźć|No *encuentro* mis gafas.|Nie mogę znaleźć okularów.|||perder|Odmiana o→ue: encuentro.
+perder|w|verbos|czasownik|A2|zgubić; spóźnić się na|He *perdido* el tren.|Spóźniłem się na pociąg.|perder el autobús||encontrar|Odmiana e→ie: pierdo.
+necesitar|w|verbos|czasownik|A1|potrzebować|*Necesito* ayuda con los deberes.|Potrzebuję pomocy z pracą domową.||||
+ayudar|w|verbos|czasownik|A1|pomagać|¿Me *ayudas* con la maleta?|Pomożesz mi z walizką?|ayudar a + bezokol.|||
+llamar|w|verbos|czasownik|A1|dzwonić; wołać|Te *llamo* esta noche.|Zadzwonię do ciebie dziś wieczorem.|llamar por teléfono|||
+preguntar|cf|verbos|czasownik|A2|pytać|*Pregunta* al camarero dónde está el baño.|Zapytaj kelnera, gdzie jest łazienka.|hacer una pregunta|||Preguntar = pytać; pedir = prosić o coś, zamawiać.
+contestar|w|verbos|czasownik|A2|odpowiadać|No *contesta* al teléfono.|Nie odbiera telefonu.||responder|preguntar|
+entender|w|verbos|czasownik|A1|rozumieć|No *entiendo* la pregunta.|Nie rozumiem pytania.||comprender||Odmiana e→ie: entiendo.
+pensar|w|verbos|czasownik|A1|myśleć; zamierzać|*Pienso* en ti.|Myślę o tobie.|pensar en;pensar + bezokol.|||Odmiana e→ie: pienso. Pienso viajar = zamierzam podróżować.
+creer|w|verbos|czasownik|A2|wierzyć; sądzić|*Creo* que tienes razón.|Myślę, że masz rację.|creo que sí;creo que no|||
+gustar|w|verbos|czasownik|A1|podobać się, lubić|Me *gusta* el chocolate.|Lubię czekoladę.|me gusta;me gustan|||Me gusta + l.p./bezokol.; me gustan + l.mn.
+encantar|w|verbos|czasownik|A1|uwielbiać|Me *encanta* viajar.|Uwielbiam podróżować.||||Jak gustar: me encanta / me encantan. Nie dodajemy mucho.
+preferir|w|verbos|czasownik|A2|woleć|*Prefiero* el té al café.|Wolę herbatę od kawy.||||Odmiana e→ie: prefiero.
+usar|w|verbos|czasownik|A2|używać|*Uso* el móvil para todo.|Używam komórki do wszystkiego.||utilizar||
+cambiar|w|verbos|czasownik|A2|zmieniać; wymieniać|Quiero *cambiar* esta camiseta.|Chcę wymienić tę koszulkę.|cambiar dinero|||
+olvidar|w|verbos|czasownik|A2|zapominać|No *olvides* las llaves.|Nie zapomnij kluczy.|olvidarse de||recordar|
+recordar|w|verbos|czasownik|A2|pamiętać; przypominać|No *recuerdo* su nombre.|Nie pamiętam jego imienia.|||olvidar|Odmiana o→ue: recuerdo.
+ganar|w|verbos|czasownik|A2|wygrywać; zarabiać|Nuestro equipo *ganó* el partido.|Nasza drużyna wygrała mecz.|ganar dinero||perder|
+enseñar|w|verbos|czasownik|A2|uczyć (kogoś); pokazywać|Mi madre me *enseñó* a cocinar.|Mama nauczyła mnie gotować.|enseñar a + bezokol.|||Aprender = uczyć się; enseñar = uczyć kogoś.
+traer|w|verbos|czasownik|A2|przynosić|¿Me *traes* un vaso de agua?|Przyniesiesz mi szklankę wody?|||llevar|Traigo (1. os.). Traer = tu, do mnie; llevar = tam.
+oír|w|verbos|czasownik|A2|słyszeć|No te *oigo* bien.|Nie słyszę cię dobrze.||||Oigo, oyes, oye. Escuchar = słuchać (uważnie).
+sentirse|w|emociones|czasownik|A2|czuć się|Hoy *me siento* mucho mejor.|Dziś czuję się dużo lepiej.|sentirse bien;sentirse mal|||Odmiana e→ie: me siento (ta sama forma co sentarse – usiąść!).
+contento|w|emociones|przymiotnik|A1|zadowolony|Estoy muy *contento* con mi nuevo trabajo.|Jestem bardzo zadowolony z nowej pracy.||feliz|triste|Z estar.
+feliz|w|emociones|przymiotnik|A1|szczęśliwy|¡*Feliz* cumpleaños!|Wszystkiego najlepszego z okazji urodzin!|feliz Navidad||triste|L.mn.: felices.
+triste|w|emociones|przymiotnik|A1|smutny|Está *triste* porque su amigo se va.|Jest smutna, bo jej przyjaciel wyjeżdża.|||contento|
+nervioso|w|emociones|przymiotnik|A2|zdenerwowany|Estoy *nervioso* por el examen.|Denerwuję się egzaminem.|ponerse nervioso||tranquilo|
+enfadado|w|emociones|przymiotnik|A2|zły, zagniewany|Mi madre está *enfadada* conmigo.|Mama jest na mnie zła.|enfadarse con||enojado|W Ameryce Łacińskiej: enojado.
+preocupado|w|emociones|przymiotnik|A2|zmartwiony|Estoy *preocupado* por mi abuelo.|Martwię się o dziadka.|preocuparse por|||
+el miedo|w|emociones|rzeczownik|A2|strach|Tengo *miedo* a los perros.|Boję się psów.|tener miedo de;tener miedo a|||Tener miedo = bać się.
+la suerte|w|emociones|rzeczownik|A2|szczęście (los)|¡Buena *suerte* en el examen!|Powodzenia na egzaminie!|tener suerte;buena suerte|||¡Qué suerte! = Ale szczęście!
+tener ganas de|co|emociones|zwrot|A2|mieć ochotę na|*Tengo ganas de* ir a la playa.|Mam ochotę iść na plażę.||||+ bezokolicznik lub rzeczownik.
+tener razón|co|emociones|zwrot|A2|mieć rację|Creo que *tienes razón*.|Myślę, że masz rację.||||
+el perro|w|naturaleza|rzeczownik|A1|pies|Tenemos un *perro* que se llama Toby.|Mamy psa, który wabi się Toby.|pasear al perro|||
+el gato|w|naturaleza|rzeczownik|A1|kot|Mi *gato* duerme todo el día.|Mój kot śpi cały dzień.||||
+el animal|w|naturaleza|rzeczownik|A1|zwierzę|¿Tienes algún *animal* en casa?|Masz w domu jakieś zwierzę?|animal de compañía|||
+el mar|w|naturaleza|rzeczownik|A1|morze|Me encanta nadar en el *mar*.|Uwielbiam pływać w morzu.||||
+la montaña|w|naturaleza|rzeczownik|A1|góra; góry|En invierno vamos a la *montaña*.|Zimą jeździmy w góry.|ir a la montaña|||
+el río|w|naturaleza|rzeczownik|A1|rzeka|El *río* Ebro es muy largo.|Rzeka Ebro jest bardzo długa.||||
+el árbol|w|naturaleza|rzeczownik|A2|drzewo|Hay muchos *árboles* en el parque.|W parku jest dużo drzew.||||
+la flor|w|naturaleza|rzeczownik|A2|kwiat|Le regalé *flores* a mi madre.|Dałem mamie kwiaty.||||
+el campo|w|naturaleza|rzeczownik|A2|wieś (tereny wiejskie); boisko|Prefiero vivir en el *campo*.|Wolę mieszkać na wsi.|en el campo||la ciudad|
+el sol|w|naturaleza|rzeczownik|A1|słońce|Me gusta tomar el *sol*.|Lubię się opalać.|tomar el sol|||

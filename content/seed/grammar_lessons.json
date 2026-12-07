@@ -1,0 +1,1842 @@
+[
+ {
+  "slug": "ser-estar",
+  "area": "Podstawy",
+  "title": "Ser i estar – dwa czasowniki „być”",
+  "position": 1,
+  "published": true,
+  "content": {
+   "explanation": "Hiszpański ma dwa czasowniki „być”. SER opisuje to, czym coś jest: tożsamość, pochodzenie, zawód, cechy stałe, materiał, godzinę i datę. ESTAR opisuje, gdzie coś jest i w jakim stanie jest teraz: położenie, samopoczucie, nastrój, stany przejściowe oraz wynik zmiany. Prosta reguła: kim/czym? jaki z natury? → ser; gdzie? jak się teraz ma? → estar.",
+   "usage": "To najczęstsze czasowniki w języku – używasz ich w każdej rozmowie: przedstawiając się (Soy Kamil, soy de Polonia), opisując ludzi i miejsca (Madrid es grande) oraz mówiąc, gdzie coś jest i jak się czujesz (Estoy en casa, estoy cansado).",
+   "structure": {
+    "scheme": "SER: soy, eres, es, somos, sois, son · ESTAR: estoy, estás, está, estamos, estáis, están",
+    "word_order": "Podmiot + ser/estar + przymiotnik / rzeczownik / miejsce",
+    "affirmative": [
+     "Soy estudiante. (ser – zawód)",
+     "Lucía es de Valencia. (ser – pochodzenie)",
+     "El museo está en el centro. (estar – położenie)",
+     "Estamos muy cansados. (estar – stan)"
+    ],
+    "negative": [
+     "No + czasownik: No soy profesor. / No está en casa."
+    ],
+    "questions": [
+     "¿De dónde eres?",
+     "¿Dónde está la estación?",
+     "¿Cómo estás?",
+     "¿Qué hora es?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Soy Kamil y soy polaco.",
+     "pl": "Jestem Kamil i jestem Polakiem.",
+     "why": "Tożsamość i narodowość → ser."
+    },
+    {
+     "en": "Mi madre es médica.",
+     "pl": "Moja mama jest lekarką.",
+     "why": "Zawód → ser (bez rodzajnika un/una)."
+    },
+    {
+     "en": "La mesa es de madera.",
+     "pl": "Stół jest z drewna.",
+     "why": "Materiał → ser de."
+    },
+    {
+     "en": "Son las cinco y media.",
+     "pl": "Jest wpół do szóstej.",
+     "why": "Godzina → ser (son las… / es la una)."
+    },
+    {
+     "en": "Madrid está en el centro de España.",
+     "pl": "Madryt leży w środku Hiszpanii.",
+     "why": "Położenie → estar, nawet gdy jest stałe."
+    },
+    {
+     "en": "¿Dónde están mis llaves?",
+     "pl": "Gdzie są moje klucze?",
+     "why": "Gdzie? → estar."
+    },
+    {
+     "en": "Hoy estoy muy cansada.",
+     "pl": "Dziś jestem bardzo zmęczona.",
+     "why": "Stan w danym momencie → estar."
+    },
+    {
+     "en": "La sopa está fría.",
+     "pl": "Zupa jest zimna.",
+     "why": "Stan (wystygła) → estar."
+    },
+    {
+     "en": "Mi hermano es muy alto y simpático.",
+     "pl": "Mój brat jest bardzo wysoki i sympatyczny.",
+     "why": "Cechy charakteru i wyglądu → ser."
+    },
+    {
+     "en": "La fiesta es en casa de Ana.",
+     "pl": "Impreza jest u Any.",
+     "why": "Wydarzenie (gdzie się odbywa) → ser, wyjątek od reguły miejsca."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "Es aburrido vs Está aburrido",
+     "difference": "Ser aburrido = być nudnym (cecha). Estar aburrido = nudzić się (stan).",
+     "when": "Podobnie: ser listo (bystry) / estar listo (gotowy), ser rico (bogaty) / estar rico (smaczny)."
+    },
+    {
+     "vs": "Es guapo vs Está guapo",
+     "difference": "Es guapo – jest przystojny w ogóle. Está guapo – ładnie dziś wygląda.",
+     "when": "Estar przy przymiotnikach wyglądu = wrażenie teraz."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Soy en casa.",
+     "right": "Estoy en casa.",
+     "why": "Położenie osoby lub rzeczy → estar."
+    },
+    {
+     "wrong": "Estoy estudiante.",
+     "right": "Soy estudiante.",
+     "why": "Zawód i rola → ser."
+    },
+    {
+     "wrong": "Es cansado.",
+     "right": "Está cansado.",
+     "why": "Zmęczenie to stan → estar."
+    }
+   ],
+   "exceptions": [
+    "Wydarzenia: ser + miejsce (El concierto es en el estadio).",
+    "Estado civil: częściej estar (está casado), choć ser soltero też jest poprawne.",
+    "Muerto (martwy) – zawsze estar: está muerto."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "presente-regular",
+  "area": "Czas teraźniejszy",
+  "title": "Presente – czasowniki regularne (-ar, -er, -ir)",
+  "position": 2,
+  "published": true,
+  "content": {
+   "explanation": "Czasowniki hiszpańskie dzielą się na trzy grupy według końcówki bezokolicznika: -ar (hablar), -er (comer), -ir (vivir). W czasie teraźniejszym odcinamy końcówkę i dodajemy końcówki osobowe. Ponieważ końcówka pokazuje osobę, zaimek (yo, tú…) zwykle pomijamy: Hablo español = Mówię po hiszpańsku.",
+   "usage": "Presente służy do mówienia o zwyczajach i rutynie (Trabajo de lunes a viernes), faktach (El agua hierve a 100 grados), tym, co dzieje się teraz (¿Qué haces? – Leo), a także o zaplanowanej bliskiej przyszłości (Mañana como con mis padres).",
+   "structure": {
+    "scheme": "-AR: -o, -as, -a, -amos, -áis, -an · -ER: -o, -es, -e, -emos, -éis, -en · -IR: -o, -es, -e, -imos, -ís, -en",
+    "word_order": "(Podmiot) + czasownik + reszta zdania",
+    "affirmative": [
+     "hablar → hablo, hablas, habla, hablamos, habláis, hablan",
+     "comer → como, comes, come, comemos, coméis, comen",
+     "vivir → vivo, vives, vive, vivimos, vivís, viven"
+    ],
+    "negative": [
+     "No stawiamy przed czasownikiem: No trabajo los domingos."
+    ],
+    "questions": [
+     "Pytanie = intonacja i znaki ¿ ?: ¿Hablas inglés?",
+     "Z zaimkiem pytającym: ¿Dónde vives? ¿Qué comes?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Trabajo en una oficina.",
+     "pl": "Pracuję w biurze.",
+     "why": "trabajar → trabajo (yo)."
+    },
+    {
+     "en": "¿Hablas español?",
+     "pl": "Mówisz po hiszpańsku?",
+     "why": "hablar → hablas (tú)."
+    },
+    {
+     "en": "Mi padre cocina muy bien.",
+     "pl": "Mój tata bardzo dobrze gotuje.",
+     "why": "cocinar → cocina (él)."
+    },
+    {
+     "en": "Comemos a las dos.",
+     "pl": "Jemy obiad o drugiej.",
+     "why": "comer → comemos (nosotros)."
+    },
+    {
+     "en": "¿Dónde vivís?",
+     "pl": "Gdzie mieszkacie?",
+     "why": "vivir → vivís (vosotros) – forma używana w Hiszpanii."
+    },
+    {
+     "en": "Ellos beben mucho café.",
+     "pl": "Oni piją dużo kawy.",
+     "why": "beber → beben."
+    },
+    {
+     "en": "Leo el periódico por la mañana.",
+     "pl": "Rano czytam gazetę.",
+     "why": "leer → leo."
+    },
+    {
+     "en": "Escribes muy bien.",
+     "pl": "Bardzo dobrze piszesz.",
+     "why": "escribir → escribes."
+    },
+    {
+     "en": "No fumo.",
+     "pl": "Nie palę.",
+     "why": "Przeczenie: no + czasownik."
+    },
+    {
+     "en": "Mis amigos estudian en Granada.",
+     "pl": "Moi przyjaciele studiują w Grenadzie.",
+     "why": "estudiar → estudian."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "vosotros vs ustedes",
+     "difference": "Vosotros (wy) – nieformalnie, tylko w Hiszpanii. Ustedes (państwo) – formalnie w Hiszpanii; w Ameryce Łacińskiej zawsze ustedes.",
+     "when": "Ustedes łączy się z formą 3. os. l.mn.: ustedes hablan."
+    },
+    {
+     "vs": "tú vs usted",
+     "difference": "Tú – na ty. Usted – pan/pani, z formą 3. os.: usted habla.",
+     "when": "W Hiszpanii tú jest bardzo częste, także wobec nieznajomych w twoim wieku."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Yo hablo, tú hablo.",
+     "right": "Yo hablo, tú hablas.",
+     "why": "Każda osoba ma własną końcówkę."
+    },
+    {
+     "wrong": "Ellos comon.",
+     "right": "Ellos comen.",
+     "why": "Czasowniki -er mają w 3. os. l.mn. -en."
+    },
+    {
+     "wrong": "Nosotros vivemos.",
+     "right": "Nosotros vivimos.",
+     "why": "Czasowniki -ir mają -imos i -ís."
+    }
+   ],
+   "exceptions": [
+    "Zaimki dodajemy dla kontrastu lub nacisku: Yo trabajo, pero tú no.",
+    "Ten sam czas wyraża bliską przyszłość: El sábado ceno con Ana."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "presente-irregular",
+  "area": "Czas teraźniejszy",
+  "title": "Presente – czasowniki nieregularne",
+  "position": 3,
+  "published": true,
+  "content": {
+   "explanation": "Wiele częstych czasowników zmienia samogłoskę w rdzeniu, gdy pada na nią akcent: e→ie (querer → quiero), o→ue (poder → puedo), e→i (pedir → pido). Zmiana NIE zachodzi w formach nosotros i vosotros (queremos, podéis). Druga grupa ma nieregularną tylko 1. osobę: hago, pongo, salgo, tengo, vengo, conozco, sé, doy, veo. Kilka jest nieregularnych całkowicie: ser, estar, ir, tener, venir, decir.",
+   "usage": "Te czasowniki to najczęściej używane słowa w rozmowie: chcieć, móc, mieć, robić, iść, wychodzić. Bez nich nie da się opowiedzieć o swoim dniu (Salgo de casa a las ocho, vuelvo a las seis) ani o czymś poprosić (¿Puedo…? Quiero…).",
+   "structure": {
+    "scheme": "Zmiana samogłoski w 4 formach („but”): yo, tú, él/ella, ellos – bez zmiany: nosotros, vosotros",
+    "word_order": "Jak w czasownikach regularnych: (podmiot) + czasownik",
+    "affirmative": [
+     "e→ie: querer → quiero, quieres, quiere, queremos, queréis, quieren",
+     "o→ue: poder → puedo, puedes, puede, podemos, podéis, pueden",
+     "e→i: pedir → pido, pides, pide, pedimos, pedís, piden",
+     "-go: hacer → hago · poner → pongo · salir → salgo · tener → tengo (tienes) · venir → vengo (vienes)",
+     "ir → voy, vas, va, vamos, vais, van"
+    ],
+    "negative": [
+     "No puedo venir hoy. / No quiero café."
+    ],
+    "questions": [
+     "¿Puedes ayudarme?",
+     "¿Qué quieres?",
+     "¿A qué hora sales?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Quiero un café con leche.",
+     "pl": "Poproszę kawę z mlekiem.",
+     "why": "querer: e→ie."
+    },
+    {
+     "en": "¿Puedes abrir la ventana?",
+     "pl": "Możesz otworzyć okno?",
+     "why": "poder: o→ue."
+    },
+    {
+     "en": "Siempre pido paella.",
+     "pl": "Zawsze zamawiam paellę.",
+     "why": "pedir: e→i."
+    },
+    {
+     "en": "Duermo ocho horas.",
+     "pl": "Śpię osiem godzin.",
+     "why": "dormir: o→ue."
+    },
+    {
+     "en": "Empezamos a las nueve.",
+     "pl": "Zaczynamy o dziewiątej.",
+     "why": "nosotros – bez zmiany (empezamos)."
+    },
+    {
+     "en": "Hago deporte los martes.",
+     "pl": "We wtorki uprawiam sport.",
+     "why": "hacer → hago tylko w 1. os."
+    },
+    {
+     "en": "Salgo de casa a las ocho.",
+     "pl": "Wychodzę z domu o ósmej.",
+     "why": "salir → salgo."
+    },
+    {
+     "en": "Tengo dos hermanos.",
+     "pl": "Mam dwóch braci.",
+     "why": "tener → tengo, tienes, tiene…"
+    },
+    {
+     "en": "¿Vienes a la fiesta?",
+     "pl": "Przyjdziesz na imprezę?",
+     "why": "venir → vienes."
+    },
+    {
+     "en": "Voy al gimnasio en bici.",
+     "pl": "Jeżdżę na siłownię rowerem.",
+     "why": "ir → voy."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "jugar (u→ue)",
+     "difference": "Jugar to jedyny czasownik z u→ue: juego, juegas, juega, jugamos.",
+     "when": "Jugar al fútbol, jugar a las cartas."
+    },
+    {
+     "vs": "saber vs conocer",
+     "difference": "Sé (wiem, umiem) vs conozco (znam osobę/miejsce).",
+     "when": "Sé nadar. Conozco a Marta. Conozco Sevilla."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Nosotros queremos → nosotros quieremos",
+     "right": "Nosotros queremos.",
+     "why": "W formie nosotros samogłoska się nie zmienia."
+    },
+    {
+     "wrong": "Yo hace la cena.",
+     "right": "Yo hago la cena.",
+     "why": "Hacer ma w 1. os. hago."
+    },
+    {
+     "wrong": "Yo tieno 20 años.",
+     "right": "Yo tengo 20 años.",
+     "why": "Tener → tengo."
+    }
+   ],
+   "exceptions": [
+    "Oír: oigo, oyes, oye. Traer: traigo. Decir: digo, dices (e→i).",
+    "Volver, dormir, encontrar, costar, recordar – o→ue; pensar, empezar, cerrar, entender, preferir – e→ie; pedir, repetir, vestirse – e→i."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "reflexivos",
+  "area": "Czas teraźniejszy",
+  "title": "Czasowniki zwrotne – codzienna rutyna",
+  "position": 4,
+  "published": true,
+  "content": {
+   "explanation": "Czasowniki zwrotne mają w bezokoliczniku końcówkę -se (levantarse, ducharse). Przy odmianie „se” zmienia się w zaimek zwrotny zgodny z osobą: me, te, se, nos, os, se – i stoi przed czasownikiem: me levanto, te duchas. Wiele z nich odpowiada polskim czasownikom z „się”, ale nie zawsze (llamarse = nazywać się, irse = wyjść, pójść sobie).",
+   "usage": "Opisując dzień, używasz ich ciągle: Me despierto a las siete, me ducho, me visto y salgo. Także przy uczuciach: aburrirse (nudzić się), enfadarse (złościć się), preocuparse (martwić się).",
+   "structure": {
+    "scheme": "me / te / se / nos / os / se + odmieniony czasownik",
+    "word_order": "Zaimek przed czasownikiem odmienionym; przy bezokoliczniku można go dołączyć na końcu: Voy a ducharme = Me voy a duchar.",
+    "affirmative": [
+     "levantarse: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan",
+     "Me ducho y me visto.",
+     "Nos acostamos tarde."
+    ],
+    "negative": [
+     "No me levanto temprano los domingos.",
+     "No zaimkiem: No + me + czasownik."
+    ],
+    "questions": [
+     "¿A qué hora te levantas?",
+     "¿Cómo te llamas?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Me levanto a las siete.",
+     "pl": "Wstaję o siódmej.",
+     "why": "levantarse → me levanto."
+    },
+    {
+     "en": "¿A qué hora te acuestas?",
+     "pl": "O której się kładziesz?",
+     "why": "acostarse: o→ue, te acuestas."
+    },
+    {
+     "en": "Mi hermana se ducha por la noche.",
+     "pl": "Moja siostra bierze prysznic wieczorem.",
+     "why": "se ducha."
+    },
+    {
+     "en": "Nos vestimos rápido.",
+     "pl": "Szybko się ubieramy.",
+     "why": "vestirse: e→i, ale nosotros bez zmiany."
+    },
+    {
+     "en": "Os despertáis muy pronto.",
+     "pl": "Budzicie się bardzo wcześnie.",
+     "why": "despertarse – vosotros."
+    },
+    {
+     "en": "Los niños se lavan los dientes.",
+     "pl": "Dzieci myją zęby.",
+     "why": "Części ciała z rodzajnikiem: los dientes (nie: sus dientes)."
+    },
+    {
+     "en": "Me llamo Kamil.",
+     "pl": "Nazywam się Kamil.",
+     "why": "llamarse."
+    },
+    {
+     "en": "Me voy a casa.",
+     "pl": "Idę (sobie) do domu.",
+     "why": "irse = wyjść, pójść sobie."
+    },
+    {
+     "en": "No me acuerdo de su nombre.",
+     "pl": "Nie pamiętam jego imienia.",
+     "why": "acordarse de = pamiętać."
+    },
+    {
+     "en": "Voy a ducharme ahora.",
+     "pl": "Idę teraz wziąć prysznic.",
+     "why": "Zaimek dołączony do bezokolicznika."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "lavar vs lavarse",
+     "difference": "Lavo el coche (myję samochód – kogoś/coś). Me lavo (myję się).",
+     "when": "Zwrotny, gdy czynność wraca do podmiotu."
+    },
+    {
+     "vs": "ir vs irse",
+     "difference": "Voy al cine (idę do kina – cel). Me voy (wychodzę, zbieram się).",
+     "when": "Irse podkreśla odejście z miejsca."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Levanto a las siete.",
+     "right": "Me levanto a las siete.",
+     "why": "Bez zaimka znaczy „podnoszę (coś)”."
+    },
+    {
+     "wrong": "Me lavo mis manos.",
+     "right": "Me lavo las manos.",
+     "why": "Przy częściach ciała rodzajnik, nie zaimek dzierżawczy."
+    },
+    {
+     "wrong": "Se levantamos.",
+     "right": "Nos levantamos.",
+     "why": "Zaimek musi pasować do osoby: nosotros → nos."
+    }
+   ],
+   "exceptions": [
+    "W rozkazie twierdzącym zaimek łączy się z końcem: ¡Levántate!",
+    "Sentarse (usiąść) i sentirse (czuć się) mają tę samą formę: me siento."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "gustar",
+  "area": "Wyrażanie opinii",
+  "title": "Gustar, encantar, doler",
+  "position": 5,
+  "published": true,
+  "content": {
+   "explanation": "Gustar nie znaczy dosłownie „lubić”, tylko „podobać się”. To, co się podoba, jest podmiotem; osoba, której się podoba, stoi w celowniku: me, te, le, nos, os, les. Dlatego czasownik ma tylko dwie formy: gusta (jedna rzecz lub bezokolicznik) i gustan (kilka rzeczy). Tak samo działają encantar (uwielbiać), interesar, doler (boleć), parecer (wydawać się).",
+   "usage": "Mówisz o upodobaniach (Me gusta el cine), o tym, co cię boli (Me duele la cabeza), i pytasz o zdanie (¿Qué te parece?). Żeby wyrazić zgodę: A mí también / A mí tampoco; niezgodę: A mí sí / A mí no.",
+   "structure": {
+    "scheme": "(A mí) me / (a ti) te / (a él) le / nos / os / les + gusta(n) + rzecz",
+    "word_order": "Zaimek + gusta + l.p./bezokolicznik · Zaimek + gustan + l.mn.",
+    "affirmative": [
+     "Me gusta el chocolate.",
+     "Me gustan los perros.",
+     "Nos gusta viajar.",
+     "A Ana le encanta bailar."
+    ],
+    "negative": [
+     "No me gusta el café.",
+     "No les gustan las películas de miedo."
+    ],
+    "questions": [
+     "¿Te gusta el fútbol?",
+     "¿Qué te gusta hacer?",
+     "¿Te duele algo?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Me gusta la música clásica.",
+     "pl": "Lubię muzykę klasyczną.",
+     "why": "Jedna rzecz → gusta."
+    },
+    {
+     "en": "Me gustan las fresas.",
+     "pl": "Lubię truskawki.",
+     "why": "L.mn. → gustan."
+    },
+    {
+     "en": "¿Te gusta cocinar?",
+     "pl": "Lubisz gotować?",
+     "why": "Bezokolicznik → gusta."
+    },
+    {
+     "en": "A mi padre le gusta el fútbol.",
+     "pl": "Mój tata lubi piłkę nożną.",
+     "why": "A + osoba + le."
+    },
+    {
+     "en": "Nos encanta esta ciudad.",
+     "pl": "Uwielbiamy to miasto.",
+     "why": "encantar – bez mucho."
+    },
+    {
+     "en": "Me duele la espalda.",
+     "pl": "Bolą mnie plecy.",
+     "why": "Jedna część ciała → duele."
+    },
+    {
+     "en": "Me duelen los pies.",
+     "pl": "Bolą mnie stopy.",
+     "why": "L.mn. → duelen."
+    },
+    {
+     "en": "¿Qué te parece el plan?",
+     "pl": "Co sądzisz o planie?",
+     "why": "parecer jak gustar."
+    },
+    {
+     "en": "—Me gusta el té. —A mí también.",
+     "pl": "— Lubię herbatę. — Ja też.",
+     "why": "Zgoda z twierdzeniem → también."
+    },
+    {
+     "en": "—No me gusta madrugar. —A mí tampoco.",
+     "pl": "— Nie lubię wcześnie wstawać. — Ja też nie.",
+     "why": "Zgoda z przeczeniem → tampoco."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "gustar vs encantar",
+     "difference": "Encantar = bardzo lubić, uwielbiać. Nie mówimy „me encanta mucho”.",
+     "when": "Me gusta mucho = me encanta."
+    },
+    {
+     "vs": "A mí / a ti",
+     "difference": "Dodane dla podkreślenia lub kontrastu: A mí me gusta, a ti no.",
+     "when": "Le/les mogą być niejasne – a él / a ella / a mis padres doprecyzowuje."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Yo gusto el chocolate.",
+     "right": "Me gusta el chocolate.",
+     "why": "Osoba w celowniku (me), nie podmiot."
+    },
+    {
+     "wrong": "Me gusta los perros.",
+     "right": "Me gustan los perros.",
+     "why": "L.mn. → gustan."
+    },
+    {
+     "wrong": "Me encanta mucho bailar.",
+     "right": "Me encanta bailar.",
+     "why": "Encantar już znaczy „bardzo”."
+    }
+   ],
+   "exceptions": [
+    "Gustar o ludziach: Me gustas = podobasz mi się (forma od tú).",
+    "Me duele la cabeza (nie: mi cabeza)."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "hay-estar",
+  "area": "Podstawy",
+  "title": "Hay czy está/están?",
+  "position": 6,
+  "published": true,
+  "content": {
+   "explanation": "HAY (od haber) znaczy „jest/są, istnieje/istnieją” i przedstawia coś nowego – mówimy, ŻE coś gdzieś jest. Ma jedną formę dla l.p. i l.mn. Po hay używamy rodzajnika nieokreślonego (un, una), liczebnika, słów mucho/poco/algún lub rzeczownika bez rodzajnika. ESTÁ/ESTÁN mówi, GDZIE jest konkretna, znana rzecz – z rodzajnikiem określonym (el, la), zaimkiem dzierżawczym lub nazwą własną.",
+   "usage": "Opisujesz miasto, mieszkanie i pytasz o drogę: ¿Hay un supermercado cerca? – Sí, hay uno en la plaza. ¿Dónde está el supermercado? – Está en la calle Mayor.",
+   "structure": {
+    "scheme": "hay + un/una/dos/mucho/— + rzeczownik · el/la/mi/nazwa + está(n) + miejsce",
+    "word_order": "Hay + coś + (gdzie) · Coś konkretnego + está + gdzie",
+    "affirmative": [
+     "En mi barrio hay un parque.",
+     "Hay muchos turistas en verano.",
+     "El parque está al lado del río.",
+     "Mis libros están en la mesa."
+    ],
+    "negative": [
+     "No hay leche en la nevera.",
+     "No hay ningún banco cerca."
+    ],
+    "questions": [
+     "¿Hay una farmacia por aquí?",
+     "¿Dónde está la farmacia?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Hay un banco en la esquina.",
+     "pl": "Na rogu jest bank.",
+     "why": "Coś nowego → hay + un."
+    },
+    {
+     "en": "El banco está en la esquina.",
+     "pl": "Bank jest na rogu.",
+     "why": "Znany bank → está."
+    },
+    {
+     "en": "Hay tres habitaciones en el piso.",
+     "pl": "W mieszkaniu są trzy pokoje.",
+     "why": "Liczebnik → hay."
+    },
+    {
+     "en": "Hay mucha gente en la plaza.",
+     "pl": "Na placu jest dużo ludzi.",
+     "why": "Mucho/mucha → hay."
+    },
+    {
+     "en": "¿Hay agua?",
+     "pl": "Jest woda?",
+     "why": "Rzeczownik bez rodzajnika → hay."
+    },
+    {
+     "en": "Mis padres están en Polonia.",
+     "pl": "Moi rodzice są w Polsce.",
+     "why": "Konkretne osoby → están."
+    },
+    {
+     "en": "No hay pan.",
+     "pl": "Nie ma chleba.",
+     "why": "Przeczenie: no hay."
+    },
+    {
+     "en": "¿Dónde está la estación?",
+     "pl": "Gdzie jest dworzec?",
+     "why": "Konkretne miejsce → está."
+    },
+    {
+     "en": "En la nevera hay huevos y queso.",
+     "pl": "W lodówce są jajka i ser.",
+     "why": "Hay nie zmienia się w l.mn."
+    },
+    {
+     "en": "Madrid está en el centro del país.",
+     "pl": "Madryt leży w centrum kraju.",
+     "why": "Nazwa własna → está."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "hay una vs está la",
+     "difference": "Hay una farmacia aquí (istnieje jakaś). La farmacia está aquí (ta, o której mówimy).",
+     "when": "Rodzajnik podpowiada wybór."
+    },
+    {
+     "vs": "hay vs tener que / hay que",
+     "difference": "Hay que + bezokolicznik = trzeba (osobna konstrukcja).",
+     "when": "Hay que estudiar = trzeba się uczyć."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hay el museo en el centro.",
+     "right": "El museo está en el centro.",
+     "why": "Z rodzajnikiem określonym → estar."
+    },
+    {
+     "wrong": "Hayn muchos coches.",
+     "right": "Hay muchos coches.",
+     "why": "Hay ma jedną formę."
+    },
+    {
+     "wrong": "¿Dónde hay el baño?",
+     "right": "¿Dónde está el baño?",
+     "why": "Pytamy o konkretną rzecz → está."
+    }
+   ],
+   "exceptions": [
+    "W przeszłości: había (opis) / hubo (wydarzenie).",
+    "Uno/una zastępuje rzeczownik: ¿Hay un cajero? – Sí, hay uno."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "ir-a-tener-que",
+  "area": "Przyszłość i obowiązek",
+  "title": "Ir a + bezokolicznik, tener que, hay que",
+  "position": 7,
+  "published": true,
+  "content": {
+   "explanation": "IR A + bezokolicznik to najprostsza i najczęstsza forma przyszłości: odmieniasz tylko ir (voy, vas, va, vamos, vais, van), dodajesz „a” i bezokolicznik. Wyraża plany i zamiary (Voy a estudiar Medicina) oraz to, co zaraz się stanie (Va a llover). TENER QUE + bezokolicznik = musieć (obowiązek konkretnej osoby). HAY QUE + bezokolicznik = trzeba (ogólnie, bez osoby).",
+   "usage": "Mówisz o planach na weekend, wakacje i przyszłość, a także o obowiązkach: Este fin de semana voy a visitar a mis abuelos, pero el viernes tengo que trabajar. W instrukcjach i radach: Hay que llevar el pasaporte.",
+   "structure": {
+    "scheme": "ir (odmienione) + a + bezokolicznik · tener (odmienione) + que + bezokolicznik · hay que + bezokolicznik",
+    "word_order": "Voy a comer. / Tengo que estudiar. / Hay que reservar.",
+    "affirmative": [
+     "Voy a viajar a México.",
+     "Vamos a cenar fuera.",
+     "Tienes que descansar.",
+     "Hay que comprar pan."
+    ],
+    "negative": [
+     "No voy a salir hoy.",
+     "No tienes que venir. (= nie musisz)",
+     "No hay que pagar. (= nie trzeba)"
+    ],
+    "questions": [
+     "¿Qué vas a hacer mañana?",
+     "¿Tengo que reservar?",
+     "¿Hay que llevar algo?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Mañana voy a estudiar en la biblioteca.",
+     "pl": "Jutro będę się uczyć w bibliotece.",
+     "why": "ir a + bezokolicznik."
+    },
+    {
+     "en": "¿Qué vas a hacer este verano?",
+     "pl": "Co będziesz robić tego lata?",
+     "why": "Pytanie o plany."
+    },
+    {
+     "en": "Vamos a ver una película.",
+     "pl": "Obejrzymy film.",
+     "why": "nosotros → vamos a."
+    },
+    {
+     "en": "Mira el cielo, va a llover.",
+     "pl": "Spójrz na niebo, będzie padać.",
+     "why": "Coś, co zaraz się stanie."
+    },
+    {
+     "en": "Mis padres van a comprar un coche.",
+     "pl": "Moi rodzice kupią samochód.",
+     "why": "ellos → van a."
+    },
+    {
+     "en": "Tengo que trabajar el sábado.",
+     "pl": "W sobotę muszę pracować.",
+     "why": "Obowiązek osobisty."
+    },
+    {
+     "en": "Tienes que probar la tortilla.",
+     "pl": "Musisz spróbować tortilli.",
+     "why": "Mocna rada."
+    },
+    {
+     "en": "Hay que reservar mesa.",
+     "pl": "Trzeba zarezerwować stolik.",
+     "why": "Ogólnie, bez osoby."
+    },
+    {
+     "en": "No tienes que traer nada.",
+     "pl": "Nie musisz nic przynosić.",
+     "why": "No tener que = nie musieć."
+    },
+    {
+     "en": "Voy a llamarte esta noche.",
+     "pl": "Zadzwonię do ciebie dziś wieczorem.",
+     "why": "Zaimek może się łączyć z bezokolicznikiem."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "voy a vs presente",
+     "difference": "Voy a cenar con Ana = zamiar. Ceno con Ana el viernes = ustalony plan, też poprawnie.",
+     "when": "Oba wyrażają bliską przyszłość."
+    },
+    {
+     "vs": "tener que vs deber",
+     "difference": "Deber + bezokolicznik = powinienem (moralnie). Tener que = muszę (konieczność).",
+     "when": "Debes descansar = powinieneś odpocząć."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Voy estudiar.",
+     "right": "Voy a estudiar.",
+     "why": "Nie pomijaj „a”."
+    },
+    {
+     "wrong": "Tengo estudiar.",
+     "right": "Tengo que estudiar.",
+     "why": "Tener que – z „que”."
+    },
+    {
+     "wrong": "Hay que yo trabajo.",
+     "right": "Tengo que trabajar.",
+     "why": "Hay que nie ma podmiotu – dla osoby: tener que."
+    }
+   ],
+   "exceptions": [
+    "Pensar + bezokolicznik też wyraża zamiar: Pienso viajar en julio.",
+    "Futuro simple (hablaré, comeré) poznasz później; w mowie codziennej ir a wystarcza."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "estar-gerundio",
+  "area": "Czas teraźniejszy",
+  "title": "Estar + gerundio – co się dzieje teraz",
+  "position": 8,
+  "published": true,
+  "content": {
+   "explanation": "Konstrukcja ESTAR + GERUNDIO opisuje czynność trwającą w tej chwili (jak angielskie -ing). Gerundio tworzymy: -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Nieregularne: leer → leyendo, oír → oyendo, ir → yendo, dormir → durmiendo, pedir → pidiendo, decir → diciendo.",
+   "usage": "Odpowiadasz na pytanie „co teraz robisz?”: Estoy cocinando. Mówisz o tym, co trwa w tym okresie: Estoy leyendo un libro muy bueno (czytam ostatnio).",
+   "structure": {
+    "scheme": "estoy, estás, está, estamos, estáis, están + gerundio (-ando / -iendo)",
+    "word_order": "Estar + gerundio; zaimek przed estar albo na końcu gerundio: Me estoy duchando = Estoy duchándome.",
+    "affirmative": [
+     "Estoy trabajando.",
+     "Estamos comiendo.",
+     "Están durmiendo."
+    ],
+    "negative": [
+     "No estoy viendo la tele."
+    ],
+    "questions": [
+     "¿Qué estás haciendo?",
+     "¿Está lloviendo?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Estoy estudiando para el examen.",
+     "pl": "Uczę się do egzaminu.",
+     "why": "estudiar → estudiando."
+    },
+    {
+     "en": "¿Qué estás haciendo?",
+     "pl": "Co robisz (teraz)?",
+     "why": "hacer → haciendo."
+    },
+    {
+     "en": "Mi madre está cocinando.",
+     "pl": "Mama gotuje.",
+     "why": "cocinar → cocinando."
+    },
+    {
+     "en": "Estamos viendo una serie.",
+     "pl": "Oglądamy serial.",
+     "why": "ver → viendo."
+    },
+    {
+     "en": "Los niños están durmiendo.",
+     "pl": "Dzieci śpią.",
+     "why": "dormir → durmiendo."
+    },
+    {
+     "en": "Está lloviendo mucho.",
+     "pl": "Mocno pada.",
+     "why": "llover → lloviendo."
+    },
+    {
+     "en": "Estoy leyendo una novela.",
+     "pl": "Czytam powieść.",
+     "why": "leer → leyendo."
+    },
+    {
+     "en": "¿Me estás escuchando?",
+     "pl": "Słuchasz mnie?",
+     "why": "Zaimek przed estar."
+    },
+    {
+     "en": "Estoy duchándome.",
+     "pl": "Biorę prysznic.",
+     "why": "Zaimek na końcu, akcent: duchándome."
+    },
+    {
+     "en": "Están pidiendo la cuenta.",
+     "pl": "Proszą o rachunek.",
+     "why": "pedir → pidiendo."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "Trabajo en un banco vs Estoy trabajando",
+     "difference": "Presente = zwyczaj, fakt. Estar + gerundio = teraz, w tej chwili.",
+     "when": "¿Qué haces? też może znaczyć „co teraz robisz”, ale estar + gerundio to podkreśla."
+    },
+    {
+     "vs": "estar + gerundio vs ir a",
+     "difference": "Estoy saliendo = właśnie wychodzę. Voy a salir = zaraz wyjdę.",
+     "when": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Estoy comendo.",
+     "right": "Estoy comiendo.",
+     "why": "-er → -iendo."
+    },
+    {
+     "wrong": "Soy trabajando.",
+     "right": "Estoy trabajando.",
+     "why": "Tylko estar."
+    },
+    {
+     "wrong": "Estoy leiendo.",
+     "right": "Estoy leyendo.",
+     "why": "Między samogłoskami i → y."
+    }
+   ],
+   "exceptions": [
+    "Ser, estar, tener, ir rzadko w tej konstrukcji: Tengo un perro (nie: estoy teniendo).",
+    "Seguir + gerundio = nadal coś robić: Sigo estudiando español."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "preterito-perfecto",
+  "area": "Przeszłość",
+  "title": "Pretérito perfecto – he comido",
+  "position": 9,
+  "published": true,
+  "content": {
+   "explanation": "Pretérito perfecto tworzymy z czasownika HABER w czasie teraźniejszym (he, has, ha, hemos, habéis, han) i imiesłowu: -ar → -ado (hablado), -er/-ir → -ido (comido, vivido). Imiesłów się nie odmienia. W Hiszpanii używamy go dla przeszłości w okresie, który jeszcze trwa: hoy, esta mañana, esta semana, este año, alguna vez, nunca, ya, todavía no.",
+   "usage": "Opowiadasz, co robiłeś dzisiaj lub w tym tygodniu (Hoy he trabajado mucho), mówisz o doświadczeniach (¿Has estado alguna vez en México?) i o tym, co już zrobiłeś lub jeszcze nie (Ya he comido. Todavía no he terminado).",
+   "structure": {
+    "scheme": "he, has, ha, hemos, habéis, han + imiesłów (-ado / -ido)",
+    "word_order": "Haber i imiesłów zawsze razem; no i zaimki przed haber: No lo he visto.",
+    "affirmative": [
+     "He comido paella.",
+     "Hemos visitado el museo.",
+     "Esta semana ha llovido mucho."
+    ],
+    "negative": [
+     "No he terminado.",
+     "Todavía no he visto la película."
+    ],
+    "questions": [
+     "¿Has estado en Sevilla?",
+     "¿Qué has hecho hoy?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Hoy he trabajado ocho horas.",
+     "pl": "Dziś pracowałem osiem godzin.",
+     "why": "hoy → perfecto."
+    },
+    {
+     "en": "Esta mañana he desayunado tarde.",
+     "pl": "Dziś rano zjadłem późno śniadanie.",
+     "why": "esta mañana → perfecto."
+    },
+    {
+     "en": "¿Has estado alguna vez en Cuba?",
+     "pl": "Byłeś kiedyś na Kubie?",
+     "why": "Doświadczenie życiowe."
+    },
+    {
+     "en": "Nunca he comido pulpo.",
+     "pl": "Nigdy nie jadłem ośmiornicy.",
+     "why": "nunca + perfecto."
+    },
+    {
+     "en": "Ya hemos comprado los billetes.",
+     "pl": "Już kupiliśmy bilety.",
+     "why": "ya → już."
+    },
+    {
+     "en": "Todavía no he terminado los deberes.",
+     "pl": "Jeszcze nie skończyłem zadania domowego.",
+     "why": "todavía no → jeszcze nie."
+    },
+    {
+     "en": "¿Qué has hecho este fin de semana?",
+     "pl": "Co robiłeś w ten weekend?",
+     "why": "hacer → hecho (nieregularny)."
+    },
+    {
+     "en": "He visto a Marta en el metro.",
+     "pl": "Widziałem Martę w metrze.",
+     "why": "ver → visto."
+    },
+    {
+     "en": "Mis padres han vuelto de viaje.",
+     "pl": "Moi rodzice wrócili z podróży.",
+     "why": "volver → vuelto."
+    },
+    {
+     "en": "¿Dónde has puesto las llaves?",
+     "pl": "Gdzie położyłeś klucze?",
+     "why": "poner → puesto."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "perfecto vs indefinido",
+     "difference": "Hoy he comido (okres trwa) vs Ayer comí (okres zamknięty).",
+     "when": "W Ameryce Łacińskiej częściej używa się indefinido także dla „dziś”."
+    },
+    {
+     "vs": "ya vs todavía no",
+     "difference": "Ya he… = już; Todavía no he… = jeszcze nie.",
+     "when": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He comido ayer.",
+     "right": "Ayer comí.",
+     "why": "Ayer = zamknięty okres → indefinido."
+    },
+    {
+     "wrong": "Hemos comidos.",
+     "right": "Hemos comido.",
+     "why": "Imiesłów po haber się nie odmienia."
+    },
+    {
+     "wrong": "He escribido.",
+     "right": "He escrito.",
+     "why": "Nieregularne imiesłowy trzeba znać na pamięć."
+    }
+   ],
+   "exceptions": [
+    "Nieregularne imiesłowy: hacer → hecho, decir → dicho, ver → visto, escribir → escrito, poner → puesto, volver → vuelto, abrir → abierto, romper → roto, morir → muerto.",
+    "Leer → leído, oír → oído (z akcentem)."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "indefinido-regular",
+  "area": "Przeszłość",
+  "title": "Pretérito indefinido – czasowniki regularne",
+  "position": 10,
+  "published": true,
+  "content": {
+   "explanation": "Pretérito indefinido opisuje zakończone czynności w zamkniętym okresie przeszłości: ayer, anoche, el lunes pasado, la semana pasada, en 2020, hace dos años. Końcówki: -ar → -é, -aste, -ó, -amos, -asteis, -aron; -er/-ir → -í, -iste, -ió, -imos, -isteis, -ieron. Akcent na -é i -ó jest ważny: hablo (mówię) ≠ habló (mówił).",
+   "usage": "To główny czas opowiadania: co zrobiłeś wczoraj, gdzie byłeś na wakacjach, kiedy się urodziłeś. Ayer cené con mis amigos y después volví a casa.",
+   "structure": {
+    "scheme": "-AR: -é, -aste, -ó, -amos, -asteis, -aron · -ER/-IR: -í, -iste, -ió, -imos, -isteis, -ieron",
+    "word_order": "(Podmiot) + czasownik + okolicznik czasu (lub na początku)",
+    "affirmative": [
+     "hablar → hablé, hablaste, habló, hablamos, hablasteis, hablaron",
+     "comer → comí, comiste, comió, comimos, comisteis, comieron",
+     "vivir → viví, viviste, vivió, vivimos, vivisteis, vivieron"
+    ],
+    "negative": [
+     "Ayer no salí de casa."
+    ],
+    "questions": [
+     "¿Qué hiciste ayer?",
+     "¿Dónde comisteis?",
+     "¿Cuándo llegaste?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Ayer trabajé hasta las ocho.",
+     "pl": "Wczoraj pracowałem do ósmej.",
+     "why": "trabajar → trabajé."
+    },
+    {
+     "en": "¿Viste el partido anoche?",
+     "pl": "Oglądałeś mecz wczoraj wieczorem?",
+     "why": "ver → viste (bez akcentu)."
+    },
+    {
+     "en": "Mi hermano nació en 2001.",
+     "pl": "Mój brat urodził się w 2001.",
+     "why": "nacer → nació."
+    },
+    {
+     "en": "El verano pasado viajamos a Italia.",
+     "pl": "Zeszłego lata pojechaliśmy do Włoch.",
+     "why": "nosotros: viajamos (forma jak w teraźniejszym!)."
+    },
+    {
+     "en": "Comí paella en Valencia.",
+     "pl": "Jadłem paellę w Walencji.",
+     "why": "comer → comí."
+    },
+    {
+     "en": "Vivieron cinco años en Londres.",
+     "pl": "Mieszkali pięć lat w Londynie.",
+     "why": "Zamknięty okres → indefinido."
+    },
+    {
+     "en": "¿A qué hora llegaste?",
+     "pl": "O której przyjechałeś?",
+     "why": "llegar → llegaste."
+    },
+    {
+     "en": "Llegué tarde a clase.",
+     "pl": "Spóźniłem się na zajęcia.",
+     "why": "llegar → llegué (g → gu)."
+    },
+    {
+     "en": "Busqué las llaves por toda la casa.",
+     "pl": "Szukałem kluczy po całym domu.",
+     "why": "buscar → busqué (c → qu)."
+    },
+    {
+     "en": "Empecé a estudiar español hace un año.",
+     "pl": "Zacząłem uczyć się hiszpańskiego rok temu.",
+     "why": "empezar → empecé (z → c)."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "hablo vs habló",
+     "difference": "Hablo = mówię (teraz). Habló = mówił/mówiła (przeszłość). Akcent zmienia znaczenie!",
+     "when": "Pisz akcenty, także na telefonie."
+    },
+    {
+     "vs": "indefinido vs perfecto",
+     "difference": "Ayer / el año pasado → indefinido. Hoy / este año / nunca → perfecto.",
+     "when": "Okres zamknięty vs trwający."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ayer he comido mucho.",
+     "right": "Ayer comí mucho.",
+     "why": "Ayer → indefinido."
+    },
+    {
+     "wrong": "Él hablo con ella.",
+     "right": "Él habló con ella.",
+     "why": "Bez akcentu to inna forma (yo hablo)."
+    },
+    {
+     "wrong": "Yo llegé.",
+     "right": "Yo llegué.",
+     "why": "g → gu przed e."
+    }
+   ],
+   "exceptions": [
+    "Zmiany pisowni w 1. os.: -car → -qué (busqué), -gar → -gué (pagué), -zar → -cé (empecé).",
+    "Leer → leyó, leyeron; oír → oyó, oyeron.",
+    "Czasowniki -ir z e→i / o→u zmieniają się w 3. os.: pidió, durmió."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "indefinido-irregular",
+  "area": "Przeszłość",
+  "title": "Pretérito indefinido – czasowniki nieregularne",
+  "position": 11,
+  "published": true,
+  "content": {
+   "explanation": "Najczęstsze czasowniki mają nieregularny rdzeń i wspólne końcówki BEZ akcentu: -e, -iste, -o, -imos, -isteis, -ieron. Tener → tuv-, estar → estuv-, poder → pud-, poner → pus-, hacer → hic- (hizo), venir → vin-, querer → quis-, saber → sup-. Z „j” (końcówka -eron): decir → dij-, traer → traj-, conducir → conduj-. SER i IR mają te same formy: fui, fuiste, fue, fuimos, fuisteis, fueron. Dar → di, diste, dio.",
+   "usage": "Bez tych form nie opowiesz o wakacjach ani o weekendzie: Fuimos a la playa, estuvimos tres días, hizo muy buen tiempo y tuvimos mucha suerte.",
+   "structure": {
+    "scheme": "rdzeń nieregularny + -e, -iste, -o, -imos, -isteis, -ieron (bez akcentów)",
+    "word_order": "Jak w regularnym indefinido",
+    "affirmative": [
+     "tener → tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron",
+     "hacer → hice, hiciste, hizo, hicimos, hicisteis, hicieron",
+     "ir / ser → fui, fuiste, fue, fuimos, fuisteis, fueron",
+     "decir → dije, dijiste, dijo, dijimos, dijisteis, dijeron"
+    ],
+    "negative": [
+     "No pude venir.",
+     "No hizo nada."
+    ],
+    "questions": [
+     "¿Adónde fuiste?",
+     "¿Qué hiciste el sábado?",
+     "¿Qué te dijo?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "El verano pasado fui a Mallorca.",
+     "pl": "Zeszłego lata pojechałem na Majorkę.",
+     "why": "ir → fui."
+    },
+    {
+     "en": "Fue un viaje fantástico.",
+     "pl": "To była fantastyczna podróż.",
+     "why": "ser → fue (ta sama forma co ir)."
+    },
+    {
+     "en": "Estuvimos dos semanas en la playa.",
+     "pl": "Byliśmy dwa tygodnie na plaży.",
+     "why": "estar → estuvimos."
+    },
+    {
+     "en": "Ayer tuve un examen.",
+     "pl": "Wczoraj miałem egzamin.",
+     "why": "tener → tuve."
+    },
+    {
+     "en": "¿Qué hiciste el fin de semana?",
+     "pl": "Co robiłeś w weekend?",
+     "why": "hacer → hiciste."
+    },
+    {
+     "en": "Hizo mucho calor.",
+     "pl": "Było bardzo gorąco.",
+     "why": "hacer → hizo (pisane z „z”); pogoda: hacer calor."
+    },
+    {
+     "en": "No pude dormir.",
+     "pl": "Nie mogłem spać.",
+     "why": "poder → pude."
+    },
+    {
+     "en": "Me dijo la verdad.",
+     "pl": "Powiedział mi prawdę.",
+     "why": "decir → dijo."
+    },
+    {
+     "en": "Vinieron a mi fiesta.",
+     "pl": "Przyszli na moją imprezę.",
+     "why": "venir → vinieron."
+    },
+    {
+     "en": "¿Dónde pusiste mi móvil?",
+     "pl": "Gdzie położyłeś moją komórkę?",
+     "why": "poner → pusiste."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "fue = ser czy ir?",
+     "difference": "Fue a Madrid (pojechał – ir). Fue increíble (było – ser).",
+     "when": "Rozróżniasz z kontekstu: „a + miejsce” → ir."
+    },
+    {
+     "vs": "dijeron vs dijieron",
+     "difference": "Rdzenie z j mają -eron, nie -ieron: dijeron, trajeron.",
+     "when": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Yo tení un problema.",
+     "right": "Yo tuve un problema.",
+     "why": "tener → tuv-."
+    },
+    {
+     "wrong": "Ella hació la cena.",
+     "right": "Ella hizo la cena.",
+     "why": "hacer → hizo."
+    },
+    {
+     "wrong": "Yo estuví en casa.",
+     "right": "Yo estuve en casa.",
+     "why": "Formy nieregularne bez akcentu."
+    }
+   ],
+   "exceptions": [
+    "Estar, tener, andar mają rdzeń z -uv-: estuve, tuve, anduve.",
+    "Ver i dar: vi, vio / di, dio – bez akcentu."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "imperfecto",
+  "area": "Przeszłość",
+  "title": "Pretérito imperfecto – jak było kiedyś",
+  "position": 12,
+  "published": true,
+  "content": {
+   "explanation": "Imperfecto opisuje przeszłość „w tle”: zwyczaje (kiedyś zwykle…), opisy osób, miejsc i sytuacji, wiek i godzinę w przeszłości oraz czynności w trakcie, gdy coś się wydarzyło. Odmiana jest bardzo regularna: -ar → -aba, -abas, -aba, -ábamos, -abais, -aban; -er/-ir → -ía, -ías, -ía, -íamos, -íais, -ían. Tylko trzy czasowniki są nieregularne: ser (era), ir (iba), ver (veía).",
+   "usage": "Opowiadasz o dzieciństwie (De pequeño vivía en un pueblo y jugaba en la calle), opisujesz tło historii (Hacía sol y había mucha gente) i łączysz to z indefinido: Estaba en casa cuando me llamó Ana.",
+   "structure": {
+    "scheme": "-AR: -aba, -abas, -aba, -ábamos, -abais, -aban · -ER/-IR: -ía, -ías, -ía, -íamos, -íais, -ían",
+    "word_order": "Tło (imperfecto) + cuando + wydarzenie (indefinido)",
+    "affirmative": [
+     "hablar → hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban",
+     "tener → tenía, tenías, tenía, teníamos, teníais, tenían",
+     "ser → era, eras, era, éramos, erais, eran · ir → iba, ibas, iba… · ver → veía…"
+    ],
+    "negative": [
+     "Antes no me gustaba el pescado."
+    ],
+    "questions": [
+     "¿Dónde vivías de niño?",
+     "¿Qué hacías cuando te llamé?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "De niño vivía en un pueblo.",
+     "pl": "Jako dziecko mieszkałem na wsi.",
+     "why": "Sytuacja w przeszłości → imperfecto."
+    },
+    {
+     "en": "Todos los veranos íbamos a la playa.",
+     "pl": "Każdego lata jeździliśmy nad morze.",
+     "why": "Zwyczaj → ir → íbamos."
+    },
+    {
+     "en": "Mi abuela era muy alegre.",
+     "pl": "Moja babcia była bardzo wesoła.",
+     "why": "Opis osoby → era."
+    },
+    {
+     "en": "La casa tenía un jardín enorme.",
+     "pl": "Dom miał ogromny ogród.",
+     "why": "Opis miejsca."
+    },
+    {
+     "en": "Eran las diez de la noche.",
+     "pl": "Była dziesiąta wieczorem.",
+     "why": "Godzina w przeszłości → era/eran."
+    },
+    {
+     "en": "Hacía frío y llovía.",
+     "pl": "Było zimno i padało.",
+     "why": "Pogoda jako tło."
+    },
+    {
+     "en": "Cuando tenía diez años, aprendí a nadar.",
+     "pl": "Kiedy miałem dziesięć lat, nauczyłem się pływać.",
+     "why": "Wiek → imperfecto; wydarzenie → indefinido."
+    },
+    {
+     "en": "Estaba en la ducha cuando sonó el teléfono.",
+     "pl": "Byłem pod prysznicem, kiedy zadzwonił telefon.",
+     "why": "Tło + wydarzenie."
+    },
+    {
+     "en": "Antes veía mucho la tele.",
+     "pl": "Kiedyś dużo oglądałem telewizję.",
+     "why": "ver → veía."
+    },
+    {
+     "en": "Mientras cocinaba, escuchaba la radio.",
+     "pl": "Gdy gotowałem, słuchałem radia.",
+     "why": "Dwie równoległe czynności w tle."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "imperfecto vs indefinido",
+     "difference": "Imperfecto = tło, opis, zwyczaj (było, bywało). Indefinido = konkretne, zakończone wydarzenie (stało się).",
+     "when": "Iba a la playa todos los días (zwyczaj) vs Ayer fui a la playa (raz)."
+    },
+    {
+     "vs": "era vs fue",
+     "difference": "La fiesta era en un jardín (opis). La fiesta fue genial (ocena całości po fakcie).",
+     "when": "Ocena zakończonego wydarzenia → zwykle fue."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "De niño jugué en la calle todos los días.",
+     "right": "De niño jugaba en la calle todos los días.",
+     "why": "Zwyczaj → imperfecto."
+    },
+    {
+     "wrong": "Cuando llegué, mi madre cocinó.",
+     "right": "Cuando llegué, mi madre cocinaba.",
+     "why": "Czynność w trakcie → imperfecto."
+    },
+    {
+     "wrong": "Yo iva al colegio.",
+     "right": "Yo iba al colegio.",
+     "why": "ir → iba (z b)."
+    }
+   ],
+   "exceptions": [
+    "Hay → había (było, były): Había mucha gente.",
+    "Forma nosotros ma akcent: hablábamos, íbamos, éramos."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "pronombres",
+  "area": "Zaimki",
+  "title": "Zaimki dopełnienia: lo, la, le, me, te…",
+  "position": 13,
+  "published": true,
+  "content": {
+   "explanation": "Zaimki dopełnienia zastępują rzeczownik, żeby go nie powtarzać. Dopełnienie bliższe (kogo? co?): me, te, lo/la, nos, os, los/las – ¿Tienes el libro? – Sí, lo tengo. Dopełnienie dalsze (komu?): me, te, le, nos, os, les – Le escribo a Ana. Zaimek stoi PRZED odmienionym czasownikiem albo łączy się z końcem bezokolicznika, gerundio i rozkazu twierdzącego.",
+   "usage": "Dzięki nim rozmowa brzmi naturalnie: ¿Compraste el pan? – Sí, lo compré. ¿Me ayudas? – Sí, te ayudo. ¿Llamaste a tus padres? – Sí, los llamé ayer.",
+   "structure": {
+    "scheme": "Bliższe: me, te, lo/la, nos, os, los/las · Dalsze: me, te, le, nos, os, les",
+    "word_order": "Zaimek + czasownik odmieniony (Lo veo) · bezokolicznik + zaimek (Voy a verlo) · Dwa zaimki: dalszy przed bliższym, le/les → se (Se lo doy).",
+    "affirmative": [
+     "¿El café? Lo tomo solo.",
+     "¿La película? La vi ayer.",
+     "Le doy un regalo a mi madre.",
+     "Te quiero."
+    ],
+    "negative": [
+     "No lo sé.",
+     "No la conozco."
+    ],
+    "questions": [
+     "¿Me llamas mañana?",
+     "¿Lo tienes?",
+     "¿Les has escrito?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "¿Dónde está el libro? – No lo sé.",
+     "pl": "Gdzie jest książka? – Nie wiem.",
+     "why": "lo = to (neutralne)."
+    },
+    {
+     "en": "¿Conoces a Marta? – Sí, la conozco.",
+     "pl": "Znasz Martę? – Tak, znam ją.",
+     "why": "Marta → la."
+    },
+    {
+     "en": "Compro las naranjas y las pongo en la mesa.",
+     "pl": "Kupuję pomarańcze i kładę je na stole.",
+     "why": "las naranjas → las."
+    },
+    {
+     "en": "¿Los billetes? Los tengo yo.",
+     "pl": "Bilety? Ja je mam.",
+     "why": "los billetes → los."
+    },
+    {
+     "en": "Te llamo esta noche.",
+     "pl": "Zadzwonię do ciebie wieczorem.",
+     "why": "te = ciebie."
+    },
+    {
+     "en": "Le escribo un correo a mi jefe.",
+     "pl": "Piszę maila do szefa.",
+     "why": "komu? → le (często podwojone: a mi jefe)."
+    },
+    {
+     "en": "Les compramos un regalo a nuestros padres.",
+     "pl": "Kupujemy prezent naszym rodzicom.",
+     "why": "komu? (l.mn.) → les."
+    },
+    {
+     "en": "Voy a llamarla mañana.",
+     "pl": "Zadzwonię do niej jutro.",
+     "why": "Zaimek na końcu bezokolicznika."
+    },
+    {
+     "en": "¿Me pasas la sal?",
+     "pl": "Podasz mi sól?",
+     "why": "me = mi."
+    },
+    {
+     "en": "¿El libro? Se lo di a Pedro.",
+     "pl": "Książka? Dałem ją Pedrowi.",
+     "why": "le + lo → se lo."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "lo vs le",
+     "difference": "Lo/la – kogo? co? (lo veo). Le – komu? (le hablo).",
+     "when": "W Hiszpanii o mężczyźnie słyszysz też „le veo” (leísmo) – akceptowane, ale bezpieczniej: lo veo."
+    },
+    {
+     "vs": "Lo tengo vs Lo voy a comprar / Voy a comprarlo",
+     "difference": "Przy ir a + bezokolicznik oba miejsca są poprawne.",
+     "when": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Veo lo.",
+     "right": "Lo veo.",
+     "why": "Przed odmienionym czasownikiem."
+    },
+    {
+     "wrong": "Le lo doy.",
+     "right": "Se lo doy.",
+     "why": "le + lo → se lo."
+    },
+    {
+     "wrong": "¿La película? Lo vi.",
+     "right": "¿La película? La vi.",
+     "why": "Rodzaj zaimka = rodzaj rzeczownika."
+    }
+   ],
+   "exceptions": [
+    "Lo zastępuje też całe zdanie: ¿Sabes que Ana se casa? – Sí, lo sé.",
+    "Rozkaz: ¡Cómpralo! (twierdzący), ale ¡No lo compres! (przeczący)."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "por-para",
+  "area": "Przyimki",
+  "title": "Por i para",
+  "position": 14,
+  "published": true,
+  "content": {
+   "explanation": "Oba często tłumaczymy jako „dla/za/przez”, ale mają różne funkcje. PARA wskazuje cel i kierunek: dla kogo, po co, dokąd, na kiedy (termin). POR wskazuje przyczynę i drogę: z powodu, przez (miejsce), za (cena, wymiana), w ramach czasu (por la mañana), środek (por teléfono) i podziękowanie (gracias por).",
+   "usage": "Używasz ich w każdej rozmowie: Gracias por todo. Este regalo es para ti. Paseo por el parque. Estudio para aprobar. Lo compré por diez euros. Te llamo por la tarde.",
+   "structure": {
+    "scheme": "PARA → cel, odbiorca, kierunek, termin · POR → przyczyna, trasa, cena, część dnia, środek",
+    "word_order": "para / por + rzeczownik, zaimek (para mí, por ti) lub bezokolicznik (para aprender)",
+    "affirmative": [
+     "El café es para mí.",
+     "Estudio español para trabajar en España.",
+     "Mañana salgo para Madrid.",
+     "Gracias por la ayuda.",
+     "Caminamos por la playa."
+    ],
+    "negative": [
+     "No es para ti.",
+     "No lo hice por dinero."
+    ],
+    "questions": [
+     "¿Para qué estudias español?",
+     "¿Por qué no viniste?",
+     "¿Para cuándo es el trabajo?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Este regalo es para ti.",
+     "pl": "Ten prezent jest dla ciebie.",
+     "why": "Odbiorca → para."
+    },
+    {
+     "en": "Estudio para aprobar el examen.",
+     "pl": "Uczę się, żeby zdać egzamin.",
+     "why": "Cel (żeby) → para + bezokolicznik."
+    },
+    {
+     "en": "El tren para Sevilla sale a las diez.",
+     "pl": "Pociąg do Sewilli odjeżdża o dziesiątej.",
+     "why": "Kierunek → para."
+    },
+    {
+     "en": "Necesito el informe para el lunes.",
+     "pl": "Potrzebuję raportu na poniedziałek.",
+     "why": "Termin → para."
+    },
+    {
+     "en": "Gracias por la invitación.",
+     "pl": "Dziękuję za zaproszenie.",
+     "why": "Podziękowanie → por."
+    },
+    {
+     "en": "Paseamos por el centro.",
+     "pl": "Spacerujemy po centrum.",
+     "why": "Ruch przez/po → por."
+    },
+    {
+     "en": "Compré la chaqueta por cuarenta euros.",
+     "pl": "Kupiłem kurtkę za czterdzieści euro.",
+     "why": "Cena → por."
+    },
+    {
+     "en": "Trabajo por la mañana.",
+     "pl": "Pracuję rano.",
+     "why": "Pora dnia → por."
+    },
+    {
+     "en": "Hablamos por teléfono.",
+     "pl": "Rozmawiamy przez telefon.",
+     "why": "Środek → por."
+    },
+    {
+     "en": "No fuimos a la playa por la lluvia.",
+     "pl": "Nie poszliśmy na plażę z powodu deszczu.",
+     "why": "Przyczyna → por."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "¿Por qué? vs ¿Para qué?",
+     "difference": "¿Por qué? = dlaczego (przyczyna). ¿Para qué? = po co (cel).",
+     "when": "Odpowiedź: Porque… / Para…"
+    },
+    {
+     "vs": "por qué / porque / el porqué",
+     "difference": "¿Por qué? – pytanie. Porque – bo (odpowiedź).",
+     "when": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Gracias para todo.",
+     "right": "Gracias por todo.",
+     "why": "Dziękujemy zawsze z por."
+    },
+    {
+     "wrong": "Estudio por aprender.",
+     "right": "Estudio para aprender.",
+     "why": "Cel → para."
+    },
+    {
+     "wrong": "Trabajo para la tarde.",
+     "right": "Trabajo por la tarde.",
+     "why": "Pora dnia → por."
+    }
+   ],
+   "exceptions": [
+    "Por favor, por ejemplo, por fin, por eso, por supuesto – stałe zwroty z por.",
+    "Para mí = moim zdaniem (Para mí, es el mejor restaurante)."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "comparativos",
+  "area": "Opisywanie",
+  "title": "Porównania: más… que, tan… como, el más",
+  "position": 15,
+  "published": true,
+  "content": {
+   "explanation": "Porównanie wyższości: MÁS + przymiotnik/rzeczownik + QUE (más alto que). Niższości: MENOS … QUE. Równości: TAN + przymiotnik + COMO (tan alto como) oraz TANTO/TANTA/TANTOS/TANTAS + rzeczownik + COMO (tanto dinero como). Stopień najwyższy: el/la/los/las + (rzeczownik) + más + przymiotnik + de (el más alto de la clase). Nieregularne: bueno → mejor, malo → peor, grande (wiek) → mayor, pequeño (wiek) → menor.",
+   "usage": "Porównujesz miasta, ceny, ludzi i jedzenie: Madrid es más grande que Valencia. El tren es tan rápido como el avión. Es el mejor restaurante de la ciudad.",
+   "structure": {
+    "scheme": "más / menos + przymiotnik + que · tan + przymiotnik + como · el más + przymiotnik + de",
+    "word_order": "A + ser + más + przymiotnik + que + B",
+    "affirmative": [
+     "Mi hermano es más alto que yo.",
+     "El metro es menos caro que el taxi.",
+     "Ana es tan simpática como su madre.",
+     "Es la ciudad más bonita de España."
+    ],
+    "negative": [
+     "No es tan difícil como parece."
+    ],
+    "questions": [
+     "¿Cuál es más barato?",
+     "¿Quién es el más alto de tu familia?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Madrid es más grande que Sevilla.",
+     "pl": "Madryt jest większy niż Sewilla.",
+     "why": "más … que."
+    },
+    {
+     "en": "El autobús es más lento que el metro.",
+     "pl": "Autobus jest wolniejszy niż metro.",
+     "why": "más lento que."
+    },
+    {
+     "en": "Este piso es menos caro que el otro.",
+     "pl": "To mieszkanie jest tańsze (mniej drogie) niż tamto.",
+     "why": "menos … que."
+    },
+    {
+     "en": "Mi hermana es tan alta como yo.",
+     "pl": "Moja siostra jest tak wysoka jak ja.",
+     "why": "tan … como; po como: yo, tú."
+    },
+    {
+     "en": "No tengo tanto tiempo como tú.",
+     "pl": "Nie mam tyle czasu co ty.",
+     "why": "tanto + rzeczownik m. l.p."
+    },
+    {
+     "en": "Hay tantas personas como ayer.",
+     "pl": "Jest tyle osób co wczoraj.",
+     "why": "tantas + rzeczownik ż. l.mn."
+    },
+    {
+     "en": "Esta paella es mejor que la de ayer.",
+     "pl": "Ta paella jest lepsza niż wczorajsza.",
+     "why": "bueno → mejor (nie: más bueno)."
+    },
+    {
+     "en": "Mi hermano mayor tiene 25 años.",
+     "pl": "Mój starszy brat ma 25 lat.",
+     "why": "mayor = starszy."
+    },
+    {
+     "en": "Es el museo más famoso de Madrid.",
+     "pl": "To najsłynniejsze muzeum w Madrycie.",
+     "why": "el más … de (nie: en)."
+    },
+    {
+     "en": "Esta sopa está buenísima.",
+     "pl": "Ta zupa jest przepyszna.",
+     "why": "-ísimo = bardzo, bardzo."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "más que vs más de",
+     "difference": "Más que – porównanie: más alto que tú. Más de – z liczbą: más de cien personas.",
+     "when": ""
+    },
+    {
+     "vs": "tan vs tanto",
+     "difference": "Tan + przymiotnik/przysłówek. Tanto/a/os/as + rzeczownik (odmienia się).",
+     "when": "Tan rápido / tanto dinero / tantas cosas."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Es más bueno que el otro.",
+     "right": "Es mejor que el otro.",
+     "why": "Nieregularne mejor/peor."
+    },
+    {
+     "wrong": "Es tan alto que yo.",
+     "right": "Es tan alto como yo.",
+     "why": "tan … como."
+    },
+    {
+     "wrong": "Es el más alto en la clase.",
+     "right": "Es el más alto de la clase.",
+     "why": "Stopień najwyższy + de."
+    }
+   ],
+   "exceptions": [
+    "Po que/como używamy yo, tú (nie mí, ti): más alto que yo.",
+    "Más bueno / más malo mówimy o charakterze osoby – w porównaniach jakości używaj mejor/peor."
+   ],
+   "advanced": []
+  }
+ },
+ {
+  "slug": "imperativo",
+  "area": "Prośby i polecenia",
+  "title": "Imperativo – tryb rozkazujący (tú, usted)",
+  "position": 16,
+  "published": true,
+  "content": {
+   "explanation": "Tryb rozkazujący służy do poleceń, próśb, rad i instrukcji. Dla TÚ (twierdzący) bierzemy formę 3. os. l.p. czasu teraźniejszego: habla, come, escribe. Nieregularne: ven, ten, pon, sal, haz, di, ve (ir), sé (ser). Dla USTED zmieniamy samogłoskę końcówki: -ar → -e (hable), -er/-ir → -a (coma, escriba); bazą jest forma yo: tengo → tenga, hago → haga, vengo → venga. Zaimki łączą się z końcem formy twierdzącej: dímelo, siéntese.",
+   "usage": "Przydatne w podróży i codziennie: Perdone, ¿me puede decir…? Siga todo recto y gire a la izquierda. Pasa, siéntate. Toma, es para ti. Mira esto. Llámame luego.",
+   "structure": {
+    "scheme": "TÚ: = 3. os. l.p. (habla, come, abre) · USTED: -ar → -e, -er/-ir → -a (hable, coma, abra)",
+    "word_order": "Rozkaz + zaimek (dołączony): Ayúdame. Cómpralo.",
+    "affirmative": [
+     "Habla más despacio, por favor.",
+     "Abre la ventana.",
+     "Ven aquí.",
+     "Siga todo recto. (usted)",
+     "Gire a la derecha. (usted)"
+    ],
+    "negative": [
+     "Przeczenie ma inne formy (subjuntivo): No hables. – poznasz je na B1; tu skupiamy się na twierdzącym."
+    ],
+    "questions": [
+     "Uprzejma prośba zamiast rozkazu: ¿Puedes cerrar la puerta?"
+    ]
+   },
+   "examples": [
+    {
+     "en": "Mira, ahí está la estación.",
+     "pl": "Spójrz, tam jest dworzec.",
+     "why": "mirar → mira."
+    },
+    {
+     "en": "Escucha esta canción.",
+     "pl": "Posłuchaj tej piosenki.",
+     "why": "escuchar → escucha."
+    },
+    {
+     "en": "Come un poco más.",
+     "pl": "Zjedz jeszcze trochę.",
+     "why": "comer → come."
+    },
+    {
+     "en": "Ven a mi casa el sábado.",
+     "pl": "Przyjdź do mnie w sobotę.",
+     "why": "venir → ven."
+    },
+    {
+     "en": "Pon la mesa, por favor.",
+     "pl": "Nakryj do stołu, proszę.",
+     "why": "poner → pon."
+    },
+    {
+     "en": "Haz los deberes.",
+     "pl": "Odrób lekcje.",
+     "why": "hacer → haz."
+    },
+    {
+     "en": "Dime la verdad.",
+     "pl": "Powiedz mi prawdę.",
+     "why": "decir → di + me."
+    },
+    {
+     "en": "Siéntate, por favor.",
+     "pl": "Usiądź, proszę.",
+     "why": "sentarse → siéntate (akcent)."
+    },
+    {
+     "en": "Siga todo recto y gire a la izquierda.",
+     "pl": "Proszę iść prosto i skręcić w lewo.",
+     "why": "usted: seguir → siga, girar → gire."
+    },
+    {
+     "en": "Perdone, ¿dónde está el museo?",
+     "pl": "Przepraszam pana/panią, gdzie jest muzeum?",
+     "why": "perdonar → perdone (usted)."
+    }
+   ],
+   "comparison": [
+    {
+     "vs": "perdona vs perdone",
+     "difference": "Perdona – do osoby na ty. Perdone – do osoby na pan/pani.",
+     "when": "W Hiszpanii do nieznajomych w twoim wieku: perdona."
+    },
+    {
+     "vs": "rozkaz vs prośba",
+     "difference": "Cierra la puerta (polecenie) vs ¿Puedes cerrar la puerta? (uprzejmie).",
+     "when": "Por favor złagodzi każdy rozkaz."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Viene aquí.",
+     "right": "Ven aquí.",
+     "why": "venir → ven (forma nieregularna)."
+    },
+    {
+     "wrong": "Me dime.",
+     "right": "Dime.",
+     "why": "Zaimek tylko na końcu formy twierdzącej."
+    },
+    {
+     "wrong": "Sienta te.",
+     "right": "Siéntate.",
+     "why": "Zapis razem, z akcentem."
+    }
+   ],
+   "exceptions": [
+    "Ir → ve (tú), vaya (usted). Ser → sé (tú), sea (usted).",
+    "Vosotros: hablad, comed, venid; zwrotne: sentaos."
+   ],
+   "advanced": []
+  }
+ }
+]

@@ -1,0 +1,250 @@
+[
+ {
+  "type": "questions",
+  "title": "Preséntate",
+  "prompt": "Odpowiedz na pytania (mów 1–2 minuty):\n• ¿Cómo te llamas y de dónde eres?\n• ¿Qué estudias o en qué trabajas?\n• ¿Dónde vives y con quién?\n• ¿Por qué estudias español?",
+  "model_answer": "Hola, me llamo Kamil y soy de Polonia, de Łódź. Tengo veintidós años y estudio Química en la universidad. Vivo en un piso en el centro con dos amigos. Estudio español porque me encanta viajar y quiero hablar con la gente cuando voy a España. Además, mi universidad tiene un programa Erasmus en Valencia y me gustaría ir el año que viene.",
+  "phrases": [
+   {
+    "en": "Me llamo… / Soy…",
+    "pl": "Nazywam się… / Jestem…"
+   },
+   {
+    "en": "Soy de…",
+    "pl": "Jestem z…"
+   },
+   {
+    "en": "Estudio… / Trabajo de…",
+    "pl": "Studiuję… / Pracuję jako…"
+   },
+   {
+    "en": "Me gustaría + bezokol.",
+    "pl": "Chciałbym…"
+   }
+  ]
+ },
+ {
+  "type": "questions",
+  "title": "Mi familia",
+  "prompt": "Opowiedz o swojej rodzinie:\n• ¿Cuántas personas hay en tu familia?\n• ¿Cómo son? (wygląd, charakter)\n• ¿Qué hacen?\n• ¿Con quién te llevas mejor?",
+  "model_answer": "En mi familia somos cuatro: mis padres, mi hermana pequeña y yo. Mi padre se llama Marek, es ingeniero y es muy tranquilo. Mi madre es profesora de inglés; es muy alegre y habladora. Mi hermana tiene dieciséis años y estudia en el instituto. Me llevo muy bien con ella, aunque a veces discutimos. También tengo dos abuelos que viven en un pueblo cerca de Cracovia.",
+  "phrases": [
+   {
+    "en": "En mi familia somos…",
+    "pl": "W mojej rodzinie jest nas…"
+   },
+   {
+    "en": "Me llevo bien con…",
+    "pl": "Dobrze się dogaduję z…"
+   },
+   {
+    "en": "Es muy + przymiotnik",
+    "pl": "Jest bardzo…"
+   },
+   {
+    "en": "aunque",
+    "pl": "chociaż"
+   }
+  ]
+ },
+ {
+  "type": "monologue",
+  "title": "Mi rutina diaria",
+  "prompt": "Opisz zwykły dzień w tygodniu: o której wstajesz, co robisz rano, po południu i wieczorem. Użyj czasowników zwrotnych i wyrażeń czasu.",
+  "model_answer": "Normalmente me levanto a las siete. Me ducho, me visto y desayuno algo rápido, un café y una tostada. A las ocho salgo de casa y voy a la universidad en tranvía. Tengo clases hasta las dos y después como en la cafetería. Por la tarde estudio en la biblioteca o voy al gimnasio. Vuelvo a casa sobre las siete, ceno y veo una serie. Me acuesto a las doce.",
+  "phrases": [
+   {
+    "en": "Normalmente / Por lo general",
+    "pl": "Zwykle"
+   },
+   {
+    "en": "Primero… luego… después…",
+    "pl": "Najpierw… potem… następnie…"
+   },
+   {
+    "en": "sobre las siete",
+    "pl": "około siódmej"
+   },
+   {
+    "en": "A veces / casi nunca",
+    "pl": "Czasami / prawie nigdy"
+   }
+  ]
+ },
+ {
+  "type": "monologue",
+  "title": "El fin de semana pasado",
+  "prompt": "Opowiedz, co robiłeś w ostatni weekend (pretérito indefinido). Gdzie byłeś, z kim, co robiłeś, jak było?",
+  "model_answer": "El fin de semana pasado fue muy tranquilo. El sábado por la mañana me levanté tarde y fui al mercado con mi compañero de piso. Por la tarde quedé con unos amigos y vimos una película en el cine. Después cenamos pizza en un restaurante italiano. El domingo estudié un poco para un examen y por la tarde llamé a mis padres. Me lo pasé bien, pero el fin de semana fue muy corto.",
+  "phrases": [
+   {
+    "en": "El sábado por la mañana…",
+    "pl": "W sobotę rano…"
+   },
+   {
+    "en": "Quedé con…",
+    "pl": "Umówiłem się z…"
+   },
+   {
+    "en": "Me lo pasé bien.",
+    "pl": "Dobrze się bawiłem."
+   },
+   {
+    "en": "Fue + przymiotnik",
+    "pl": "Było…"
+   }
+  ]
+ },
+ {
+  "type": "monologue",
+  "title": "Planes para el verano",
+  "prompt": "Powiedz o swoich planach na lato (ir a + bezokolicznik, querer, pensar). Dokąd, z kim, na jak długo, co chcesz robić?",
+  "model_answer": "Este verano voy a trabajar en julio en una cafetería para ganar un poco de dinero. En agosto voy a viajar a España con mi novia. Vamos a estar dos semanas en el norte: primero en San Sebastián y después en Santander. Queremos ir a la playa, comer pintxos y hacer rutas por la montaña. También pienso hacer un curso de español de una semana.",
+  "phrases": [
+   {
+    "en": "Voy a + bezokol.",
+    "pl": "Zamierzam…"
+   },
+   {
+    "en": "Pienso + bezokol.",
+    "pl": "Planuję…"
+   },
+   {
+    "en": "Queremos…",
+    "pl": "Chcemy…"
+   },
+   {
+    "en": "primero… después…",
+    "pl": "najpierw… potem…"
+   }
+  ]
+ },
+ {
+  "type": "roleplay",
+  "title": "En el restaurante",
+  "prompt": "Scenka: jesteś w restauracji. Zapytaj o stolik, zamów menú del día (pierwsze i drugie danie, napój), poproś o rachunek i zapytaj, czy można płacić kartą.",
+  "model_answer": "—Buenas tardes, ¿tienen mesa para dos?\n—Sí, pasen por aquí.\n—¿Qué hay de menú del día?\n—De primero, gazpacho o ensalada; de segundo, pollo asado o merluza.\n—Para mí, de primero el gazpacho y de segundo la merluza. Y para beber, agua sin gas, por favor.\n—Muy bien. ¿Y de postre?\n—Un flan, por favor.\n…\n—La cuenta, por favor. ¿Se puede pagar con tarjeta?\n—Sí, claro.",
+  "phrases": [
+   {
+    "en": "¿Tienen mesa para dos?",
+    "pl": "Mają państwo stolik dla dwóch?"
+   },
+   {
+    "en": "De primero… / De segundo…",
+    "pl": "Na pierwsze… / Na drugie…"
+   },
+   {
+    "en": "Para mí…",
+    "pl": "Dla mnie…"
+   },
+   {
+    "en": "La cuenta, por favor.",
+    "pl": "Poproszę rachunek."
+   },
+   {
+    "en": "¿Se puede pagar con tarjeta?",
+    "pl": "Można zapłacić kartą?"
+   }
+  ]
+ },
+ {
+  "type": "roleplay",
+  "title": "Preguntar el camino",
+  "prompt": "Scenka: jesteś w obcym mieście. Zatrzymaj przechodnia (usted), zapytaj, jak dojść do muzeum, czy jest daleko i czy jest po drodze apteka.",
+  "model_answer": "—Perdone, ¿sabe dónde está el Museo de Bellas Artes?\n—Sí, está cerca. Siga todo recto por esta calle y gire la segunda a la derecha. El museo está al final de la calle, enfrente de un parque.\n—¿Está lejos?\n—No, a unos diez minutos andando.\n—¿Y hay una farmacia por aquí?\n—Sí, hay una en la esquina, al lado del banco.\n—Muchas gracias.\n—De nada.",
+  "phrases": [
+   {
+    "en": "Perdone, ¿sabe dónde está…?",
+    "pl": "Przepraszam, czy wie pan, gdzie jest…?"
+   },
+   {
+    "en": "Siga todo recto.",
+    "pl": "Proszę iść prosto."
+   },
+   {
+    "en": "Gire la segunda a la derecha.",
+    "pl": "Proszę skręcić w drugą w prawo."
+   },
+   {
+    "en": "¿Está lejos?",
+    "pl": "Czy to daleko?"
+   }
+  ]
+ },
+ {
+  "type": "roleplay",
+  "title": "En la tienda de ropa",
+  "prompt": "Scenka: kupujesz kurtkę. Zapytaj o rozmiar i kolor, czy możesz przymierzyć, ile kosztuje; powiedz, że jest za duża i poproś o mniejszą.",
+  "model_answer": "—Hola, buenos días. Busco una chaqueta para el invierno.\n—¿Qué talla usa?\n—La M. ¿La tienen en azul?\n—Sí, aquí tiene.\n—¿Puedo probármela?\n—Claro, los probadores están al fondo.\n…\n—Me queda un poco grande. ¿Tiene una talla más pequeña?\n—Sí, la S. Tome.\n—Esta me queda bien. ¿Cuánto cuesta?\n—Setenta euros.\n—Vale, me la llevo.",
+  "phrases": [
+   {
+    "en": "Busco…",
+    "pl": "Szukam…"
+   },
+   {
+    "en": "¿Qué talla usa?",
+    "pl": "Jaki rozmiar pan nosi?"
+   },
+   {
+    "en": "¿Puedo probármela?",
+    "pl": "Mogę ją przymierzyć?"
+   },
+   {
+    "en": "Me queda grande / bien.",
+    "pl": "Jest na mnie za duża / dobrze leży."
+   },
+   {
+    "en": "Me la llevo.",
+    "pl": "Biorę ją."
+   }
+  ]
+ },
+ {
+  "type": "photo",
+  "title": "Describe una foto: en la playa",
+  "prompt": "Wyobraź sobie zdjęcie: rodzina na plaży latem. Opisz: kto tam jest, co robią (estar + gerundio), jaka jest pogoda, co jest w tle. Na koniec powiedz, czy lubisz takie wakacje.",
+  "model_answer": "En la foto hay una familia en la playa. Creo que son los padres y dos niños. El padre está leyendo un libro debajo de una sombrilla y la madre está tomando el sol. Los niños están jugando con la arena cerca del agua. Hace sol y parece que hace mucho calor. Al fondo hay barcos y algunas personas nadando. A mí me gustan estas vacaciones, pero prefiero la montaña porque no me gusta el calor.",
+  "phrases": [
+   {
+    "en": "En la foto hay…",
+    "pl": "Na zdjęciu jest/są…"
+   },
+   {
+    "en": "En primer plano / al fondo",
+    "pl": "Na pierwszym planie / w tle"
+   },
+   {
+    "en": "Está + gerundio",
+    "pl": "(ktoś) robi coś teraz"
+   },
+   {
+    "en": "Parece que…",
+    "pl": "Wygląda na to, że…"
+   }
+  ]
+ },
+ {
+  "type": "questions",
+  "title": "Comida y gustos",
+  "prompt": "Odpowiedz na pytania:\n• ¿Qué te gusta comer?\n• ¿Hay algo que no te gusta?\n• ¿Sabes cocinar? ¿Qué cocinas?\n• ¿Cuál es un plato típico de tu país?",
+  "model_answer": "Me gusta mucho la comida italiana, sobre todo la pasta, y también me encanta la paella. No me gusta nada el hígado ni las aceitunas. Sé cocinar cosas sencillas: tortilla, pasta con tomate y sopas. Un plato típico de Polonia son los pierogi: son como empanadillas con patata y queso, o con carne. Los comemos mucho en Navidad.",
+  "phrases": [
+   {
+    "en": "Me encanta / no me gusta nada…",
+    "pl": "Uwielbiam / w ogóle nie lubię…"
+   },
+   {
+    "en": "sobre todo",
+    "pl": "przede wszystkim"
+   },
+   {
+    "en": "Sé cocinar…",
+    "pl": "Umiem gotować…"
+   },
+   {
+    "en": "Un plato típico es…",
+    "pl": "Typowe danie to…"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2279 @@
+[
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ en una tienda. (trabajar)"
+  },
+  "answers": [
+   "trabajo"
+  ],
+  "explanation": "-ar, yo → -o.",
+  "distractor_notes": null,
+  "position": 0
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Tú ___ café? (tomar)"
+  },
+  "answers": [
+   "tomas"
+  ],
+  "explanation": "-ar, tú → -as.",
+  "distractor_notes": null,
+  "position": 1
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Mi madre ___ en el hospital. (trabajar)"
+  },
+  "answers": [
+   "trabaja"
+  ],
+  "explanation": "-ar, ella → -a.",
+  "distractor_notes": null,
+  "position": 2
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Nosotros ___ español. (estudiar)"
+  },
+  "answers": [
+   "estudiamos"
+  ],
+  "explanation": "-amos.",
+  "distractor_notes": null,
+  "position": 3
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Vosotros ___ en Madrid? (vivir)"
+  },
+  "answers": [
+   "vivís"
+  ],
+  "explanation": "-ir, vosotros → -ís.",
+  "distractor_notes": null,
+  "position": 4
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ellos ___ mucho. (leer)"
+  },
+  "answers": [
+   "leen"
+  ],
+  "explanation": "-er, ellos → -en.",
+  "distractor_notes": null,
+  "position": 5
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ la ventana. (abrir)"
+  },
+  "answers": [
+   "abro"
+  ],
+  "explanation": "-o.",
+  "distractor_notes": null,
+  "position": 6
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Tú ___ muy bien. (cantar)"
+  },
+  "answers": [
+   "cantas"
+  ],
+  "explanation": "-as.",
+  "distractor_notes": null,
+  "position": 7
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ veintidós años. (tener)"
+  },
+  "answers": [
+   "tengo"
+  ],
+  "explanation": "tener → tengo.",
+  "distractor_notes": null,
+  "position": 8
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ella ___ dos hermanos. (tener)"
+  },
+  "answers": [
+   "tiene"
+  ],
+  "explanation": "tener → tiene.",
+  "distractor_notes": null,
+  "position": 9
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ deporte. (hacer)"
+  },
+  "answers": [
+   "hago"
+  ],
+  "explanation": "hacer → hago.",
+  "distractor_notes": null,
+  "position": 10
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Qué ___ tú los sábados? (hacer)"
+  },
+  "answers": [
+   "haces"
+  ],
+  "explanation": "hacer → haces.",
+  "distractor_notes": null,
+  "position": 11
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ a la universidad en autobús. (ir)"
+  },
+  "answers": [
+   "voy"
+  ],
+  "explanation": "ir → voy.",
+  "distractor_notes": null,
+  "position": 12
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Nosotros ___ al cine. (ir)"
+  },
+  "answers": [
+   "vamos"
+  ],
+  "explanation": "ir → vamos.",
+  "distractor_notes": null,
+  "position": 13
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿___ (tú) venir conmigo? (querer)"
+  },
+  "answers": [
+   "quieres"
+  ],
+  "explanation": "e→ie.",
+  "distractor_notes": null,
+  "position": 14
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Nosotros ___ viajar. (querer)"
+  },
+  "answers": [
+   "queremos"
+  ],
+  "explanation": "nosotros bez zmiany.",
+  "distractor_notes": null,
+  "position": 15
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿___ (yo) pagar con tarjeta? (poder)"
+  },
+  "answers": [
+   "puedo"
+  ],
+  "explanation": "o→ue.",
+  "distractor_notes": null,
+  "position": 16
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "La clase ___ a las nueve. (empezar)"
+  },
+  "answers": [
+   "empieza"
+  ],
+  "explanation": "e→ie.",
+  "distractor_notes": null,
+  "position": 17
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ ocho horas. (dormir)"
+  },
+  "answers": [
+   "duermo"
+  ],
+  "explanation": "o→ue.",
+  "distractor_notes": null,
+  "position": 18
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿A qué hora ___ (tú) a casa? (volver)"
+  },
+  "answers": [
+   "vuelves"
+  ],
+  "explanation": "o→ue.",
+  "distractor_notes": null,
+  "position": 19
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo siempre ___ pescado. (pedir)"
+  },
+  "answers": [
+   "pido"
+  ],
+  "explanation": "e→i.",
+  "distractor_notes": null,
+  "position": 20
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo no ___ la respuesta. (saber)"
+  },
+  "answers": [
+   "sé"
+  ],
+  "explanation": "saber → sé.",
+  "distractor_notes": null,
+  "position": 21
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ a tu hermana. (conocer)"
+  },
+  "answers": [
+   "conozco"
+  ],
+  "explanation": "conocer → conozco.",
+  "distractor_notes": null,
+  "position": 22
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ de casa a las ocho. (salir)"
+  },
+  "answers": [
+   "salgo"
+  ],
+  "explanation": "salir → salgo.",
+  "distractor_notes": null,
+  "position": 23
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Mañana ___ (yo) a las diez. (venir)"
+  },
+  "answers": [
+   "vengo"
+  ],
+  "explanation": "venir → vengo.",
+  "distractor_notes": null,
+  "position": 24
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Qué ___ el profesor? (decir)"
+  },
+  "answers": [
+   "dice"
+  ],
+  "explanation": "decir → dice.",
+  "distractor_notes": null,
+  "position": 25
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ las llaves aquí. (poner)"
+  },
+  "answers": [
+   "pongo"
+  ],
+  "explanation": "poner → pongo.",
+  "distractor_notes": null,
+  "position": 26
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo me ___ a las siete. (levantarse)"
+  },
+  "answers": [
+   "levanto"
+  ],
+  "explanation": "me levanto.",
+  "distractor_notes": null,
+  "position": 27
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Cómo te ___? (llamarse)"
+  },
+  "answers": [
+   "llamas"
+  ],
+  "explanation": "te llamas.",
+  "distractor_notes": null,
+  "position": 28
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – czas teraźniejszy",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ellos se ___ tarde. (acostarse)"
+  },
+  "answers": [
+   "acuestan"
+  ],
+  "explanation": "o→ue: se acuestan.",
+  "distractor_notes": null,
+  "position": 29
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ayer (yo) ___ en un restaurante. (comer)"
+  },
+  "answers": [
+   "comí"
+  ],
+  "explanation": "-er, yo → -í.",
+  "distractor_notes": null,
+  "position": 30
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "El sábado (yo) ___ con Marta. (hablar)"
+  },
+  "answers": [
+   "hablé"
+  ],
+  "explanation": "-ar, yo → -é.",
+  "distractor_notes": null,
+  "position": 31
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Qué ___ (tú) ayer? (hacer)"
+  },
+  "answers": [
+   "hiciste"
+  ],
+  "explanation": "hacer → hiciste.",
+  "distractor_notes": null,
+  "position": 32
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ella ___ a Londres. (viajar)"
+  },
+  "answers": [
+   "viajó"
+  ],
+  "explanation": "-ar, ella → -ó.",
+  "distractor_notes": null,
+  "position": 33
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Nosotros ___ al museo. (ir)"
+  },
+  "answers": [
+   "fuimos"
+  ],
+  "explanation": "ir → fuimos.",
+  "distractor_notes": null,
+  "position": 34
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ellos ___ tarde. (llegar)"
+  },
+  "answers": [
+   "llegaron"
+  ],
+  "explanation": "-aron.",
+  "distractor_notes": null,
+  "position": 35
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ un examen. (tener)"
+  },
+  "answers": [
+   "tuve"
+  ],
+  "explanation": "tener → tuve.",
+  "distractor_notes": null,
+  "position": 36
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Dónde ___ (tú) el verano? (pasar)"
+  },
+  "answers": [
+   "pasaste"
+  ],
+  "explanation": "-aste.",
+  "distractor_notes": null,
+  "position": 37
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Mi abuelo ___ en 1950. (nacer)"
+  },
+  "answers": [
+   "nació"
+  ],
+  "explanation": "-ió.",
+  "distractor_notes": null,
+  "position": 38
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ a las tres. (llegar)"
+  },
+  "answers": [
+   "llegué"
+  ],
+  "explanation": "g → gu.",
+  "distractor_notes": null,
+  "position": 39
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿___ (tú) la película? (ver)"
+  },
+  "answers": [
+   "viste"
+  ],
+  "explanation": "ver → viste.",
+  "distractor_notes": null,
+  "position": 40
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "El viaje ___ fantástico. (ser)"
+  },
+  "answers": [
+   "fue"
+  ],
+  "explanation": "ser → fue.",
+  "distractor_notes": null,
+  "position": 41
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Nosotros ___ en un hotel. (estar)"
+  },
+  "answers": [
+   "estuvimos"
+  ],
+  "explanation": "estar → estuvimos.",
+  "distractor_notes": null,
+  "position": 42
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Él no ___ venir. (poder)"
+  },
+  "answers": [
+   "pudo"
+  ],
+  "explanation": "poder → pudo.",
+  "distractor_notes": null,
+  "position": 43
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ellos me ___ un regalo. (dar)"
+  },
+  "answers": [
+   "dieron"
+  ],
+  "explanation": "dar → dieron.",
+  "distractor_notes": null,
+  "position": 44
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ las fotos en Instagram. (poner)"
+  },
+  "answers": [
+   "puse"
+  ],
+  "explanation": "poner → puse.",
+  "distractor_notes": null,
+  "position": 45
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "¿Qué te ___ tu madre? (decir)"
+  },
+  "answers": [
+   "dijo"
+  ],
+  "explanation": "decir → dijo.",
+  "distractor_notes": null,
+  "position": 46
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ayer ___ (yo) con tarjeta. (pagar)"
+  },
+  "answers": [
+   "pagué"
+  ],
+  "explanation": "g → gu.",
+  "distractor_notes": null,
+  "position": 47
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Yo ___ a estudiar el año pasado. (empezar)"
+  },
+  "answers": [
+   "empecé"
+  ],
+  "explanation": "z → c.",
+  "distractor_notes": null,
+  "position": 48
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Odmiana – pretérito indefinido",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Ellos ___ en Roma dos años. (vivir)"
+  },
+  "answers": [
+   "vivieron"
+  ],
+  "explanation": "-ieron.",
+  "distractor_notes": null,
+  "position": 49
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ agua está fría.",
+   "options": [
+    "El",
+    "La",
+    "Los"
+   ]
+  },
+  "answers": [
+   "El"
+  ],
+  "explanation": "El agua – rodzaj żeński, ale rodzajnik el (akcentowane a-).",
+  "distractor_notes": null,
+  "position": 50
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ mano me duele.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "La"
+  ],
+  "explanation": "La mano – wyjątek: żeński mimo -o.",
+  "distractor_notes": null,
+  "position": 51
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ día es muy bonito.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "El"
+  ],
+  "explanation": "El día – męski mimo -a.",
+  "distractor_notes": null,
+  "position": 52
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ mapa está en la mesa.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "El"
+  ],
+  "explanation": "El mapa – męski.",
+  "distractor_notes": null,
+  "position": 53
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ problema es grave.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "El"
+  ],
+  "explanation": "Słowa na -ma pochodzenia greckiego: el problema, el tema, el idioma.",
+  "distractor_notes": null,
+  "position": 54
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ canción es preciosa.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "La"
+  ],
+  "explanation": "Rzeczowniki na -ción są żeńskie.",
+  "distractor_notes": null,
+  "position": 55
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ ciudad es muy grande.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "La"
+  ],
+  "explanation": "Na -dad: żeńskie.",
+  "distractor_notes": null,
+  "position": 56
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ foto es de mi familia.",
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  "answers": [
+   "La"
+  ],
+  "explanation": "La foto (= la fotografía).",
+  "distractor_notes": null,
+  "position": 57
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Tengo ___ perro y dos gatos.",
+   "options": [
+    "un",
+    "una",
+    "uno"
+   ]
+  },
+  "answers": [
+   "un"
+  ],
+  "explanation": "Przed rzeczownikiem: un (uno stoi samodzielnie).",
+  "distractor_notes": null,
+  "position": 58
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Mi padre es ___ médico.",
+   "options": [
+    "—",
+    "un",
+    "el"
+   ]
+  },
+  "answers": [
+   "—"
+  ],
+  "explanation": "Zawód po ser bez rodzajnika: es médico.",
+  "distractor_notes": null,
+  "position": 59
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Me gusta ___ fútbol.",
+   "options": [
+    "el",
+    "un",
+    "—"
+   ]
+  },
+  "answers": [
+   "el"
+  ],
+  "explanation": "Po gustar rodzajnik określony: me gusta el fútbol.",
+  "distractor_notes": null,
+  "position": 60
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Juego ___ tenis los lunes.",
+   "options": [
+    "al",
+    "el",
+    "a el"
+   ]
+  },
+  "answers": [
+   "al"
+  ],
+  "explanation": "Jugar a + el = al.",
+  "distractor_notes": null,
+  "position": 61
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Vengo ___ supermercado.",
+   "options": [
+    "del",
+    "de el",
+    "el"
+   ]
+  },
+  "answers": [
+   "del"
+  ],
+  "explanation": "de + el = del.",
+  "distractor_notes": null,
+  "position": 62
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "¿Hay ___ farmacia por aquí?",
+   "options": [
+    "una",
+    "la",
+    "—"
+   ]
+  },
+  "answers": [
+   "una"
+  ],
+  "explanation": "Po hay rodzajnik nieokreślony.",
+  "distractor_notes": null,
+  "position": 63
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Rodzajniki i rodzaj rzeczowników",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ lunes tengo clase.",
+   "options": [
+    "El",
+    "En el",
+    "En"
+   ]
+  },
+  "answers": [
+   "El"
+  ],
+  "explanation": "Dni tygodnia z rodzajnikiem, bez en.",
+  "distractor_notes": null,
+  "position": 64
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Vivo ___ Madrid."
+  },
+  "answers": [
+   "en"
+  ],
+  "explanation": "Miejsce → en.",
+  "distractor_notes": null,
+  "position": 65
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Voy ___ la playa."
+  },
+  "answers": [
+   "a"
+  ],
+  "explanation": "Kierunek → a.",
+  "distractor_notes": null,
+  "position": 66
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Soy ___ Polonia."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "Pochodzenie → de.",
+  "distractor_notes": null,
+  "position": 67
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Salgo ___ casa a las ocho."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "Skąd → de.",
+  "distractor_notes": null,
+  "position": 68
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Voy al trabajo ___ coche."
+  },
+  "answers": [
+   "en"
+  ],
+  "explanation": "Środek transportu → en (ale: a pie).",
+  "distractor_notes": null,
+  "position": 69
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Voy al trabajo ___ pie."
+  },
+  "answers": [
+   "a"
+  ],
+  "explanation": "a pie = pieszo.",
+  "distractor_notes": null,
+  "position": 70
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Visito ___ mis abuelos."
+  },
+  "answers": [
+   "a"
+  ],
+  "explanation": "„a” osobowe przed osobą jako dopełnieniem.",
+  "distractor_notes": null,
+  "position": 71
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "La clase empieza ___ las nueve."
+  },
+  "answers": [
+   "a"
+  ],
+  "explanation": "Godzina → a las.",
+  "distractor_notes": null,
+  "position": 72
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Estamos ___ diciembre."
+  },
+  "answers": [
+   "en"
+  ],
+  "explanation": "Miesiąc → en.",
+  "distractor_notes": null,
+  "position": 73
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Trabajo ___ lunes a viernes."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "de lunes a viernes = od poniedziałku do piątku.",
+  "distractor_notes": null,
+  "position": 74
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Un café ___ leche."
+  },
+  "answers": [
+   "con"
+  ],
+  "explanation": "con leche.",
+  "distractor_notes": null,
+  "position": 75
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Un bocadillo ___ jamón."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "Z czego zrobione → de.",
+  "distractor_notes": null,
+  "position": 76
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Pienso ___ ti."
+  },
+  "answers": [
+   "en"
+  ],
+  "explanation": "pensar en.",
+  "distractor_notes": null,
+  "position": 77
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Hablamos ___ la película."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "hablar de = mówić o.",
+  "distractor_notes": null,
+  "position": 78
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Estoy ___ casa."
+  },
+  "answers": [
+   "en"
+  ],
+  "explanation": "estar en casa.",
+  "distractor_notes": null,
+  "position": 79
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Przyimki",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "El libro está ___ la mesa."
+  },
+  "answers": [
+   "en"
+  ],
+  "explanation": "en = na / w.",
+  "distractor_notes": null,
+  "position": 80
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Hace ___ calor.",
+   "options": [
+    "mucho",
+    "muy"
+   ]
+  },
+  "answers": [
+   "mucho"
+  ],
+  "explanation": "Mucho + rzeczownik (calor).",
+  "distractor_notes": null,
+  "position": 81
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Estoy ___ cansado.",
+   "options": [
+    "muy",
+    "mucho"
+   ]
+  },
+  "answers": [
+   "muy"
+  ],
+  "explanation": "Muy + przymiotnik.",
+  "distractor_notes": null,
+  "position": 82
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Trabajo ___.",
+   "options": [
+    "mucho",
+    "muy"
+   ]
+  },
+  "answers": [
+   "mucho"
+  ],
+  "explanation": "Po czasowniku: mucho.",
+  "distractor_notes": null,
+  "position": 83
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "No ___ nadar.",
+   "options": [
+    "sé",
+    "conozco"
+   ]
+  },
+  "answers": [
+   "sé"
+  ],
+  "explanation": "Umiejętność → saber.",
+  "distractor_notes": null,
+  "position": 84
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "___ a tu hermano.",
+   "options": [
+    "Conozco",
+    "Sé"
+   ]
+  },
+  "answers": [
+   "Conozco"
+  ],
+  "explanation": "Osoba → conocer.",
+  "distractor_notes": null,
+  "position": 85
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Voy a ___ la cuenta.",
+   "options": [
+    "pedir",
+    "preguntar"
+   ]
+  },
+  "answers": [
+   "pedir"
+  ],
+  "explanation": "Prosić o coś → pedir.",
+  "distractor_notes": null,
+  "position": 86
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Voy a ___ dónde está el baño.",
+   "options": [
+    "preguntar",
+    "pedir"
+   ]
+  },
+  "answers": [
+   "preguntar"
+  ],
+  "explanation": "Pytać → preguntar.",
+  "distractor_notes": null,
+  "position": 87
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "—No me gusta el té. —A mí ___.",
+   "options": [
+    "tampoco",
+    "también"
+   ]
+  },
+  "answers": [
+   "tampoco"
+  ],
+  "explanation": "Zgoda z przeczeniem.",
+  "distractor_notes": null,
+  "position": 88
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Mi hermano no estudia ___ trabaja.",
+   "options": [
+    "ni",
+    "o",
+    "y"
+   ]
+  },
+  "answers": [
+   "ni"
+  ],
+  "explanation": "no … ni = ani … ani.",
+  "distractor_notes": null,
+  "position": 89
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "¿___ es tu cumpleaños?",
+   "options": [
+    "Cuándo",
+    "Cuánto",
+    "Cuál"
+   ]
+  },
+  "answers": [
+   "Cuándo"
+  ],
+  "explanation": "Kiedy? → cuándo.",
+  "distractor_notes": null,
+  "position": 90
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "¿___ cuesta?",
+   "options": [
+    "Cuánto",
+    "Cuándo",
+    "Qué"
+   ]
+  },
+  "answers": [
+   "Cuánto"
+  ],
+  "explanation": "Ile? → cuánto.",
+  "distractor_notes": null,
+  "position": 91
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "¿___ es tu número de teléfono?",
+   "options": [
+    "Cuál",
+    "Qué",
+    "Quién"
+   ]
+  },
+  "answers": [
+   "Cuál"
+  ],
+  "explanation": "Przed ser + wybór z wielu → cuál.",
+  "distractor_notes": null,
+  "position": 92
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "¿___ hermanos tienes?",
+   "options": [
+    "Cuántos",
+    "Cuántas",
+    "Cuánto"
+   ]
+  },
+  "answers": [
+   "Cuántos"
+  ],
+  "explanation": "hermanos (m., l.mn.) → cuántos.",
+  "distractor_notes": null,
+  "position": 93
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Es ___ restaurante muy bueno.",
+   "options": [
+    "un",
+    "uno"
+   ]
+  },
+  "answers": [
+   "un"
+  ],
+  "explanation": "un + rzeczownik.",
+  "distractor_notes": null,
+  "position": 94
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Tengo ___ amigos en Madrid.",
+   "options": [
+    "algunos",
+    "algún",
+    "alguno"
+   ]
+  },
+  "answers": [
+   "algunos"
+  ],
+  "explanation": "l.mn. → algunos.",
+  "distractor_notes": null,
+  "position": 95
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "No hay ___ problema.",
+   "options": [
+    "ningún",
+    "ninguno",
+    "nada"
+   ]
+  },
+  "answers": [
+   "ningún"
+  ],
+  "explanation": "ningún + rzeczownik m.",
+  "distractor_notes": null,
+  "position": 96
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Estudio ___ el examen.",
+   "options": [
+    "para",
+    "por"
+   ]
+  },
+  "answers": [
+   "para"
+  ],
+  "explanation": "Cel/termin.",
+  "distractor_notes": null,
+  "position": 97
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Gracias ___ venir.",
+   "options": [
+    "por",
+    "para"
+   ]
+  },
+  "answers": [
+   "por"
+  ],
+  "explanation": "gracias por.",
+  "distractor_notes": null,
+  "position": 98
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Este es ___ libro. (mój)",
+   "options": [
+    "mi",
+    "mío",
+    "me"
+   ]
+  },
+  "answers": [
+   "mi"
+  ],
+  "explanation": "Przed rzeczownikiem: mi.",
+  "distractor_notes": null,
+  "position": 99
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Wybór słowa",
+  "task_type": "mc_cloze",
+  "instruction": "Wybierz słowo, które pasuje do luki.",
+  "prompt": {
+   "question": "Ese libro es ___. (mój)",
+   "options": [
+    "mío",
+    "mi",
+    "me"
+   ]
+  },
+  "answers": [
+   "mío"
+  ],
+  "explanation": "Po ser: mío.",
+  "distractor_notes": null,
+  "position": 100
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "15 = ___"
+  },
+  "answers": [
+   "quince"
+  ],
+  "explanation": "15 – quince.",
+  "distractor_notes": null,
+  "position": 101
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "16 = ___"
+  },
+  "answers": [
+   "dieciséis"
+  ],
+  "explanation": "16 – dieciséis (jedno słowo, akcent).",
+  "distractor_notes": null,
+  "position": 102
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "21 = ___"
+  },
+  "answers": [
+   "veintiuno"
+  ],
+  "explanation": "21 – veintiuno.",
+  "distractor_notes": null,
+  "position": 103
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "30 = ___"
+  },
+  "answers": [
+   "treinta"
+  ],
+  "explanation": "30 – treinta.",
+  "distractor_notes": null,
+  "position": 104
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "45 = ___ y cinco"
+  },
+  "answers": [
+   "cuarenta"
+  ],
+  "explanation": "45 – cuarenta y cinco.",
+  "distractor_notes": null,
+  "position": 105
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "100 = ___"
+  },
+  "answers": [
+   "cien"
+  ],
+  "explanation": "100 – cien (101 – ciento uno).",
+  "distractor_notes": null,
+  "position": 106
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "500 = ___"
+  },
+  "answers": [
+   "quinientos"
+  ],
+  "explanation": "500 – quinientos (nieregularne).",
+  "distractor_notes": null,
+  "position": 107
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "1000 = ___"
+  },
+  "answers": [
+   "mil"
+  ],
+  "explanation": "1000 – mil.",
+  "distractor_notes": null,
+  "position": 108
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "13:00 – Es ___ una."
+  },
+  "answers": [
+   "la"
+  ],
+  "explanation": "Es la una (l.p.).",
+  "distractor_notes": null,
+  "position": 109
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "15:00 – ___ las tres."
+  },
+  "answers": [
+   "son"
+  ],
+  "explanation": "Son las tres.",
+  "distractor_notes": null,
+  "position": 110
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "8:30 – Son las ocho y ___."
+  },
+  "answers": [
+   "media"
+  ],
+  "explanation": "y media = wpół do.",
+  "distractor_notes": null,
+  "position": 111
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "9:15 – Son las nueve y ___."
+  },
+  "answers": [
+   "cuarto"
+  ],
+  "explanation": "y cuarto = kwadrans po.",
+  "distractor_notes": null,
+  "position": 112
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "10:45 – Son las once ___ cuarto."
+  },
+  "answers": [
+   "menos"
+  ],
+  "explanation": "menos cuarto = za kwadrans.",
+  "distractor_notes": null,
+  "position": 113
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "styczeń = ___"
+  },
+  "answers": [
+   "enero"
+  ],
+  "explanation": "Miesiące małą literą: enero.",
+  "distractor_notes": null,
+  "position": 114
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "lipiec = ___"
+  },
+  "answers": [
+   "julio"
+  ],
+  "explanation": "julio.",
+  "distractor_notes": null,
+  "position": 115
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Liczby, godziny i daty",
+  "task_type": "open_cloze",
+  "instruction": "Wpisz brakujące słowo lub formę.",
+  "prompt": {
+   "question": "Moje urodziny są 5 maja: Mi cumpleaños es el cinco ___ mayo."
+  },
+  "answers": [
+   "de"
+  ],
+  "explanation": "el cinco de mayo.",
+  "distractor_notes": null,
+  "position": 116
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Poproszę rachunek."
+  },
+  "answers": [
+   "La cuenta, por favor.",
+   "¿Me trae la cuenta, por favor?"
+  ],
+  "explanation": "La cuenta, por favor.",
+  "distractor_notes": null,
+  "position": 117
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Ile to kosztuje?"
+  },
+  "answers": [
+   "¿Cuánto cuesta?",
+   "¿Cuánto es?"
+  ],
+  "explanation": "costar.",
+  "distractor_notes": null,
+  "position": 118
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Gdzie jest łazienka?"
+  },
+  "answers": [
+   "¿Dónde está el baño?",
+   "¿Dónde están los servicios?"
+  ],
+  "explanation": "dónde está.",
+  "distractor_notes": null,
+  "position": 119
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Nie rozumiem."
+  },
+  "answers": [
+   "No entiendo.",
+   "No lo entiendo."
+  ],
+  "explanation": "entender.",
+  "distractor_notes": null,
+  "position": 120
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Możesz powtórzyć?"
+  },
+  "answers": [
+   "¿Puedes repetir?",
+   "¿Puedes repetirlo?",
+   "¿Puede repetir?"
+  ],
+  "explanation": "poder + repetir.",
+  "distractor_notes": null,
+  "position": 121
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Mam dwadzieścia lat."
+  },
+  "answers": [
+   "Tengo veinte años."
+  ],
+  "explanation": "tener + años.",
+  "distractor_notes": null,
+  "position": 122
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Jestem głodny."
+  },
+  "answers": [
+   "Tengo hambre."
+  ],
+  "explanation": "tener hambre.",
+  "distractor_notes": null,
+  "position": 123
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Jest zimno."
+  },
+  "answers": [
+   "Hace frío."
+  ],
+  "explanation": "hacer frío.",
+  "distractor_notes": null,
+  "position": 124
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Która godzina?"
+  },
+  "answers": [
+   "¿Qué hora es?"
+  ],
+  "explanation": "ser + hora.",
+  "distractor_notes": null,
+  "position": 125
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Mówię trochę po hiszpańsku."
+  },
+  "answers": [
+   "Hablo un poco de español."
+  ],
+  "explanation": "un poco de español.",
+  "distractor_notes": null,
+  "position": 126
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Jestem z Polski."
+  },
+  "answers": [
+   "Soy de Polonia."
+  ],
+  "explanation": "ser de.",
+  "distractor_notes": null,
+  "position": 127
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Lubię podróżować."
+  },
+  "answers": [
+   "Me gusta viajar."
+  ],
+  "explanation": "gustar + bezokolicznik.",
+  "distractor_notes": null,
+  "position": 128
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Muszę iść."
+  },
+  "answers": [
+   "Tengo que irme.",
+   "Me tengo que ir."
+  ],
+  "explanation": "tener que + irse.",
+  "distractor_notes": null,
+  "position": 129
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Nie ma za co."
+  },
+  "answers": [
+   "De nada."
+  ],
+  "explanation": "de nada.",
+  "distractor_notes": null,
+  "position": 130
+ },
+ {
+  "module": "use_of_english",
+  "level": "A2",
+  "topic": "Tłumaczenia – zwroty",
+  "task_type": "translation",
+  "instruction": "Przetłumacz na hiszpański.",
+  "prompt": {
+   "question": "Do zobaczenia jutro!"
+  },
+  "answers": [
+   "¡Hasta mañana!",
+   "Hasta mañana."
+  ],
+  "explanation": "hasta mañana.",
+  "distractor_notes": null,
+  "position": 131
+ }
+]

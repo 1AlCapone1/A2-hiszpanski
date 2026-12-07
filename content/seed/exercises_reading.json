@@ -1,0 +1,812 @@
+[
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "rutina",
+  "reading_title": "Un día normal de Lucía",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Cómo va Lucía a la universidad?",
+   "options": [
+    "A pie",
+    "En autobús",
+    "En bicicleta",
+    "En coche"
+   ]
+  },
+  "answers": [
+   "A pie"
+  ],
+  "explanation": "„voy a la facultad a pie”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "rutina",
+  "reading_title": "Un día normal de Lucía",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Dónde come Lucía entre semana?",
+   "options": [
+    "En el comedor de la universidad",
+    "En casa",
+    "En un restaurante",
+    "En la biblioteca"
+   ]
+  },
+  "answers": [
+   "En el comedor de la universidad"
+  ],
+  "explanation": "„como en el comedor de la universidad”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "rutina",
+  "reading_title": "Un día normal de Lucía",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Lucía tiene prácticas de laboratorio todos los días.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Falso"
+  ],
+  "explanation": "Tylko we wtorki i czwartki."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "rutina",
+  "reading_title": "Un día normal de Lucía",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Las compañeras de piso de Lucía son portuguesas.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Verdadero"
+  ],
+  "explanation": "„dos chicas de Portugal”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "rutina",
+  "reading_title": "Un día normal de Lucía",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Lucía tiene un perro.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "No se dice"
+  ],
+  "explanation": "Tekst nic nie mówi o zwierzętach."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "rutina",
+  "reading_title": "Un día normal de Lucía",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué hace Lucía los fines de semana si hace buen tiempo?",
+   "options": [
+    "Pasea por la Plaza Mayor",
+    "Va al laboratorio",
+    "Estudia en la biblioteca",
+    "Trabaja"
+   ]
+  },
+  "answers": [
+   "Pasea por la Plaza Mayor"
+  ],
+  "explanation": "Ostatnie zdanie."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "ciudad",
+  "reading_title": "Mi barrio",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Cómo es el piso del autor?",
+   "options": [
+    "Está en la tercera planta y no tiene ascensor",
+    "Es muy grande y tiene ascensor",
+    "Está en la planta baja",
+    "Tiene un jardín"
+   ]
+  },
+  "answers": [
+   "Está en la tercera planta y no tiene ascensor"
+  ],
+  "explanation": "Akapit 1."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "ciudad",
+  "reading_title": "Mi barrio",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Por qué hay restaurantes de muchos países?",
+   "options": [
+    "Porque vive gente de muchos países",
+    "Porque hay muchos turistas",
+    "Porque son baratos",
+    "Porque está cerca del mercado"
+   ]
+  },
+  "answers": [
+   "Porque vive gente de muchos países"
+  ],
+  "explanation": "„vive gente de muchos países, por eso…”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "ciudad",
+  "reading_title": "Mi barrio",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El autor compra pescado en el mercado de San Fernando.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Verdadero"
+  ],
+  "explanation": "„Allí compro el pescado y el queso”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "ciudad",
+  "reading_title": "Mi barrio",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Al autor le gusta el ruido por la noche.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Falso"
+  ],
+  "explanation": "To mu się najmniej podoba."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "ciudad",
+  "reading_title": "Mi barrio",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El autor trabaja en un restaurante indio.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "No se dice"
+  ],
+  "explanation": "Brak informacji o jego pracy."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "ciudad",
+  "reading_title": "Mi barrio",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué recomienda el autor?",
+   "options": [
+    "Visitar el barrio por la tarde",
+    "Visitar el barrio por la mañana",
+    "No visitar el barrio en verano",
+    "Cenar en casa"
+   ]
+  },
+  "answers": [
+   "Visitar el barrio por la tarde"
+  ],
+  "explanation": "Ostatni akapit."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "viajes",
+  "reading_title": "Unas vacaciones en Andalucía",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Cómo viajaron de Sevilla a Córdoba?",
+   "options": [
+    "En tren",
+    "En avión",
+    "En coche",
+    "En autobús"
+   ]
+  },
+  "answers": [
+   "En tren"
+  ],
+  "explanation": "„fuimos a Córdoba en tren”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "viajes",
+  "reading_title": "Unas vacaciones en Andalucía",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Por qué no salían del hotel por la tarde en Sevilla?",
+   "options": [
+    "Porque hacía mucho calor",
+    "Porque llovía",
+    "Porque estaban cansados",
+    "Porque las tiendas estaban cerradas"
+   ]
+  },
+  "answers": [
+   "Porque hacía mucho calor"
+  ],
+  "explanation": "Ponad 40 stopni."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "viajes",
+  "reading_title": "Unas vacaciones en Andalucía",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El viaje de Sevilla a Córdoba duró menos de una hora.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Verdadero"
+  ],
+  "explanation": "45 minut."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "viajes",
+  "reading_title": "Unas vacaciones en Andalucía",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Para el autor, lo mejor fue Sevilla.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Falso"
+  ],
+  "explanation": "Najlepsza była Granada."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "viajes",
+  "reading_title": "Unas vacaciones en Andalucía",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Compraron las entradas de la Alhambra en la taquilla el mismo día.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "No se dice"
+  ],
+  "explanation": "Tekst mówi tylko, że trzeba kupować z wyprzedzeniem."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "viajes",
+  "reading_title": "Unas vacaciones en Andalucía",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué quieren hacer el año que viene?",
+   "options": [
+    "Volver y hablar más con la gente",
+    "Viajar a Francia",
+    "Vivir en Granada",
+    "Estudiar flamenco"
+   ]
+  },
+  "answers": [
+   "Volver y hablar más con la gente"
+  ],
+  "explanation": "Ostatnie zdanie."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "amigos",
+  "reading_title": "Un correo de Marco",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Por qué escribe Marco?",
+   "options": [
+    "Para contar que tiene trabajo nuevo",
+    "Para pedir dinero",
+    "Para invitar a Kamil a su boda",
+    "Para hablar de sus vacaciones"
+   ]
+  },
+  "answers": [
+   "Para contar que tiene trabajo nuevo"
+  ],
+  "explanation": "„tengo noticias: ¡he encontrado trabajo…!”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "amigos",
+  "reading_title": "Un correo de Marco",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué problema tiene el primer piso?",
+   "options": [
+    "Es muy caro",
+    "Está lejos",
+    "No tiene luz",
+    "Es muy pequeño"
+   ]
+  },
+  "answers": [
+   "Es muy caro"
+  ],
+  "explanation": "1100 euro miesięcznie."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "amigos",
+  "reading_title": "Un correo de Marco",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Marco ya conoce bien Barcelona.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Falso"
+  ],
+  "explanation": "„no conozco la ciudad”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "amigos",
+  "reading_title": "Un correo de Marco",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El tercer piso está cerca de la playa.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Verdadero"
+  ],
+  "explanation": "„está cerca de la playa”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "amigos",
+  "reading_title": "Un correo de Marco",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Marco va a vivir con su novia.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "No se dice"
+  ],
+  "explanation": "Brak informacji."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "amigos",
+  "reading_title": "Un correo de Marco",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué propone Marco?",
+   "options": [
+    "Que Kamil lo visite en abril",
+    "Que Kamil busque trabajo en Barcelona",
+    "Ir juntos a Polonia",
+    "Estudiar diseño"
+   ]
+  },
+  "answers": [
+   "Que Kamil lo visite en abril"
+  ],
+  "explanation": "„¿por qué no vienes a visitarme en abril?”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "comida",
+  "reading_title": "La comida en España",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿A qué hora es la comida principal?",
+   "options": [
+    "Entre las dos y las tres y media",
+    "A las doce",
+    "A las seis",
+    "A las nueve"
+   ]
+  },
+  "answers": [
+   "Entre las dos y las tres y media"
+  ],
+  "explanation": "Akapit 2."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "comida",
+  "reading_title": "La comida en España",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué incluye el menú del día?",
+   "options": [
+    "Dos platos, pan, bebida y postre o café",
+    "Solo un plato",
+    "Solo bebida y postre",
+    "Tapas variadas"
+   ]
+  },
+  "answers": [
+   "Dos platos, pan, bebida y postre o café"
+  ],
+  "explanation": "Akapit 2."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "comida",
+  "reading_title": "La comida en España",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "La cena suele ser más ligera que la comida.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Verdadero"
+  ],
+  "explanation": "„suele ser más ligera que la comida”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "comida",
+  "reading_title": "La comida en España",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Los españoles desayunan mucho.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Falso"
+  ],
+  "explanation": "„desayuna muy poco”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "comida",
+  "reading_title": "La comida en España",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El menú del día solo existe en Madrid.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "No se dice"
+  ],
+  "explanation": "Tekst nie mówi o konkretnych miastach."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "comida",
+  "reading_title": "La comida en España",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué es la sobremesa?",
+   "options": [
+    "Quedarse en la mesa hablando después de comer",
+    "Un postre típico",
+    "Una comida a media mañana",
+    "Un tipo de mesa"
+   ]
+  },
+  "answers": [
+   "Quedarse en la mesa hablando después de comer"
+  ],
+  "explanation": "Ostatni akapit."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "recuerdos",
+  "reading_title": "Cuando era pequeña",
+  "position": 0,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Dónde vivía la autora de pequeña?",
+   "options": [
+    "En un pueblo de Asturias",
+    "En Madrid",
+    "En Oviedo",
+    "En un pueblo de Andalucía"
+   ]
+  },
+  "answers": [
+   "En un pueblo de Asturias"
+  ],
+  "explanation": "Pierwsze zdanie."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "recuerdos",
+  "reading_title": "Cuando era pequeña",
+  "position": 1,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Qué hacía la autora antes de ir al colegio?",
+   "options": [
+    "Ayudaba a su abuelo",
+    "Jugaba a las cartas",
+    "Iba al río",
+    "Leía con su madre"
+   ]
+  },
+  "answers": [
+   "Ayudaba a su abuelo"
+  ],
+  "explanation": "„yo lo ayudaba todas las mañanas”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "recuerdos",
+  "reading_title": "Cuando era pequeña",
+  "position": 2,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El colegio estaba en el mismo pueblo.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Falso"
+  ],
+  "explanation": "Był w sąsiedniej wsi."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "recuerdos",
+  "reading_title": "Cuando era pequeña",
+  "position": 3,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "Se mudaron a Oviedo por el trabajo de los padres.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "Verdadero"
+  ],
+  "explanation": "„mis padres encontraron trabajo en Oviedo”."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "recuerdos",
+  "reading_title": "Cuando era pequeña",
+  "position": 4,
+  "distractor_notes": null,
+  "task_type": "tfng",
+  "instruction": "Czy zdanie jest zgodne z tekstem? (Verdadero = prawda, Falso = fałsz, No se dice = tekst o tym nie mówi)",
+  "prompt": {
+   "question": "El abuelo vive ahora en Madrid.",
+   "options": [
+    "Verdadero",
+    "Falso",
+    "No se dice"
+   ]
+  },
+  "answers": [
+   "No se dice"
+  ],
+  "explanation": "Tekst o tym nie mówi."
+ },
+ {
+  "module": "reading",
+  "level": "A2",
+  "topic": "recuerdos",
+  "reading_title": "Cuando era pequeña",
+  "position": 5,
+  "distractor_notes": null,
+  "task_type": "mc",
+  "instruction": "Wybierz odpowiedź zgodną z tekstem.",
+  "prompt": {
+   "question": "¿Cómo se sentía al principio en la ciudad?",
+   "options": [
+    "Echaba de menos el campo",
+    "Estaba muy contenta",
+    "Tenía muchos amigos",
+    "Le gustaba mucho"
+   ]
+  },
+  "answers": [
+   "Echaba de menos el campo"
+  ],
+  "explanation": "„no me gustaba nada… echaba de menos el campo”."
+ }
+]

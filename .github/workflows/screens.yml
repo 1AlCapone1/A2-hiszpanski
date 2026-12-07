@@ -1,0 +1,25 @@
+name: Phone screenshots (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npx vite build --outDir dist-e2e
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test e2e/screens.spec.ts --project=iphone --project=iphone-dark --retries=0
+      - name: Publish screenshots to the "screens" branch (overwritten each run)
+        if: always()
+        run: |
+          cd screens && git init -q -b screens && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "screens ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" screens

@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+playwright-report
+test-results
+*.log
+dist-e2e
+__pycache__
+screens/

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Regenerates content/seed/*.json and src/data/content.json from the sources in content/ (Python 3).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+python3 content/vocab/build.py
+python3 content/grammar/build.py
+python3 content/practice/build.py
+python3 content/reading/build.py
+python3 content/writing/build.py
+python3 content/speaking/build.py
+python3 scripts/build_local_data.py

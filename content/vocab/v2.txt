@@ -1,0 +1,108 @@
+# jedzenie i picie, miasto, transport
+la comida|w|comida|rzeczownik|A1|jedzenie; obiad|La *comida* española es muy variada.|Hiszpańskie jedzenie jest bardzo różnorodne.|la hora de la comida|||W Hiszpanii la comida = obiad (ok. 14–15).
+el desayuno|w|comida|rzeczownik|A1|śniadanie|El *desayuno* es a las ocho.|Śniadanie jest o ósmej.||||
+desayunar|w|comida|czasownik|A1|jeść śniadanie|*Desayuno* café con tostadas.|Na śniadanie jem tosty i piję kawę.||||
+comer|w|comida|czasownik|A1|jeść; jeść obiad|Hoy *comemos* en casa de mis padres.|Dziś jemy obiad u moich rodziców.|comer fuera|||Comer fuera = jeść na mieście.
+la cena|w|comida|rzeczownik|A1|kolacja|La *cena* en España es tarde, a las nueve o diez.|Kolacja w Hiszpanii jest późno, o dziewiątej albo dziesiątej.||||
+cenar|w|comida|czasownik|A1|jeść kolację|¿Qué *cenamos* hoy?|Co jemy dziś na kolację?||||
+beber|w|comida|czasownik|A1|pić|*Bebo* mucha agua en verano.|Latem piję dużo wody.||||W Hiszpanii częściej: tomar (¿Qué vas a tomar?).
+tomar|w|comida|czasownik|A1|brać; pić, jeść (w lokalu)|¿Qué vas a *tomar*?|Co zamawiasz? / Czego się napijesz?|tomar un café;tomar el sol;tomar el autobús|||Bardzo wieloznaczne: tomar el tren = jechać pociągiem.
+el agua|w|comida|rzeczownik|A1|woda|Un *agua* sin gas, por favor.|Poproszę wodę niegazowaną.|agua con gas;agua del grifo|||Rodzaj żeński, ale EL agua (bo akcent na a-). L.mn.: las aguas.
+el café|w|comida|rzeczownik|A1|kawa; kawiarnia|Un *café* con leche, por favor.|Poproszę kawę z mlekiem.|café solo;café con leche;un cortado|||Café solo = czarna kawa; cortado = espresso z odrobiną mleka.
+el té|w|comida|rzeczownik|A1|herbata|Prefiero el *té* verde.|Wolę zieloną herbatę.||||Akcent odróżnia té (herbata) od te (cię/ci).
+la leche|w|comida|rzeczownik|A1|mleko|Compra *leche* sin lactosa.|Kup mleko bez laktozy.||||
+el zumo|w|comida|rzeczownik|A1|sok|Un *zumo* de naranja natural.|Świeżo wyciskany sok pomarańczowy.|zumo de naranja|||W Ameryce Łacińskiej: el jugo.
+la cerveza|w|comida|rzeczownik|A1|piwo|Dos *cervezas*, por favor.|Dwa piwa, proszę.|una caña|||Una caña = małe piwo z beczki.
+el vino|w|comida|rzeczownik|A1|wino|¿Vino tinto o *vino* blanco?|Wino czerwone czy białe?|vino tinto;vino blanco|||Czerwone wino = vino tinto (nie rojo).
+el pan|w|comida|rzeczownik|A1|chleb|Compro el *pan* en la panadería.|Kupuję chleb w piekarni.|una barra de pan|||
+la carne|w|comida|rzeczownik|A1|mięso|No como *carne* roja.|Nie jem czerwonego mięsa.|carne de cerdo;carne de ternera|||
+el pollo|w|comida|rzeczownik|A1|kurczak|Hoy hay *pollo* asado.|Dziś jest pieczony kurczak.|pollo asado|||
+el pescado|w|comida|rzeczownik|A1|ryba (do jedzenia)|Me gusta mucho el *pescado* a la plancha.|Bardzo lubię rybę z grilla.|pescado a la plancha||la carne|Pescado = ryba na talerzu; pez = żywa ryba.
+el jamón|w|comida|rzeczownik|A1|szynka|Un bocadillo de *jamón*, por favor.|Poproszę kanapkę z szynką.|jamón serrano;jamón york|||
+el queso|w|comida|rzeczownik|A1|ser|Este *queso* es de La Mancha.|Ten ser jest z La Manchy.||||
+el huevo|w|comida|rzeczownik|A1|jajko|Para la tortilla necesitas seis *huevos*.|Do tortilli potrzebujesz sześciu jajek.|huevo frito|||
+el arroz|w|comida|rzeczownik|A1|ryż|La paella se hace con *arroz*.|Paellę robi się z ryżu.||||
+la fruta|w|comida|rzeczownik|A1|owoce|Como *fruta* todos los días.|Jem owoce codziennie.||||Zwykle w l.p.: la fruta = owoce.
+la manzana|w|comida|rzeczownik|A1|jabłko|Una *manzana* al día.|Jedno jabłko dziennie.||||
+la naranja|w|comida|rzeczownik|A1|pomarańcza|Las *naranjas* de Valencia son famosas.|Pomarańcze z Walencji są słynne.||||
+el plátano|w|comida|rzeczownik|A1|banan|Desayuno un *plátano* y un yogur.|Na śniadanie jem banana i jogurt.||||W Ameryce Łacińskiej też: la banana.
+la verdura|w|comida|rzeczownik|A1|warzywa|Mi hijo no come *verdura*.|Mój syn nie je warzyw.||||
+la patata|w|comida|rzeczownik|A1|ziemniak|La tortilla de *patatas* es mi plato favorito.|Tortilla ziemniaczana to moje ulubione danie.|patatas fritas|||W Ameryce Łacińskiej: la papa.
+el tomate|w|comida|rzeczownik|A1|pomidor|El gazpacho lleva *tomate*.|Do gazpacho dodaje się pomidory.||||
+la cebolla|w|comida|rzeczownik|A2|cebula|¿Tortilla con *cebolla* o sin cebolla?|Tortilla z cebulą czy bez?||||
+la ensalada|w|comida|rzeczownik|A1|sałatka|De primero tomo una *ensalada* mixta.|Na pierwsze danie biorę sałatkę mieszaną.||||
+la sopa|w|comida|rzeczownik|A1|zupa|En invierno me gusta la *sopa* caliente.|Zimą lubię gorącą zupę.||||
+el postre|w|comida|rzeczownik|A1|deser|¿Qué hay de *postre*?|Co jest na deser?|de postre|||
+el azúcar|w|comida|rzeczownik|A2|cukier|Tomo el café sin *azúcar*.|Piję kawę bez cukru.||||
+la sal|w|comida|rzeczownik|A2|sól|¿Me pasas la *sal*?|Podasz mi sól?||||
+el aceite|w|comida|rzeczownik|A2|olej, oliwa|Cocinamos con *aceite* de oliva.|Gotujemy na oliwie z oliwek.|aceite de oliva|||
+el bocadillo|w|comida|rzeczownik|A1|kanapka (z bagietki)|Para el viaje llevo un *bocadillo*.|Na podróż biorę kanapkę.||||Sándwich = kanapka z chleba tostowego.
+las tapas|w|comida|rzeczownik|A1|tapas, przekąski|Vamos de *tapas* por el centro.|Idziemy na tapas po centrum.|ir de tapas|||
+el restaurante|w|comida|rzeczownik|A1|restauracja|Hemos reservado en un *restaurante* italiano.|Zarezerwowaliśmy stolik we włoskiej restauracji.||||
+el camarero|w|comida|rzeczownik|A1|kelner|El *camarero* nos trae la carta.|Kelner przynosi nam kartę.||||La camarera = kelnerka.
+la carta|w|comida|rzeczownik|A2|karta (menu); list|¿Nos trae la *carta*, por favor?|Czy może nam pan podać kartę?||||El menú del día = zestaw dnia (tańszy obiad).
+la cuenta|w|comida|rzeczownik|A1|rachunek|La *cuenta*, por favor.|Poproszę rachunek.|pedir la cuenta|||
+pedir|w|comida|czasownik|A2|zamawiać; prosić|Vamos a *pedir* una paella para dos.|Zamówimy paellę dla dwóch osób.|pedir la cuenta;pedir ayuda|||Odmiana e→i: pido, pides, pide, pedimos. Pedir ≠ preguntar (pytać).
+el plato|w|comida|rzeczownik|A2|talerz; danie|De segundo *plato* hay merluza.|Na drugie danie jest morszczuk.|primer plato;plato típico|||
+rico|w|comida|przymiotnik|A1|smaczny; bogaty|¡Qué *rica* está la tortilla!|Ale smaczna jest ta tortilla!||||Estar rico = być smacznym; ser rico = być bogatym.
+cocinar|w|comida|czasownik|A1|gotować|Mi padre *cocina* los domingos.|Mój tata gotuje w niedziele.||||
+tener hambre|co|comida|zwrot|A1|być głodnym|*Tengo hambre*, ¿comemos ya?|Jestem głodny, jemy już?|tener mucha hambre|||Dosł. „mieć głód”: tengo mucha hambre (nie: estoy hambre).
+tener sed|co|comida|zwrot|A1|chcieć pić|*Tengo sed*, ¿hay agua?|Chce mi się pić, jest woda?|tener mucha sed|||
+la ciudad|w|ciudad|rzeczownik|A1|miasto|Madrid es una *ciudad* muy grande.|Madryt to bardzo duże miasto.|en la ciudad||el pueblo|
+el pueblo|w|ciudad|rzeczownik|A1|wieś, miasteczko|Mis abuelos viven en un *pueblo* pequeño.|Moi dziadkowie mieszkają w małej wiosce.||||
+la calle|w|ciudad|rzeczownik|A1|ulica|Vivo en la *calle* Mayor.|Mieszkam przy ulicy Mayor.||||
+la plaza|w|ciudad|rzeczownik|A1|plac, rynek|Quedamos en la *plaza* a las siete.|Spotykamy się na placu o siódmej.|plaza mayor|||
+el centro|w|ciudad|rzeczownik|A1|centrum|Trabajo en el *centro* de la ciudad.|Pracuję w centrum miasta.|centro comercial|||
+la tienda|w|ciudad|rzeczownik|A1|sklep|Hay una *tienda* de ropa en mi calle.|Na mojej ulicy jest sklep z ubraniami.|tienda de ropa|||
+el supermercado|w|ciudad|rzeczownik|A1|supermarket|Voy al *supermercado* a comprar fruta.|Idę do supermarketu kupić owoce.||||
+el banco|w|ciudad|rzeczownik|A1|bank; ławka|Necesito ir al *banco*.|Muszę iść do banku.||||
+el museo|w|ciudad|rzeczownik|A1|muzeum|El *museo* del Prado está en Madrid.|Muzeum Prado jest w Madrycie.||||
+el ayuntamiento|w|ciudad|rzeczownik|A2|ratusz, urząd miasta|El *ayuntamiento* está en la plaza mayor.|Ratusz jest na rynku.||||
+la iglesia|w|ciudad|rzeczownik|A2|kościół|La *iglesia* es del siglo XVI.|Kościół jest z XVI wieku.||||
+el parque|w|ciudad|rzeczownik|A1|park|Los domingos paseamos por el *parque*.|W niedziele spacerujemy po parku.||||
+el hospital|w|ciudad|rzeczownik|A1|szpital|El *hospital* está lejos del centro.|Szpital jest daleko od centrum.||||
+la biblioteca|w|ciudad|rzeczownik|A1|biblioteka|Estudio en la *biblioteca* de la universidad.|Uczę się w bibliotece uniwersyteckiej.||||Księgarnia = la librería.
+la librería|cf|ciudad|rzeczownik|A2|księgarnia|Compré el diccionario en una *librería*.|Kupiłem słownik w księgarni.||||Fałszywy przyjaciel: biblioteka = la biblioteca.
+el edificio|w|ciudad|rzeczownik|A2|budynek|Es el *edificio* más alto de la ciudad.|To najwyższy budynek w mieście.||||
+la esquina|w|ciudad|rzeczownik|A2|róg (ulicy)|La farmacia está en la *esquina*.|Apteka jest na rogu.|en la esquina|||
+el semáforo|w|ciudad|rzeczownik|A2|sygnalizacja świetlna|Gira a la derecha en el *semáforo*.|Na światłach skręć w prawo.||||
+cerca|w|ciudad|przysłówek|A1|blisko|El metro está muy *cerca*.|Metro jest bardzo blisko.|cerca de||lejos|Cerca de + miejsce: cerca de mi casa.
+lejos|w|ciudad|przysłówek|A1|daleko|La playa está *lejos* del hotel.|Plaża jest daleko od hotelu.|lejos de||cerca|
+a la derecha|fx|ciudad|zwrot|A1|w prawo, po prawej|El baño está *a la derecha*.|Łazienka jest po prawej.|girar a la derecha||a la izquierda|
+a la izquierda|fx|ciudad|zwrot|A1|w lewo, po lewej|Gira *a la izquierda* en la segunda calle.|Skręć w lewo w drugą ulicę.|girar a la izquierda||a la derecha|
+todo recto|fx|ciudad|zwrot|A1|prosto|Siga *todo recto* hasta la plaza.|Proszę iść prosto aż do placu.|seguir todo recto|||
+al lado de|fx|ciudad|zwrot|A1|obok|El banco está *al lado de* la farmacia.|Bank jest obok apteki.||||
+enfrente de|fx|ciudad|zwrot|A2|naprzeciwko|Vivo *enfrente del* parque.|Mieszkam naprzeciwko parku.||||de + el = del.
+cruzar|w|ciudad|czasownik|A2|przechodzić (przez ulicę), przekraczać|*Cruza* la calle y luego gira a la derecha.|Przejdź przez ulicę, a potem skręć w prawo.|cruzar la calle|||Pretérito: crucé (z → c przed e).
+girar|w|ciudad|czasownik|A2|skręcać|*Gira* a la izquierda en el semáforo.|Na światłach skręć w lewo.|girar a la derecha|torcer||
+perderse|w|ciudad|czasownik|A2|zgubić się|Me *perdí* en el centro de Toledo.|Zgubiłem się w centrum Toledo.||||Odmiana e→ie: me pierdo.
+el transporte|w|transporte|rzeczownik|A2|transport|El *transporte* público aquí es muy bueno.|Komunikacja miejska jest tu bardzo dobra.|transporte público|||
+el coche|w|transporte|rzeczownik|A1|samochód|Vamos en *coche* a la playa.|Jedziemy samochodem na plażę.|ir en coche;aparcar el coche|||W Ameryce Łacińskiej: el carro, el auto.
+el autobús|w|transporte|rzeczownik|A1|autobus|Tomo el *autobús* número 5.|Jeżdżę autobusem numer 5.|parada de autobús;coger el autobús|||Coger el autobús (Hiszpania) = tomar el autobús.
+el tren|w|transporte|rzeczownik|A1|pociąg|El *tren* sale a las diez.|Pociąg odjeżdża o dziesiątej.|ir en tren;perder el tren|||
+el metro|w|transporte|rzeczownik|A1|metro|Voy a la universidad en *metro*.|Jeżdżę na uczelnię metrem.|estación de metro;línea de metro|||
+el avión|w|transporte|rzeczownik|A1|samolot|El *avión* llega con retraso.|Samolot przylatuje z opóźnieniem.|ir en avión|||
+la bicicleta|w|transporte|rzeczownik|A1|rower|Voy al trabajo en *bicicleta*.|Jeżdżę do pracy rowerem.|ir en bici;montar en bicicleta|la bici||
+el taxi|w|transporte|rzeczownik|A1|taksówka|Cogemos un *taxi* al aeropuerto.|Bierzemy taksówkę na lotnisko.|coger un taxi|||
+la estación|w|transporte|rzeczownik|A1|dworzec, stacja; pora roku|¿Dónde está la *estación* de tren?|Gdzie jest dworzec kolejowy?|estación de tren;estación de autobuses|||Też: pora roku (las cuatro estaciones).
+el aeropuerto|w|transporte|rzeczownik|A1|lotnisko|El *aeropuerto* está a veinte minutos.|Lotnisko jest dwadzieścia minut stąd.||||
+la parada|w|transporte|rzeczownik|A2|przystanek|Bájate en la próxima *parada*.|Wysiądź na następnym przystanku.|parada de autobús|||
+el billete|w|transporte|rzeczownik|A1|bilet; banknot|Un *billete* de ida y vuelta a Sevilla.|Bilet w obie strony do Sewilli.|billete de ida;billete de ida y vuelta|||Do kina/teatru: la entrada. W Ameryce Łacińskiej: el boleto.
+de ida y vuelta|fx|transporte|zwrot|A2|w obie strony|Quiero un billete *de ida y vuelta*.|Chcę bilet w obie strony.||||
+el viaje|w|transporte|rzeczownik|A1|podróż|¡Buen *viaje*!|Szczęśliwej podróży!|hacer un viaje;viaje de negocios|||
+viajar|w|transporte|czasownik|A1|podróżować|Me encanta *viajar* en tren.|Uwielbiam podróżować pociągiem.||||
+salir|w|transporte|czasownik|A1|wychodzić; odjeżdżać|El autobús *sale* a las ocho.|Autobus odjeżdża o ósmej.|salir de casa;salir con amigos|||Nieregularny: salgo.
+llegar|w|transporte|czasownik|A1|przyjeżdżać, docierać|El tren *llega* a las cinco.|Pociąg przyjeżdża o piątej.|llegar tarde;llegar a tiempo|||Pretérito: llegué (g → gu przed e).
+coger|w|transporte|czasownik|A2|brać, łapać (środek transportu)|*Cojo* el metro todos los días.|Codziennie jeżdżę metrem.|coger el autobús;coger un taxi|tomar||Używane w Hiszpanii; w Ameryce Łacińskiej lepiej: tomar. Odmiana: cojo.
+subir|w|transporte|czasownik|A2|wsiadać; wchodzić na górę|*Subimos* al tren en Madrid.|Wsiadamy do pociągu w Madrycie.|subir al autobús;subir las escaleras||bajar|
+bajar|w|transporte|czasownik|A2|wysiadać; schodzić|*Bajamos* en la próxima estación.|Wysiadamy na następnej stacji.|bajar del tren||subir|
+el retraso|w|transporte|rzeczownik|A2|opóźnienie|El vuelo tiene una hora de *retraso*.|Lot ma godzinę opóźnienia.|llegar con retraso|||
+el vuelo|w|transporte|rzeczownik|A2|lot|Mi *vuelo* sale a las seis de la mañana.|Mój lot jest o szóstej rano.|vuelo directo|||
+la maleta|w|transporte|rzeczownik|A1|walizka|Hago la *maleta* la noche antes.|Pakuję walizkę wieczorem przed wyjazdem.|hacer la maleta|||Hacer la maleta = spakować się.
+el pasaporte|w|transporte|rzeczownik|A2|paszport|No olvides el *pasaporte*.|Nie zapomnij paszportu.||||
+el hotel|w|transporte|rzeczownik|A1|hotel|El *hotel* está cerca de la playa.|Hotel jest blisko plaży.|reservar un hotel|||
+reservar|w|transporte|czasownik|A2|rezerwować|Quiero *reservar* una habitación doble.|Chcę zarezerwować pokój dwuosobowy.|reservar mesa|||
+las vacaciones|w|transporte|rzeczownik|A1|wakacje, urlop|En agosto me voy de *vacaciones*.|W sierpniu jadę na wakacje.|ir de vacaciones;estar de vacaciones|||Zawsze l.mn.
+la playa|w|transporte|rzeczownik|A1|plaża|Pasamos el día en la *playa*.|Spędzamy dzień na plaży.|ir a la playa|||
+el turista|w|transporte|rzeczownik|A2|turysta|En verano hay muchos *turistas* en la costa.|Latem na wybrzeżu jest dużo turystów.||||El/la turista – ta sama forma.
+el mapa|w|transporte|rzeczownik|A1|mapa|Mira el *mapa*, estamos aquí.|Spójrz na mapę, jesteśmy tutaj.||||Uwaga: EL mapa (rodzaj męski mimo -a).

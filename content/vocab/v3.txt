@@ -1,0 +1,121 @@
+# zakupy, praca, czas wolny, pogoda, czas
+comprar|w|compras|czasownik|A1|kupować|Tengo que *comprar* pan.|Muszę kupić chleb.|ir de compras|||Ir de compras = iść na zakupy.
+las compras|w|compras|rzeczownik|A2|zakupy|Hago las *compras* los sábados.|Zakupy robię w soboty.|hacer la compra;ir de compras|||Hacer la compra = zakupy spożywcze.
+costar|w|compras|czasownik|A1|kosztować|¿Cuánto *cuesta* esta camiseta?|Ile kosztuje ta koszulka?||||Odmiana o→ue: cuesta / cuestan.
+el precio|w|compras|rzeczownik|A1|cena|El *precio* es de veinte euros.|Cena to dwadzieścia euro.||||
+caro|w|compras|przymiotnik|A1|drogi|Este restaurante es muy *caro*.|Ta restauracja jest bardzo droga.|||barato|
+barato|w|compras|przymiotnik|A1|tani|La fruta es más *barata* en el mercado.|Owoce są tańsze na targu.|||caro|
+el dinero|w|compras|rzeczownik|A1|pieniądze|No tengo *dinero* en efectivo.|Nie mam gotówki.|ganar dinero;gastar dinero|||Liczba pojedyncza: el dinero.
+pagar|w|compras|czasownik|A1|płacić|¿Puedo *pagar* con tarjeta?|Czy mogę zapłacić kartą?|pagar con tarjeta;pagar en efectivo|||Pretérito: pagué.
+la tarjeta|w|compras|rzeczownik|A2|karta (płatnicza)|¿Aceptan *tarjeta*?|Czy przyjmują państwo kartę?|tarjeta de crédito;pagar con tarjeta|||
+en efectivo|fx|compras|zwrot|A2|gotówką|Prefiero pagar *en efectivo*.|Wolę zapłacić gotówką.||||
+el euro|w|compras|rzeczownik|A1|euro|Son diez *euros* con cincuenta.|Razem dziesięć euro pięćdziesiąt.||||
+el mercado|w|compras|rzeczownik|A1|targ, rynek|Los sábados voy al *mercado*.|W soboty chodzę na targ.||||
+la ropa|w|compras|rzeczownik|A1|ubrania|Necesito *ropa* de invierno.|Potrzebuję zimowych ubrań.|ropa de invierno|||L.p.: la ropa = ubrania.
+la camiseta|w|compras|rzeczownik|A1|koszulka, T-shirt|Me pongo una *camiseta* blanca.|Zakładam białą koszulkę.||||
+la camisa|w|compras|rzeczownik|A1|koszula|Lleva una *camisa* azul.|Ma na sobie niebieską koszulę.||||
+los pantalones|w|compras|rzeczownik|A1|spodnie|Estos *pantalones* me quedan grandes.|Te spodnie są na mnie za duże.|pantalones vaqueros;pantalones cortos|||Zwykle l.mn.
+la falda|w|compras|rzeczownik|A1|spódnica|Una *falda* larga y negra.|Długa czarna spódnica.||||
+el vestido|w|compras|rzeczownik|A1|sukienka|Se compró un *vestido* para la boda.|Kupiła sobie sukienkę na wesele.||||
+los zapatos|w|compras|rzeczownik|A1|buty|Estos *zapatos* son muy cómodos.|Te buty są bardzo wygodne.|zapatillas de deporte|||Las zapatillas = buty sportowe / kapcie.
+el abrigo|w|compras|rzeczownik|A2|płaszcz|Ponte el *abrigo*, hace frío.|Załóż płaszcz, jest zimno.||||
+la chaqueta|w|compras|rzeczownik|A2|kurtka, marynarka|Llevo una *chaqueta* ligera.|Mam na sobie lekką kurtkę.||||
+el jersey|w|compras|rzeczownik|A2|sweter|Este *jersey* de lana es muy calentito.|Ten wełniany sweter jest bardzo ciepły.||||W Ameryce Łacińskiej: el suéter.
+la talla|w|compras|rzeczownik|A2|rozmiar (ubrania)|¿Tiene una *talla* más grande?|Czy ma pani większy rozmiar?|¿qué talla usas?|||Rozmiar buta: el número.
+probarse|w|compras|czasownik|A2|przymierzyć|¿Puedo *probarme* estos pantalones?|Czy mogę przymierzyć te spodnie?|el probador|||Odmiana o→ue: me pruebo.
+quedar bien|co|compras|zwrot|A2|pasować, dobrze leżeć|Esa chaqueta te *queda bien*.|Ta kurtka dobrze na tobie leży.|quedar grande;quedar pequeño|||Jak gustar: me queda / me quedan.
+llevar|w|compras|czasownik|A1|nosić (ubranie); nieść; zabierać|Hoy *llevo* vaqueros.|Dziś mam na sobie dżinsy.|llevar gafas|||Też: ¿Cuánto tiempo llevas aquí? = Od jak dawna tu jesteś?
+ponerse|w|compras|czasownik|A2|zakładać (ubranie)|*Me pongo* el abrigo y salgo.|Zakładam płaszcz i wychodzę.||||Ponerse + przymiotnik = stawać się (ponerse nervioso).
+el color|w|compras|rzeczownik|A1|kolor|¿De qué *color* es tu coche?|Jakiego koloru jest twój samochód?||||
+rojo|w|compras|przymiotnik|A1|czerwony|Me gusta el vestido *rojo*.|Podoba mi się czerwona sukienka.||||
+azul|w|compras|przymiotnik|A1|niebieski|El cielo está muy *azul* hoy.|Niebo jest dziś bardzo niebieskie.||||Nie zmienia rodzaju: un coche azul, una casa azul.
+verde|w|compras|przymiotnik|A1|zielony|Tiene los ojos *verdes*.|Ma zielone oczy.||||
+negro|w|compras|przymiotnik|A1|czarny|Llevo un abrigo *negro*.|Mam czarny płaszcz.||||
+blanco|w|compras|przymiotnik|A1|biały|Una camisa *blanca*.|Biała koszula.||||
+amarillo|w|compras|przymiotnik|A1|żółty|Los taxis de Barcelona son negros y *amarillos*.|Taksówki w Barcelonie są czarno-żółte.||||
+gris|w|compras|przymiotnik|A1|szary|Hoy el día está *gris*.|Dziś jest szary dzień.||||
+el trabajo|w|trabajo|rzeczownik|A1|praca|Busco *trabajo* de camarero.|Szukam pracy jako kelner.|buscar trabajo;ir al trabajo|||
+trabajar|w|trabajo|czasownik|A1|pracować|*Trabajo* en una oficina.|Pracuję w biurze.|trabajar de;trabajar en|||Trabajar de + zawód: trabajo de profesora.
+la oficina|w|trabajo|rzeczownik|A1|biuro|Llego a la *oficina* a las nueve.|Przychodzę do biura o dziewiątej.||||
+la empresa|w|trabajo|rzeczownik|A2|firma, przedsiębiorstwo|Trabajo en una *empresa* de software.|Pracuję w firmie programistycznej.||||
+el jefe|w|trabajo|rzeczownik|A2|szef|Mi *jefe* es bastante exigente.|Mój szef jest dość wymagający.||||La jefa = szefowa.
+el sueldo|w|trabajo|rzeczownik|A2|pensja|El *sueldo* no es muy alto.|Pensja nie jest zbyt wysoka.||el salario||
+la reunión|w|trabajo|rzeczownik|A2|zebranie, spotkanie|Tengo una *reunión* a las diez.|Mam zebranie o dziesiątej.||||L.mn.: reuniones (bez akcentu).
+el estudiante|w|trabajo|rzeczownik|A1|student, uczeń|Soy *estudiante* de Química.|Jestem studentem chemii.||||El/la estudiante.
+estudiar|w|trabajo|czasownik|A1|uczyć się; studiować|*Estudio* español dos horas al día.|Uczę się hiszpańskiego dwie godziny dziennie.|estudiar para un examen|||
+la universidad|w|trabajo|rzeczownik|A1|uniwersytet|La *universidad* está en las afueras.|Uniwersytet jest na obrzeżach.||||
+la clase|w|trabajo|rzeczownik|A1|zajęcia, lekcja; klasa|Tengo *clase* de español los lunes.|W poniedziałki mam zajęcia z hiszpańskiego.|ir a clase;compañero de clase|||
+el examen|w|trabajo|rzeczownik|A1|egzamin|Mañana tengo un *examen* de química.|Jutro mam egzamin z chemii.|aprobar un examen;suspender un examen|||L.mn.: exámenes (z akcentem).
+aprobar|w|trabajo|czasownik|A2|zdać (egzamin)|¡He *aprobado* el examen!|Zdałem egzamin!|||suspender|Odmiana o→ue: apruebo.
+suspender|w|trabajo|czasownik|A2|oblać (egzamin)|Si no estudias, vas a *suspender*.|Jeśli się nie będziesz uczyć, oblejesz.|||aprobar|
+el profesor|w|trabajo|rzeczownik|A1|nauczyciel, wykładowca|La *profesora* explica muy bien.|Nauczycielka bardzo dobrze tłumaczy.||||La profesora.
+aprender|w|trabajo|czasownik|A1|uczyć się (czegoś), nauczyć się|Quiero *aprender* a cocinar.|Chcę nauczyć się gotować.|aprender a + bezokol.|||Aprender a nadar = nauczyć się pływać.
+el ordenador|w|trabajo|rzeczownik|A1|komputer|Trabajo todo el día con el *ordenador*.|Cały dzień pracuję przy komputerze.||||W Ameryce Łacińskiej: la computadora.
+el móvil|w|trabajo|rzeczownik|A1|komórka|Te llamo al *móvil*.|Zadzwonię do ciebie na komórkę.||||W Ameryce Łacińskiej: el celular.
+el correo|w|trabajo|rzeczownik|A2|e-mail; poczta|Te mando un *correo* con la información.|Wyślę ci maila z informacjami.|correo electrónico|el email||
+el tiempo libre|co|ocio|zwrot|A1|czas wolny|En mi *tiempo libre* leo y hago deporte.|W wolnym czasie czytam i uprawiam sport.||||
+el fin de semana|co|ocio|zwrot|A1|weekend|¿Qué haces el *fin de semana*?|Co robisz w weekend?|este fin de semana|||
+el deporte|w|ocio|rzeczownik|A1|sport|Hago *deporte* tres veces por semana.|Uprawiam sport trzy razy w tygodniu.|hacer deporte|||
+jugar|w|ocio|czasownik|A1|grać, bawić się|*Juego* al fútbol con mis amigos.|Gram w piłkę z kolegami.|jugar al fútbol;jugar al tenis|||Odmiana u→ue: juego. Jugar a + gra; tocar + instrument.
+tocar|w|ocio|czasownik|A2|grać (na instrumencie); dotykać|Mi hermano *toca* la guitarra.|Mój brat gra na gitarze.|tocar el piano|||Me toca a mí = moja kolej.
+nadar|w|ocio|czasownik|A1|pływać|En verano *nado* en el mar.|Latem pływam w morzu.||||
+correr|w|ocio|czasownik|A1|biegać|*Corro* por el parque cada mañana.|Biegam w parku każdego ranka.|salir a correr|||
+bailar|w|ocio|czasownik|A1|tańczyć|Nos encanta *bailar* salsa.|Uwielbiamy tańczyć salsę.||||
+cantar|w|ocio|czasownik|A1|śpiewać|Mi abuela *canta* en un coro.|Moja babcia śpiewa w chórze.||||
+leer|w|ocio|czasownik|A1|czytać|*Leo* un libro cada mes.|Czytam jedną książkę miesięcznie.||||Pretérito: leyó, leyeron.
+escuchar|w|ocio|czasownik|A1|słuchać|*Escucho* música en el metro.|Słucham muzyki w metrze.|escuchar música|||
+el cine|w|ocio|rzeczownik|A1|kino|¿Vamos al *cine* esta noche?|Idziemy dziś wieczorem do kina?|ir al cine|||
+la película|w|ocio|rzeczownik|A1|film|Es una *película* muy divertida.|To bardzo zabawny film.|ver una película|||
+el concierto|w|ocio|rzeczownik|A2|koncert|Tengo entradas para el *concierto*.|Mam bilety na koncert.||||
+la entrada|w|ocio|rzeczownik|A2|bilet (wstępu); wejście|Las *entradas* del museo cuestan diez euros.|Bilety do muzeum kosztują dziesięć euro.|sacar entradas|||Bilet na pociąg = el billete.
+quedar|w|ocio|czasownik|A2|umawiać się|¿*Quedamos* a las ocho en la plaza?|Umawiamy się o ósmej na placu?|quedar con alguien;quedar en|||Quedar con amigos = spotkać się z przyjaciółmi.
+la fiesta|w|ocio|rzeczownik|A1|impreza; święto|El sábado hay una *fiesta* en casa de Ana.|W sobotę jest impreza u Any.|hacer una fiesta|||
+pasear|w|ocio|czasownik|A2|spacerować|Me gusta *pasear* por el casco antiguo.|Lubię spacerować po starym mieście.|dar un paseo|||
+la música|w|ocio|rzeczownik|A1|muzyka|¿Qué *música* te gusta?|Jaką muzykę lubisz?||||
+el libro|w|ocio|rzeczownik|A1|książka|Estoy leyendo un *libro* muy interesante.|Czytam bardzo ciekawą książkę.||||
+la foto|w|ocio|rzeczownik|A1|zdjęcie|¿Nos haces una *foto*?|Zrobisz nam zdjęcie?|hacer una foto|||Skrót od la fotografía – stąd LA foto.
+el tiempo|w|tiempo|rzeczownik|A1|pogoda; czas|¿Qué *tiempo* hace hoy?|Jaka jest dziś pogoda?|hace buen tiempo;hace mal tiempo|||Też: czas (No tengo tiempo).
+hace calor|fx|tiempo|zwrot|A1|jest gorąco|En agosto *hace calor* en Sevilla.|W sierpniu w Sewilli jest gorąco.|hace mucho calor||hace frío|Hace + rzeczownik: hace mucho calor (nie: muy).
+hace frío|fx|tiempo|zwrot|A1|jest zimno|En invierno *hace frío* en Burgos.|Zimą w Burgos jest zimno.|hace mucho frío||hace calor|
+hace sol|fx|tiempo|zwrot|A1|jest słonecznie|Hoy *hace sol*, vamos a la playa.|Dziś jest słonecznie, idziemy na plażę.||||
+hace viento|fx|tiempo|zwrot|A2|wieje wiatr|Hoy *hace viento* en la costa.|Dziś na wybrzeżu wieje.||||
+llover|w|tiempo|czasownik|A1|padać (deszcz)|En Galicia *llueve* mucho.|W Galicji dużo pada.||||Tylko 3. os.: llueve. Está lloviendo = właśnie pada.
+nevar|w|tiempo|czasownik|A2|padać (śnieg)|En la sierra *nieva* en invierno.|W górach zimą pada śnieg.||||Nieva.
+la lluvia|w|tiempo|rzeczownik|A2|deszcz|Hoy se espera *lluvia* por la tarde.|Po południu spodziewany jest deszcz.||||
+nublado|w|tiempo|przymiotnik|A2|pochmurny|Está *nublado*, pero no llueve.|Jest pochmurno, ale nie pada.|||despejado|Z estar: está nublado.
+la temperatura|w|tiempo|rzeczownik|A2|temperatura|Mañana la *temperatura* baja a cinco grados.|Jutro temperatura spadnie do pięciu stopni.||||
+el verano|w|tiempo|rzeczownik|A1|lato|En *verano* vamos a la costa.|Latem jeździmy na wybrzeże.|||el invierno|
+el invierno|w|tiempo|rzeczownik|A1|zima|El *invierno* en Madrid es frío y seco.|Zima w Madrycie jest zimna i sucha.|||el verano|
+la primavera|w|tiempo|rzeczownik|A1|wiosna|En *primavera* hay flores por todas partes.|Wiosną wszędzie są kwiaty.||||
+el otoño|w|tiempo|rzeczownik|A1|jesień|En *otoño* empiezan las clases.|Jesienią zaczynają się zajęcia.||||
+la hora|w|fechas|rzeczownik|A1|godzina|¿Qué *hora* es?|Która godzina?|¿a qué hora?|||Son las tres; es la una.
+el día|w|fechas|rzeczownik|A1|dzień|Hoy es un *día* muy bonito.|Dziś jest bardzo piękny dzień.|todos los días;al día|||Uwaga: EL día (męski mimo -a).
+la semana|w|fechas|rzeczownik|A1|tydzień|Voy al gimnasio dos veces por *semana*.|Chodzę na siłownię dwa razy w tygodniu.|la semana que viene;la semana pasada|||
+el mes|w|fechas|rzeczownik|A1|miesiąc|El *mes* que viene me voy a Italia.|W przyszłym miesiącu jadę do Włoch.|el mes pasado|||
+el año|w|fechas|rzeczownik|A1|rok|Tengo veinte *años*.|Mam dwadzieścia lat.|el año pasado;tener … años|||Wiek: tener + liczba + años. Uwaga na ñ: año ≠ ano.
+hoy|w|fechas|przysłówek|A1|dziś|*Hoy* no tengo clase.|Dziś nie mam zajęć.||||
+mañana|w|fechas|przysłówek|A1|jutro; rano (la mañana)|*Mañana* vamos al museo.|Jutro idziemy do muzeum.|mañana por la mañana|||Mañana por la mañana = jutro rano.
+ayer|w|fechas|przysłówek|A1|wczoraj|*Ayer* fui al cine.|Wczoraj byłem w kinie.|anteayer|||Ayer + pretérito indefinido.
+ahora|w|fechas|przysłówek|A1|teraz|*Ahora* no puedo, estoy trabajando.|Teraz nie mogę, pracuję.|ahora mismo|||
+temprano|w|fechas|przysłówek|A2|wcześnie|Me levanto *temprano* los lunes.|W poniedziałki wstaję wcześnie.|||tarde|
+tarde|w|fechas|przysłówek|A1|późno|Siempre llegas *tarde*.|Zawsze się spóźniasz.|llegar tarde||temprano|La tarde = popołudnie.
+siempre|w|fechas|przysłówek|A1|zawsze|*Siempre* desayuno en casa.|Zawsze jem śniadanie w domu.|||nunca|
+nunca|w|fechas|przysłówek|A1|nigdy|*Nunca* bebo café por la noche.|Nigdy nie piję kawy wieczorem.|||siempre|Przed czasownikiem bez no: Nunca como carne. Po: No como nunca carne.
+a veces|fx|fechas|zwrot|A1|czasami|*A veces* trabajo desde casa.|Czasami pracuję z domu.||de vez en cuando||
+todos los días|fx|fechas|zwrot|A1|codziennie|Estudio español *todos los días*.|Uczę się hiszpańskiego codziennie.||cada día||
+el lunes|w|fechas|rzeczownik|A1|poniedziałek|*El lunes* tengo clase a las doce.|W poniedziałek mam zajęcia o dwunastej.|los lunes|||El lunes = w (ten) poniedziałek; los lunes = w poniedziałki. Bez „en”.
+el martes|w|fechas|rzeczownik|A1|wtorek|*El martes* voy al dentista.|We wtorek idę do dentysty.||||
+el miércoles|w|fechas|rzeczownik|A1|środa|*Los miércoles* juego al tenis.|W środy gram w tenisa.||||
+el jueves|w|fechas|rzeczownik|A1|czwartek|*El jueves* hay un examen.|W czwartek jest egzamin.||||
+el viernes|w|fechas|rzeczownik|A1|piątek|*Los viernes* salgo con mis amigos.|W piątki wychodzę ze znajomymi.||||
+el sábado|w|fechas|rzeczownik|A1|sobota|*El sábado* vamos a la playa.|W sobotę jedziemy na plażę.||||
+el domingo|w|fechas|rzeczownik|A1|niedziela|*Los domingos* como con mi familia.|W niedziele jem obiad z rodziną.||||
+la mañana|w|fechas|rzeczownik|A1|ranek, przedpołudnie|Trabajo por la *mañana*.|Pracuję rano.|por la mañana;de la mañana|||A las ocho de la mañana = o ósmej rano.
+la noche|w|fechas|rzeczownik|A1|noc, wieczór|Salimos por la *noche*.|Wychodzimy wieczorem.|por la noche;esta noche|||Esta noche = dziś wieczorem.
+el año pasado|co|fechas|zwrot|A2|w zeszłym roku|*El año pasado* viajé a México.|W zeszłym roku pojechałem do Meksyku.|la semana pasada;el mes pasado|||Z pretérito indefinido.
+la semana que viene|co|fechas|zwrot|A2|w przyszłym tygodniu|*La semana que viene* empiezo un curso.|W przyszłym tygodniu zaczynam kurs.|el año que viene|la próxima semana||
+hace dos años|co|fechas|zwrot|A2|dwa lata temu|Me mudé a Madrid *hace dos años*.|Przeprowadziłem się do Madrytu dwa lata temu.|hace una semana;hace mucho tiempo|||Hace + czas = … temu.
+desde hace|co|fechas|zwrot|A2|od (jakiegoś czasu)|Estudio español *desde hace* un año.|Uczę się hiszpańskiego od roku.||||Desde hace + okres; desde + punkt w czasie (desde 2024).
+pronto|w|fechas|przysłówek|A2|wkrótce; wcześnie|Nos vemos *pronto*.|Do zobaczenia wkrótce.|hasta pronto|||
+después|w|fechas|przysłówek|A1|potem, później|Primero como y *después* estudio.|Najpierw jem, a potem się uczę.|después de + bezokol.|luego|antes|Después de comer = po jedzeniu.
+antes|w|fechas|przysłówek|A1|wcześniej, przedtem|*Antes* vivía en Polonia.|Wcześniej mieszkałem w Polsce.|antes de + bezokol.||después|
